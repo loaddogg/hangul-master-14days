@@ -1,0 +1,105 @@
+{
+  "base_url": "https://loaddogg.github.io/hangul-master-14days/",
+  "codes": [
+    {
+      "file": "qr/qr_main_hub.png",
+      "url": "https://loaddogg.github.io/hangul-master-14days/",
+      "description": "Main hub — audio (all 120 tracks) & flashcards",
+      "px": [
+        1215,
+        1215
+      ],
+      "modules": [
+        45,
+        45
+      ],
+      "scale": 27,
+      "border_modules": 4,
+      "error_correction": "Q",
+      "decoded_exact": true,
+      "decoded_at_400px": true,
+      "pure_black_white": true,
+      "bytes": 1725
+    },
+    {
+      "file": "qr/qr_jamo.png",
+      "url": "https://loaddogg.github.io/hangul-master-14days/#jamo",
+      "description": "Hangul letters (jamo 40) audio player",
+      "px": [
+        1215,
+        1215
+      ],
+      "modules": [
+        45,
+        45
+      ],
+      "scale": 27,
+      "border_modules": 4,
+      "error_correction": "Q",
+      "decoded_exact": true,
+      "decoded_at_400px": true,
+      "pure_black_white": true,
+      "bytes": 1707
+    },
+    {
+      "file": "qr/qr_words.png",
+      "url": "https://loaddogg.github.io/hangul-master-14days/#words",
+      "description": "Core words (60) audio player",
+      "px": [
+        1215,
+        1215
+      ],
+      "modules": [
+        45,
+        45
+      ],
+      "scale": 27,
+      "border_modules": 4,
+      "error_correction": "Q",
+      "decoded_exact": true,
+      "decoded_at_400px": true,
+      "pure_black_white": true,
+      "bytes": 1699
+    },
+    {
+      "file": "qr/qr_phrases.png",
+      "url": "https://loaddogg.github.io/hangul-master-14days/#phrases",
+      "description": "Real-world phrases (20) audio player",
+      "px": [
+        1215,
+        1215
+      ],
+      "modules": [
+        45,
+        45
+      ],
+      "scale": 27,
+      "border_modules": 4,
+      "error_correction": "Q",
+      "decoded_exact": true,
+      "decoded_at_400px": true,
+      "pure_black_white": true,
+      "bytes": 1717
+    },
+    {
+      "file": "qr/qr_flashcards.png",
+      "url": "https://loaddogg.github.io/hangul-master-14days/#flashcards",
+      "description": "Digital flashcards deck",
+      "px": [
+        1215,
+        1215
+      ],
+      "modules": [
+        45,
+        45
+      ],
+      "scale": 27,
+      "border_modules": 4,
+      "error_correction": "Q",
+      "decoded_exact": true,
+      "decoded_at_400px": true,
+      "pure_black_white": true,
+      "bytes": 1710
+    }
+  ]
+}
