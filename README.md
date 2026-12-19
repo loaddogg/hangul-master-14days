@@ -24,7 +24,7 @@ Free companion hub for **Read Hangul in 14 Days: The Real-Sound Korean Master Wo
 
 ## How it is made
 
-- **Pronunciation & romanization:** `hangul_pron.py` standard-pronunciation engine (표준 발음법 + Revised Romanization, NIKL 2000). Every track is generated and re-checked field by field — 880 checks, 0 mismatches.
+- **Pronunciation & romanization:** `hangul_pron.py` standard-pronunciation engine (표준 발음법 + Revised Romanization, NIKL 2000). Every track is generated and re-checked field by field — 640 checks, 0 mismatches.
 - **Audio:** Microsoft Edge neural TTS via `edge-tts` (voice `ko-KR-SunHiNeural`, rate −10%).
 - No real brand, trademark or chain-store name is used anywhere.
 
