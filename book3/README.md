@@ -1,6 +1,6 @@
 # Travel & Food Korean in 14 Days · Official Free Audio Hub (120 tracks)
 
-Free companion hub for **Travel & Food Korean in 14 Days: Ordering, Street Food, Transit, Hotels & Real-Life Survival Korean with Audio** — Book 3 of the Korean Master Series, written by a Native Korean Author (S. C. Shin).
+Free companion hub for **Travel & Food Korean in 14 Days: Ordering, Street Food, Transit, Hotels & Real-Life Survival Korean with Audio** — Special Edition of the Korean Master Series, written by a Native Korean Author (S. C. Shin).
 
 **Live site:** https://loaddogg.github.io/hangul-master-14days/book3/
 
