@@ -1,0 +1,107 @@
+{
+ "base_url": "https://loaddogg.github.io/hangul-master-14days/book2/",
+ "codes": [
+  {
+   "file": "qr/qr_main_hub.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/book2/",
+   "description": "Book 2 audio hub — all 150 tracks (main QR)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3996
+  },
+  {
+   "file": "qr/qr_part1.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/book2/#part1",
+   "description": "Part 1 — Core words & particles (tracks 001–050)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 4009
+  },
+  {
+   "file": "qr/qr_part2.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/book2/#part2",
+   "description": "Part 2 — Sentence patterns (tracks 051–100)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3989
+  },
+  {
+   "file": "qr/qr_part3.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/book2/#part3",
+   "description": "Part 3 — Real dialogues (tracks 101–150)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3970
+  },
+  {
+   "file": "qr/qr_back_cover.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/book2/#hub",
+   "description": "Back page / back cover — all 150 tracks",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 4001
+  },
+  {
+   "file": "qr/qr_book1.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/",
+   "description": "Book 1 audio hub (series)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3988
+  }
+ ]
+}
