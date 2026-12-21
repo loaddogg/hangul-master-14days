@@ -1,0 +1,107 @@
+{
+ "base_url": "https://loaddogg.github.io/hangul-master-14days/book3/",
+ "codes": [
+  {
+   "file": "qr/qr_main_hub.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/book3/",
+   "description": "Book 3 audio hub — all 120 tracks (main QR)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3978
+  },
+  {
+   "file": "qr/qr_part1.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/book3/#part1",
+   "description": "Part 1 — Eating Out & Street Food (tracks 001–050)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3985
+  },
+  {
+   "file": "qr/qr_part2.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/book3/#part2",
+   "description": "Part 2 — Getting Around Korea (tracks 051–090)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3993
+  },
+  {
+   "file": "qr/qr_part3.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/book3/#part3",
+   "description": "Part 3 — Hotels, Shopping & Survival (tracks 091–120)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3977
+  },
+  {
+   "file": "qr/qr_back_cover.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/book3/#hub",
+   "description": "Back page / back cover — all 120 tracks",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3990
+  },
+  {
+   "file": "qr/qr_book1.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/",
+   "description": "Book 1 audio hub (series)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3988
+  }
+ ]
+}
