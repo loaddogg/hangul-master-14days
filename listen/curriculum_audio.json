@@ -1,0 +1,7122 @@
+{
+ "title": "Understand & Listen to Korean in 21 Days",
+ "subtitle": "Real-Speed Listening, Natural Pronunciation, Sound Changes & Everyday Audio Comprehension",
+ "series": "The Korean Master Series · Book 4",
+ "package_title": "Understand & Listen to Korean in 21 Days · Official Free Audio Hub (150 tracks)",
+ "author": "S. C. Shin",
+ "author_line": "Written by a Native Korean Author",
+ "year": "2026",
+ "version": "1.0",
+ "site_url": "https://loaddogg.github.io/hangul-master-14days/listen/",
+ "book_pages": 180,
+ "engine": "hangul_pron.py — standard Korean pronunciation (표준 발음법) + Revised Romanization (개정 로마자, NIKL 2000)",
+ "tts_voice": "edge-tts neural Korean voices — ko-KR-SunHiNeural and ko-KR-InJoonNeural, rate -10% / -28% (slow) / +0% (natural)",
+ "counts": {
+  "total": 150,
+  "part1_tracks": 49,
+  "part2_tracks": 56,
+  "part3_tracks": 45,
+  "days": 21
+ },
+ "categories": [
+  {
+   "id": "01_part1",
+   "label": "Part 1 · Sound Recognition (49)",
+   "hash": "#part1",
+   "groups": [
+    {
+     "id": "d1_models",
+     "label": "Day 1 · The 7 Final Sounds: 받침 Neutralization — 7 tracks",
+     "desc_en": "Tracks 001–007 · Written many ways, but heard as only seven."
+    },
+    {
+     "id": "d7_models",
+     "label": "Day 7 · Sound-Change Boss Round: Part 1 Final Check — 7 tracks",
+     "desc_en": "Tracks 043–049 · Every rule from Days 1–6, one mixed listening session."
+    }
+   ]
+  },
+  {
+   "id": "02_part2",
+   "label": "Part 2 · Real-Life Audio (56)",
+   "hash": "#part2",
+   "groups": [
+    {
+     "id": "d8_models",
+     "label": "Day 8 · At the Café: Ordering Drinks & Takeaway — 8 tracks",
+     "desc_en": "Tracks 050–057 · Size, temperature, price — catch them all."
+    },
+    {
+     "id": "d14_models",
+     "label": "Day 14 · Weather & News Briefs: Numbers, Temperatures & Times — 8 tracks",
+     "desc_en": "Tracks 098–105 · Fast, formal and full of numbers — the real listening test."
+    }
+   ]
+  },
+  {
+   "id": "03_part3",
+   "label": "Part 3 · Fast Speech & Shadowing · NO-ROMAN (45)",
+   "hash": "#part3",
+   "groups": [
+    {
+     "id": "d15_models",
+     "label": "Day 15 · Everyday Contractions (1): 뭐, 뭘, 난, 이건, 그랬어 — 6 tracks",
+     "desc_en": "Tracks 106–111 · Fast speakers drop sounds — learn what disappears."
+    },
+    {
+     "id": "d21_models",
+     "label": "Day 21 · Shadowing Challenge: One Minute at Native Speed — 9 tracks",
+     "desc_en": "Tracks 142–150 · Listen once, shadow twice, record your voice, compare."
+    }
+   ]
+  }
+ ],
+ "tracks": [
+  {
+   "track_no": 1,
+   "id": "pair-001",
+   "kind": "pair",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d1_models",
+   "group_label": "Day 1 · The 7 Final Sounds: 받침 Neutralization — 7 tracks",
+   "day": 1,
+   "hangul": "강 · 간 · 밤 · 밥 · 발 · 밭 · 꼭 · 꽃",
+   "romanization": "gang · gan · bam · bap · bal · bat · kkok · kkot",
+   "pronunciation": "강 · 간 · 밤 · 밥 · 발 · 받 · 꼭 · 꼳",
+   "pron_roman": "gang · gan · bam · bap · bal · bat · kkok · kkot",
+   "display": "gang · gan · bam · bap · bal · bat · kkok · kkot",
+   "sound_changed": true,
+   "meaning_en": "8 minimal pairs — hear the final sound",
+   "detail_en": "8 minimal pairs",
+   "segments": [
+    {
+     "text": "강. 간. 밤. 밥. 발. 밭. 꼭. 꽃.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-18%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/001_pair_gang-gan-bam-bap-bal-bat-kkok-kkot.mp3",
+   "audio_bytes": 34992,
+   "audio_seconds": 5.83
+  },
+  {
+   "track_no": 2,
+   "id": "drill-002",
+   "kind": "drill",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d1_models",
+   "group_label": "Day 1 · The 7 Final Sounds: 받침 Neutralization — 7 tracks",
+   "day": 1,
+   "hangul": "듣기 문제 1–12",
+   "romanization": "deutgi munje 1–12",
+   "pronunciation": "듣끼 문제 1–12",
+   "pron_roman": "deut-kki mun-je 1–12",
+   "display": "deutgi munje 1–12 [deut-kki mun-je 1–12]",
+   "sound_changed": true,
+   "meaning_en": "Ear drill: which did you hear?",
+   "detail_en": "12 ear-drill items",
+   "segments": [
+    {
+     "text": "각 각",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "밤 밤",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "밭 밭",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "꼬치 꼬치",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "옷 옷",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "잡 잡",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "낫 낫",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "곧 곧",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "간 간",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "갑 갑",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "밭 밭",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "꼭 꼭",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/002_drill_deutgi-munje-1-12.mp3",
+   "audio_bytes": 211340,
+   "audio_seconds": 35.12
+  },
+  {
+   "track_no": 3,
+   "id": "dictation-003",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d1_models",
+   "group_label": "Day 1 · The 7 Final Sounds: 받침 Neutralization — 7 tracks",
+   "day": 1,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "부엌 부엌",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "꽃 꽃",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "옷 옷",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "앞 앞",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "값 값",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/003_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 80588,
+   "audio_seconds": 13.34
+  },
+  {
+   "track_no": 4,
+   "id": "dictation-004",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d1_models",
+   "group_label": "Day 1 · The 7 Final Sounds: 받침 Neutralization — 7 tracks",
+   "day": 1,
+   "hangul": "받아쓰기 6–10",
+   "romanization": "badasseugi 6–10",
+   "pronunciation": "바다쓰기 6–10",
+   "pron_roman": "ba-da-sseu-gi 6–10",
+   "display": "badasseugi 6–10 [ba-da-sseu-gi 6–10]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "밭 밭",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "밖 밖",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "넋 넋",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "잎 잎",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "낫 낫",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/004_dictation_badasseugi-6-10.mp3",
+   "audio_bytes": 79868,
+   "audio_seconds": 13.22
+  },
+  {
+   "track_no": 5,
+   "id": "sentence-005",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d1_models",
+   "group_label": "Day 1 · The 7 Final Sounds: 받침 Neutralization — 7 tracks",
+   "day": 1,
+   "hangul": "문장 1–2",
+   "romanization": "munjang 1–2",
+   "pronunciation": "문장 1–2",
+   "pron_roman": "mun-jang 1–2",
+   "display": "munjang 1–2",
+   "sound_changed": false,
+   "meaning_en": "Sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "꽃이 예뻐요. 꽃이 예뻐요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "옷이 커요. 옷이 커요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/005_sentence_munjang-1-2.mp3",
+   "audio_bytes": 63884,
+   "audio_seconds": 10.55
+  },
+  {
+   "track_no": 6,
+   "id": "sentence-006",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d1_models",
+   "group_label": "Day 1 · The 7 Final Sounds: 받침 Neutralization — 7 tracks",
+   "day": 1,
+   "hangul": "문장 3–4",
+   "romanization": "munjang 3–4",
+   "pronunciation": "문장 3–4",
+   "pron_roman": "mun-jang 3–4",
+   "display": "munjang 3–4",
+   "sound_changed": false,
+   "meaning_en": "Sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "밥을 먹어요. 밥을 먹어요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "밭에 가요. 밭에 가요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/006_sentence_munjang-3-4.mp3",
+   "audio_bytes": 59420,
+   "audio_seconds": 9.8
+  },
+  {
+   "track_no": 7,
+   "id": "sentence-007",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d1_models",
+   "group_label": "Day 1 · The 7 Final Sounds: 받침 Neutralization — 7 tracks",
+   "day": 1,
+   "hangul": "문장 5",
+   "romanization": "munjang 5",
+   "pronunciation": "문장 5",
+   "pron_roman": "mun-jang 5",
+   "display": "munjang 5",
+   "sound_changed": false,
+   "meaning_en": "Sentence 5, twice",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "부엌이 작아요. 부엌이 작아요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/007_sentence_munjang-5.mp3",
+   "audio_bytes": 27072,
+   "audio_seconds": 4.51
+  },
+  {
+   "track_no": 8,
+   "id": "pair-008",
+   "kind": "pair",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d2_models",
+   "group_label": "Day 2 · Plain · Tense · Aspirated: ㄱ·ㄲ·ㅋ and Friends — 7 tracks",
+   "day": 2,
+   "hangul": "가다 · 까다 · 달 · 딸 · 불 · 뿔 · 살 · 쌀",
+   "romanization": "gada · kkada · dal · ttal · bul · ppul · sal · ssal",
+   "pronunciation": "가다 · 까다 · 달 · 딸 · 불 · 뿔 · 살 · 쌀",
+   "pron_roman": "ga-da · kka-da · dal · ttal · bul · ppul · sal · ssal",
+   "display": "gada · kkada · dal · ttal · bul · ppul · sal · ssal",
+   "sound_changed": false,
+   "meaning_en": "8 minimal pairs — plain vs tense",
+   "detail_en": "8 minimal pairs",
+   "segments": [
+    {
+     "text": "가다. 까다. 달. 딸. 불. 뿔. 살. 쌀.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-18%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/008_pair_gada-kkada-dal-ttal-bul-ppul-sal-ssal.mp3",
+   "audio_bytes": 57312,
+   "audio_seconds": 9.55
+  },
+  {
+   "track_no": 9,
+   "id": "drill-009",
+   "kind": "drill",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d2_models",
+   "group_label": "Day 2 · Plain · Tense · Aspirated: ㄱ·ㄲ·ㅋ and Friends — 7 tracks",
+   "day": 2,
+   "hangul": "듣기 문제 1–12",
+   "romanization": "deutgi munje 1–12",
+   "pronunciation": "듣끼 문제 1–12",
+   "pron_roman": "deut-kki mun-je 1–12",
+   "display": "deutgi munje 1–12 [deut-kki mun-je 1–12]",
+   "sound_changed": true,
+   "meaning_en": "Ear drill: which did you hear?",
+   "detail_en": "12 ear-drill items",
+   "segments": [
+    {
+     "text": "까다 까다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "달 달",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "뿔 뿔",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "살 살",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "짜다 짜다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "따다 따다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "사다 사다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "차 차",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "까다 까다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "달 달",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "뿔 뿔",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "짜다 짜다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/009_drill_deutgi-munje-1-12.mp3",
+   "audio_bytes": 227036,
+   "audio_seconds": 37.74
+  },
+  {
+   "track_no": 10,
+   "id": "dictation-010",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d2_models",
+   "group_label": "Day 2 · Plain · Tense · Aspirated: ㄱ·ㄲ·ㅋ and Friends — 7 tracks",
+   "day": 2,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "가방 가방",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "까치 까치",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "카드 카드",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "다리 다리",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "따다 따다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/010_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 92396,
+   "audio_seconds": 15.31
+  },
+  {
+   "track_no": 11,
+   "id": "dictation-011",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d2_models",
+   "group_label": "Day 2 · Plain · Tense · Aspirated: ㄱ·ㄲ·ㅋ and Friends — 7 tracks",
+   "day": 2,
+   "hangul": "받아쓰기 6–10",
+   "romanization": "badasseugi 6–10",
+   "pronunciation": "바다쓰기 6–10",
+   "pron_roman": "ba-da-sseu-gi 6–10",
+   "display": "badasseugi 6–10 [ba-da-sseu-gi 6–10]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "타다 타다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "바다 바다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "빠르다 빠르다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "자다 자다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "짜다 짜다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/011_dictation_badasseugi-6-10.mp3",
+   "audio_bytes": 98156,
+   "audio_seconds": 16.27
+  },
+  {
+   "track_no": 12,
+   "id": "sentence-012",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d2_models",
+   "group_label": "Day 2 · Plain · Tense · Aspirated: ㄱ·ㄲ·ㅋ and Friends — 7 tracks",
+   "day": 2,
+   "hangul": "문장 1–2",
+   "romanization": "munjang 1–2",
+   "pronunciation": "문장 1–2",
+   "pron_roman": "mun-jang 1–2",
+   "display": "munjang 1–2",
+   "sound_changed": false,
+   "meaning_en": "Sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "가방이 커요. 가방이 커요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "사과가 싸요. 사과가 싸요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/012_sentence_munjang-1-2.mp3",
+   "audio_bytes": 61580,
+   "audio_seconds": 10.16
+  },
+  {
+   "track_no": 13,
+   "id": "sentence-013",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d2_models",
+   "group_label": "Day 2 · Plain · Tense · Aspirated: ㄱ·ㄲ·ㅋ and Friends — 7 tracks",
+   "day": 2,
+   "hangul": "문장 3–4",
+   "romanization": "munjang 3–4",
+   "pronunciation": "문장 3–4",
+   "pron_roman": "mun-jang 3–4",
+   "display": "munjang 3–4",
+   "sound_changed": false,
+   "meaning_en": "Sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "딸이 자요. 딸이 자요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "차를 마셔요. 차를 마셔요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/013_sentence_munjang-3-4.mp3",
+   "audio_bytes": 60428,
+   "audio_seconds": 9.97
+  },
+  {
+   "track_no": 14,
+   "id": "sentence-014",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d2_models",
+   "group_label": "Day 2 · Plain · Tense · Aspirated: ㄱ·ㄲ·ㅋ and Friends — 7 tracks",
+   "day": 2,
+   "hangul": "문장 5",
+   "romanization": "munjang 5",
+   "pronunciation": "문장 5",
+   "pron_roman": "mun-jang 5",
+   "display": "munjang 5",
+   "sound_changed": false,
+   "meaning_en": "Sentence 5, twice",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "빨리 타요. 빨리 타요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/014_sentence_munjang-5.mp3",
+   "audio_bytes": 23472,
+   "audio_seconds": 3.91
+  },
+  {
+   "track_no": 15,
+   "id": "pair-015",
+   "kind": "pair",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d3_models",
+   "group_label": "Day 3 · Vowels That Sound Close: ㅐ/ㅔ, ㅓ/ㅗ, ㅡ/ㅜ — 7 tracks",
+   "day": 3,
+   "hangul": "개 · 게 · 거 · 고 · 그 · 구 · 새 · 시",
+   "romanization": "gae · ge · geo · go · geu · gu · sae · si",
+   "pronunciation": "개 · 게 · 거 · 고 · 그 · 구 · 새 · 시",
+   "pron_roman": "gae · ge · geo · go · geu · gu · sae · si",
+   "display": "gae · ge · geo · go · geu · gu · sae · si",
+   "sound_changed": false,
+   "meaning_en": "8 vowel pairs — ㅐ/ㅔ, ㅓ/ㅗ, ㅡ/ㅜ",
+   "detail_en": "8 minimal pairs",
+   "segments": [
+    {
+     "text": "개. 게. 거. 고. 그. 구. 새. 시.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-18%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/015_pair_gae-ge-geo-go-geu-gu-sae-si.mp3",
+   "audio_bytes": 31968,
+   "audio_seconds": 5.33
+  },
+  {
+   "track_no": 16,
+   "id": "drill-016",
+   "kind": "drill",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d3_models",
+   "group_label": "Day 3 · Vowels That Sound Close: ㅐ/ㅔ, ㅓ/ㅗ, ㅡ/ㅜ — 7 tracks",
+   "day": 3,
+   "hangul": "듣기 문제 1–12",
+   "romanization": "deutgi munje 1–12",
+   "pronunciation": "듣끼 문제 1–12",
+   "pron_roman": "deut-kki mun-je 1–12",
+   "display": "deutgi munje 1–12 [deut-kki mun-je 1–12]",
+   "sound_changed": true,
+   "meaning_en": "Ear drill: which did you hear?",
+   "detail_en": "12 ear-drill items",
+   "segments": [
+    {
+     "text": "개 개",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "고 고",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "구 구",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "커 커",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "시 시",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "배 배",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "네 네",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "서다 서다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "개 개",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "고 고",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "구 구",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "서다 서다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/016_drill_deutgi-munje-1-12.mp3",
+   "audio_bytes": 212924,
+   "audio_seconds": 35.39
+  },
+  {
+   "track_no": 17,
+   "id": "dictation-017",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d3_models",
+   "group_label": "Day 3 · Vowels That Sound Close: ㅐ/ㅔ, ㅓ/ㅗ, ㅡ/ㅜ — 7 tracks",
+   "day": 3,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "개 개",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "게 게",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "소 소",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "서울 서울",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "겨울 겨울",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/017_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 85916,
+   "audio_seconds": 14.23
+  },
+  {
+   "track_no": 18,
+   "id": "dictation-018",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d3_models",
+   "group_label": "Day 3 · Vowels That Sound Close: ㅐ/ㅔ, ㅓ/ㅗ, ㅡ/ㅜ — 7 tracks",
+   "day": 3,
+   "hangul": "받아쓰기 6–10",
+   "romanization": "badasseugi 6–10",
+   "pronunciation": "바다쓰기 6–10",
+   "pron_roman": "ba-da-sseu-gi 6–10",
+   "display": "badasseugi 6–10 [ba-da-sseu-gi 6–10]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "교실 교실",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "우유 우유",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그림 그림",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "기차 기차",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오이 오이",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/018_dictation_badasseugi-6-10.mp3",
+   "audio_bytes": 91964,
+   "audio_seconds": 15.24
+  },
+  {
+   "track_no": 19,
+   "id": "sentence-019",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d3_models",
+   "group_label": "Day 3 · Vowels That Sound Close: ㅐ/ㅔ, ㅓ/ㅗ, ㅡ/ㅜ — 7 tracks",
+   "day": 3,
+   "hangul": "문장 1–2",
+   "romanization": "munjang 1–2",
+   "pronunciation": "문장 1–2",
+   "pron_roman": "mun-jang 1–2",
+   "display": "munjang 1–2",
+   "sound_changed": false,
+   "meaning_en": "Sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "개가 귀여워요. 개가 귀여워요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "게를 먹어요. 게를 먹어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/019_sentence_munjang-1-2.mp3",
+   "audio_bytes": 64460,
+   "audio_seconds": 10.64
+  },
+  {
+   "track_no": 20,
+   "id": "sentence-020",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d3_models",
+   "group_label": "Day 3 · Vowels That Sound Close: ㅐ/ㅔ, ㅓ/ㅗ, ㅡ/ㅜ — 7 tracks",
+   "day": 3,
+   "hangul": "문장 3–4",
+   "romanization": "munjang 3–4",
+   "pronunciation": "문장 3–4",
+   "pron_roman": "mun-jang 3–4",
+   "display": "munjang 3–4",
+   "sound_changed": false,
+   "meaning_en": "Sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "비가 와요. 비가 와요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "구두를 사요. 구두를 사요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/020_sentence_munjang-3-4.mp3",
+   "audio_bytes": 60572,
+   "audio_seconds": 10.0
+  },
+  {
+   "track_no": 21,
+   "id": "sentence-021",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d3_models",
+   "group_label": "Day 3 · Vowels That Sound Close: ㅐ/ㅔ, ㅓ/ㅗ, ㅡ/ㅜ — 7 tracks",
+   "day": 3,
+   "hangul": "문장 5",
+   "romanization": "munjang 5",
+   "pronunciation": "문장 5",
+   "pron_roman": "mun-jang 5",
+   "display": "munjang 5",
+   "sound_changed": false,
+   "meaning_en": "Sentence 5, twice",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "겨울이 좋아요. 겨울이 좋아요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/021_sentence_munjang-5.mp3",
+   "audio_bytes": 26928,
+   "audio_seconds": 4.49
+  },
+  {
+   "track_no": 22,
+   "id": "pair-022",
+   "kind": "pair",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d4_models",
+   "group_label": "Day 4 · Link the Sounds: 연음 — the Final Consonant Moves — 7 tracks",
+   "day": 4,
+   "hangul": "꽃이 · 옷이 · 밥을 · 음악 · 한국어 · 값이",
+   "romanization": "kkochi · osi · babeul · eumak · hangugeo · gapsi",
+   "pronunciation": "꼬치 · 오시 · 바블 · 으막 · 한구거 · 갑씨",
+   "pron_roman": "kko-chi · o-si · ba-beul · eu-mak · han-gu-geo · gap-ssi",
+   "display": "kkochi · osi · babeul · eumak · hangugeo · gapsi [kko-chi · o-si · ba-beul · eu-mak · han-gu-geo · gap-ssi]",
+   "sound_changed": true,
+   "meaning_en": "8 liaison pairs — written vs spoken",
+   "detail_en": "8 minimal pairs",
+   "segments": [
+    {
+     "text": "꽃이. 옷이. 밥을. 음악. 한국어. 값이. 읽어요. 좋아요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-18%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/022_pair_kkochi-osi-babeul-eumak-hangugeo-gapsi.mp3",
+   "audio_bytes": 75024,
+   "audio_seconds": 12.5
+  },
+  {
+   "track_no": 23,
+   "id": "drill-023",
+   "kind": "drill",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d4_models",
+   "group_label": "Day 4 · Link the Sounds: 연음 — the Final Consonant Moves — 7 tracks",
+   "day": 4,
+   "hangul": "듣기 문제 1–12",
+   "romanization": "deutgi munje 1–12",
+   "pronunciation": "듣끼 문제 1–12",
+   "pron_roman": "deut-kki mun-je 1–12",
+   "display": "deutgi munje 1–12 [deut-kki mun-je 1–12]",
+   "sound_changed": true,
+   "meaning_en": "Ear drill: which did you hear?",
+   "detail_en": "12 ear-drill items",
+   "segments": [
+    {
+     "text": "꽃이 꽃이",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "옷이 옷이",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "밥을 밥을",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "음악 음악",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "한국어 한국어",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "값이 값이",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "옷이 옷이",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "넋이 넋이",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "부엌에 부엌에",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "학생이 학생이",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "빵을 빵을",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "읽어요 읽어요",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/023_drill_deutgi-munje-1-12.mp3",
+   "audio_bytes": 233660,
+   "audio_seconds": 38.84
+  },
+  {
+   "track_no": 24,
+   "id": "dictation-024",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d4_models",
+   "group_label": "Day 4 · Link the Sounds: 연음 — the Final Consonant Moves — 7 tracks",
+   "day": 4,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "꽃이 꽃이",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "옷이 옷이",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "밥을 밥을",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "음악 음악",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "한국어 한국어",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/024_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 92396,
+   "audio_seconds": 15.31
+  },
+  {
+   "track_no": 25,
+   "id": "dictation-025",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d4_models",
+   "group_label": "Day 4 · Link the Sounds: 연음 — the Final Consonant Moves — 7 tracks",
+   "day": 4,
+   "hangul": "받아쓰기 6–10",
+   "romanization": "badasseugi 6–10",
+   "pronunciation": "바다쓰기 6–10",
+   "pron_roman": "ba-da-sseu-gi 6–10",
+   "display": "badasseugi 6–10 [ba-da-sseu-gi 6–10]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "값이 값이",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "넋이 넋이",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "부엌에 부엌에",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "학생이 학생이",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "빵을 빵을",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/025_dictation_badasseugi-6-10.mp3",
+   "audio_bytes": 93836,
+   "audio_seconds": 15.55
+  },
+  {
+   "track_no": 26,
+   "id": "sentence-026",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d4_models",
+   "group_label": "Day 4 · Link the Sounds: 연음 — the Final Consonant Moves — 7 tracks",
+   "day": 4,
+   "hangul": "문장 1–2",
+   "romanization": "munjang 1–2",
+   "pronunciation": "문장 1–2",
+   "pron_roman": "mun-jang 1–2",
+   "display": "munjang 1–2",
+   "sound_changed": false,
+   "meaning_en": "Sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "꽃이 예뻐요. 꽃이 예뻐요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "옷이 커요. 옷이 커요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/026_sentence_munjang-1-2.mp3",
+   "audio_bytes": 63884,
+   "audio_seconds": 10.55
+  },
+  {
+   "track_no": 27,
+   "id": "sentence-027",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d4_models",
+   "group_label": "Day 4 · Link the Sounds: 연음 — the Final Consonant Moves — 7 tracks",
+   "day": 4,
+   "hangul": "문장 3–4",
+   "romanization": "munjang 3–4",
+   "pronunciation": "문장 3–4",
+   "pron_roman": "mun-jang 3–4",
+   "display": "munjang 3–4",
+   "sound_changed": false,
+   "meaning_en": "Sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "음악을 들어요. 음악을 들어요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "한국어를 배워요. 한국어를 배워요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/027_sentence_munjang-3-4.mp3",
+   "audio_bytes": 66332,
+   "audio_seconds": 10.96
+  },
+  {
+   "track_no": 28,
+   "id": "sentence-028",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d4_models",
+   "group_label": "Day 4 · Link the Sounds: 연음 — the Final Consonant Moves — 7 tracks",
+   "day": 4,
+   "hangul": "문장 5",
+   "romanization": "munjang 5",
+   "pronunciation": "문장 5",
+   "pron_roman": "mun-jang 5",
+   "display": "munjang 5",
+   "sound_changed": false,
+   "meaning_en": "Sentence 5, twice",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "밥을 먹어요. 밥을 먹어요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/028_sentence_munjang-5.mp3",
+   "audio_bytes": 25200,
+   "audio_seconds": 4.2
+  },
+  {
+   "track_no": 29,
+   "id": "pair-029",
+   "kind": "pair",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d5_models",
+   "group_label": "Day 5 · Nasal & Liquid Flow: 비음화 and 유음화 — 7 tracks",
+   "day": 5,
+   "hangul": "국물 · 합니다 · 설날 · 신라 · 종로 · 협력",
+   "romanization": "gungmul · hamnida · seollal · silla · jongno · hyeomnyeok",
+   "pronunciation": "궁물 · 함니다 · 설랄 · 실라 · 종노 · 혐녁",
+   "pron_roman": "gung-mul · ham-ni-da · seol-lal · sil-la · jong-no · hyeom-nyeok",
+   "display": "gungmul · hamnida · seollal · silla · jongno · hyeomnyeok [gung-mul · ham-ni-da · seol-lal · sil-la · jong-no · hyeom-nyeok]",
+   "sound_changed": true,
+   "meaning_en": "8 nasal & liquid pairs",
+   "detail_en": "8 minimal pairs",
+   "segments": [
+    {
+     "text": "국물. 합니다. 감사합니다. 설날. 신라. 종로. 협력. 독립.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-18%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/029_pair_gungmul-hamnida-seollal-silla-jongno-hyeomny.mp3",
+   "audio_bytes": 94896,
+   "audio_seconds": 15.82
+  },
+  {
+   "track_no": 30,
+   "id": "drill-030",
+   "kind": "drill",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d5_models",
+   "group_label": "Day 5 · Nasal & Liquid Flow: 비음화 and 유음화 — 7 tracks",
+   "day": 5,
+   "hangul": "듣기 문제 1–12",
+   "romanization": "deutgi munje 1–12",
+   "pronunciation": "듣끼 문제 1–12",
+   "pron_roman": "deut-kki mun-je 1–12",
+   "display": "deutgi munje 1–12 [deut-kki mun-je 1–12]",
+   "sound_changed": true,
+   "meaning_en": "Ear drill: which did you hear?",
+   "detail_en": "12 ear-drill items",
+   "segments": [
+    {
+     "text": "국물 국물",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "합니다 합니다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "설날 설날",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "신라 신라",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "종로 종로",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "협력 협력",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "독립 독립",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "감사합니다 감사합니다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "물난리 물난리",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "칼날 칼날",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "심리 심리",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "대통령 대통령",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/030_drill_deutgi-munje-1-12.mp3",
+   "audio_bytes": 239708,
+   "audio_seconds": 39.85
+  },
+  {
+   "track_no": 31,
+   "id": "dictation-031",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d5_models",
+   "group_label": "Day 5 · Nasal & Liquid Flow: 비음화 and 유음화 — 7 tracks",
+   "day": 5,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "국물 국물",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "합니다 합니다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "감사합니다 감사합니다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "설날 설날",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "신라 신라",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/031_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 99164,
+   "audio_seconds": 16.44
+  },
+  {
+   "track_no": 32,
+   "id": "dictation-032",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d5_models",
+   "group_label": "Day 5 · Nasal & Liquid Flow: 비음화 and 유음화 — 7 tracks",
+   "day": 5,
+   "hangul": "받아쓰기 6–10",
+   "romanization": "badasseugi 6–10",
+   "pronunciation": "바다쓰기 6–10",
+   "pron_roman": "ba-da-sseu-gi 6–10",
+   "display": "badasseugi 6–10 [ba-da-sseu-gi 6–10]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "종로 종로",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "협력 협력",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "독립 독립",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "물난리 물난리",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "심리 심리",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/032_dictation_badasseugi-6-10.mp3",
+   "audio_bytes": 92396,
+   "audio_seconds": 15.31
+  },
+  {
+   "track_no": 33,
+   "id": "sentence-033",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d5_models",
+   "group_label": "Day 5 · Nasal & Liquid Flow: 비음화 and 유음화 — 7 tracks",
+   "day": 5,
+   "hangul": "문장 1–2",
+   "romanization": "munjang 1–2",
+   "pronunciation": "문장 1–2",
+   "pron_roman": "mun-jang 1–2",
+   "display": "munjang 1–2",
+   "sound_changed": false,
+   "meaning_en": "Sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "국물이 뜨거워요. 국물이 뜨거워요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "감사합니다. 감사합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/033_sentence_munjang-1-2.mp3",
+   "audio_bytes": 64172,
+   "audio_seconds": 10.6
+  },
+  {
+   "track_no": 34,
+   "id": "sentence-034",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d5_models",
+   "group_label": "Day 5 · Nasal & Liquid Flow: 비음화 and 유음화 — 7 tracks",
+   "day": 5,
+   "hangul": "문장 3–4",
+   "romanization": "munjang 3–4",
+   "pronunciation": "문장 3–4",
+   "pron_roman": "mun-jang 3–4",
+   "display": "munjang 3–4",
+   "sound_changed": false,
+   "meaning_en": "Sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "설날에 세배를 해요. 설날에 세배를 해요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "종로에 가요. 종로에 가요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/034_sentence_munjang-3-4.mp3",
+   "audio_bytes": 66476,
+   "audio_seconds": 10.98
+  },
+  {
+   "track_no": 35,
+   "id": "sentence-035",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d5_models",
+   "group_label": "Day 5 · Nasal & Liquid Flow: 비음화 and 유음화 — 7 tracks",
+   "day": 5,
+   "hangul": "문장 5",
+   "romanization": "munjang 5",
+   "pronunciation": "문장 5",
+   "pron_roman": "mun-jang 5",
+   "display": "munjang 5",
+   "sound_changed": false,
+   "meaning_en": "Sentence 5, twice",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "같이 협력해요. 같이 협력해요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/035_sentence_munjang-5.mp3",
+   "audio_bytes": 28656,
+   "audio_seconds": 4.78
+  },
+  {
+   "track_no": 36,
+   "id": "pair-036",
+   "kind": "pair",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d6_models",
+   "group_label": "Day 6 · Tense & Aspirated Changes: 경음화 and 격음화 — 7 tracks",
+   "day": 6,
+   "hangul": "학교 · 식당 · 책상 · 좋다 · 놓고 · 국화 · 맏형 · 입학",
+   "romanization": "hakgyo · sikdang · chaeksang · jota · noko · gukwa · matyeong · ipak",
+   "pronunciation": "학꾜 · 식땅 · 책쌍 · 조타 · 노코 · 구콰 · 마텽 · 이팍",
+   "pron_roman": "hak-kkyo · sik-ttang · chaek-ssang · jo-ta · no-ko · gu-kwa · ma-tyeong · i-pak",
+   "display": "hakgyo · sikdang · chaeksang · jota · noko · gukwa · matyeong · ipak [hak-kkyo · sik-ttang · chaek-ssang · jo-ta · no-ko · gu-kwa · ma-tyeong · i-pak]",
+   "sound_changed": true,
+   "meaning_en": "8 tense & aspirated pairs",
+   "detail_en": "8 minimal pairs",
+   "segments": [
+    {
+     "text": "학교. 식당. 책상. 좋다. 놓고. 국화. 맏형. 입학.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-18%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/036_pair_hakgyo-sikdang-chaeksang-jota-noko-gukwa-mat.mp3",
+   "audio_bytes": 90288,
+   "audio_seconds": 15.05
+  },
+  {
+   "track_no": 37,
+   "id": "drill-037",
+   "kind": "drill",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d6_models",
+   "group_label": "Day 6 · Tense & Aspirated Changes: 경음화 and 격음화 — 7 tracks",
+   "day": 6,
+   "hangul": "듣기 문제 1–12",
+   "romanization": "deutgi munje 1–12",
+   "pronunciation": "듣끼 문제 1–12",
+   "pron_roman": "deut-kki mun-je 1–12",
+   "display": "deutgi munje 1–12 [deut-kki mun-je 1–12]",
+   "sound_changed": true,
+   "meaning_en": "Ear drill: which did you hear?",
+   "detail_en": "12 ear-drill items",
+   "segments": [
+    {
+     "text": "학교 학교",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "식당 식당",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "책상 책상",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "좋다 좋다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "놓고 놓고",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "국화 국화",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "입학 입학",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "감사합니다 감사합니다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "할 수 할 수",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "식당 식당",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "맏형 맏형",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "책상 책상",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/037_drill_deutgi-munje-1-12.mp3",
+   "audio_bytes": 239708,
+   "audio_seconds": 39.85
+  },
+  {
+   "track_no": 38,
+   "id": "dictation-038",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d6_models",
+   "group_label": "Day 6 · Tense & Aspirated Changes: 경음화 and 격음화 — 7 tracks",
+   "day": 6,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "학교 학교",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "식당 식당",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "책상 책상",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "좋다 좋다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "놓고 놓고",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/038_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 94556,
+   "audio_seconds": 15.67
+  },
+  {
+   "track_no": 39,
+   "id": "dictation-039",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d6_models",
+   "group_label": "Day 6 · Tense & Aspirated Changes: 경음화 and 격음화 — 7 tracks",
+   "day": 6,
+   "hangul": "받아쓰기 6–10",
+   "romanization": "badasseugi 6–10",
+   "pronunciation": "바다쓰기 6–10",
+   "pron_roman": "ba-da-sseu-gi 6–10",
+   "display": "badasseugi 6–10 [ba-da-sseu-gi 6–10]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "국화 국화",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "맏형 맏형",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "입학 입학",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "할 수 할 수",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "감사합니다 감사합니다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/039_dictation_badasseugi-6-10.mp3",
+   "audio_bytes": 98300,
+   "audio_seconds": 16.3
+  },
+  {
+   "track_no": 40,
+   "id": "sentence-040",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d6_models",
+   "group_label": "Day 6 · Tense & Aspirated Changes: 경음화 and 격음화 — 7 tracks",
+   "day": 6,
+   "hangul": "문장 1–2",
+   "romanization": "munjang 1–2",
+   "pronunciation": "문장 1–2",
+   "pron_roman": "mun-jang 1–2",
+   "display": "munjang 1–2",
+   "sound_changed": false,
+   "meaning_en": "Sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "학교에 가요. 학교에 가요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "식당에서 먹어요. 식당에서 먹어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/040_sentence_munjang-1-2.mp3",
+   "audio_bytes": 63740,
+   "audio_seconds": 10.52
+  },
+  {
+   "track_no": 41,
+   "id": "sentence-041",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d6_models",
+   "group_label": "Day 6 · Tense & Aspirated Changes: 경음화 and 격음화 — 7 tracks",
+   "day": 6,
+   "hangul": "문장 3–4",
+   "romanization": "munjang 3–4",
+   "pronunciation": "문장 3–4",
+   "pron_roman": "mun-jang 3–4",
+   "display": "munjang 3–4",
+   "sound_changed": false,
+   "meaning_en": "Sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "책상 위에 있어요. 책상 위에 있어요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "날씨가 좋다. 날씨가 좋다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/041_sentence_munjang-3-4.mp3",
+   "audio_bytes": 67628,
+   "audio_seconds": 11.17
+  },
+  {
+   "track_no": 42,
+   "id": "sentence-042",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d6_models",
+   "group_label": "Day 6 · Tense & Aspirated Changes: 경음화 and 격음화 — 7 tracks",
+   "day": 6,
+   "hangul": "문장 5",
+   "romanization": "munjang 5",
+   "pronunciation": "문장 5",
+   "pron_roman": "mun-jang 5",
+   "display": "munjang 5",
+   "sound_changed": false,
+   "meaning_en": "Sentence 5, twice",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "입학을 축하해요. 입학을 축하해요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/042_sentence_munjang-5.mp3",
+   "audio_bytes": 28512,
+   "audio_seconds": 4.75
+  },
+  {
+   "track_no": 43,
+   "id": "pair-043",
+   "kind": "pair",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d7_models",
+   "group_label": "Day 7 · Sound-Change Boss Round: Part 1 Final Check — 7 tracks",
+   "day": 7,
+   "hangul": "꽃이 · 국물 · 설날 · 학교 · 좋다 · 값이 · 입학 · 읽어요",
+   "romanization": "kkochi · gungmul · seollal · hakgyo · jota · gapsi · ipak · ilgeoyo",
+   "pronunciation": "꼬치 · 궁물 · 설랄 · 학꾜 · 조타 · 갑씨 · 이팍 · 일거요",
+   "pron_roman": "kko-chi · gung-mul · seol-lal · hak-kkyo · jo-ta · gap-ssi · i-pak · il-geo-yo",
+   "display": "kkochi · gungmul · seollal · hakgyo · jota · gapsi · ipak · ilgeoyo [kko-chi · gung-mul · seol-lal · hak-kkyo · jo-ta · gap-ssi · i-pak · il-geo-yo]",
+   "sound_changed": true,
+   "meaning_en": "8 mixed pairs — all six rules",
+   "detail_en": "8 minimal pairs",
+   "segments": [
+    {
+     "text": "꽃이. 국물. 설날. 학교. 좋다. 값이. 입학. 읽어요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-18%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/043_pair_kkochi-gungmul-seollal-hakgyo-jota-gapsi-ipa.mp3",
+   "audio_bytes": 79632,
+   "audio_seconds": 13.27
+  },
+  {
+   "track_no": 44,
+   "id": "drill-044",
+   "kind": "drill",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d7_models",
+   "group_label": "Day 7 · Sound-Change Boss Round: Part 1 Final Check — 7 tracks",
+   "day": 7,
+   "hangul": "듣기 문제 1–12",
+   "romanization": "deutgi munje 1–12",
+   "pronunciation": "듣끼 문제 1–12",
+   "pron_roman": "deut-kki mun-je 1–12",
+   "display": "deutgi munje 1–12 [deut-kki mun-je 1–12]",
+   "sound_changed": true,
+   "meaning_en": "Ear drill: which did you hear?",
+   "detail_en": "12 ear-drill items",
+   "segments": [
+    {
+     "text": "꽃이 꽃이",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "국물 국물",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "설날 설날",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "학교 학교",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "좋다 좋다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "값이 값이",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "입학 입학",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "읽어요 읽어요",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "한국어 한국어",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "감사합니다 감사합니다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "종로 종로",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "식당 식당",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/044_drill_deutgi-munje-1-12.mp3",
+   "audio_bytes": 240860,
+   "audio_seconds": 40.04
+  },
+  {
+   "track_no": 45,
+   "id": "dictation-045",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d7_models",
+   "group_label": "Day 7 · Sound-Change Boss Round: Part 1 Final Check — 7 tracks",
+   "day": 7,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "꽃이 꽃이",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "국물 국물",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "설날 설날",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "학교 학교",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "좋다 좋다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/045_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 92252,
+   "audio_seconds": 15.29
+  },
+  {
+   "track_no": 46,
+   "id": "dictation-046",
+   "kind": "dictation",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d7_models",
+   "group_label": "Day 7 · Sound-Change Boss Round: Part 1 Final Check — 7 tracks",
+   "day": 7,
+   "hangul": "받아쓰기 6–10",
+   "romanization": "badasseugi 6–10",
+   "pronunciation": "바다쓰기 6–10",
+   "pron_roman": "ba-da-sseu-gi 6–10",
+   "display": "badasseugi 6–10 [ba-da-sseu-gi 6–10]",
+   "sound_changed": true,
+   "meaning_en": "Dictation: five words",
+   "detail_en": "5 words, twice each",
+   "segments": [
+    {
+     "text": "값이 값이",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "입학 입학",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "읽어요 읽어요",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "한국어 한국어",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "감사합니다 감사합니다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/046_dictation_badasseugi-6-10.mp3",
+   "audio_bytes": 98588,
+   "audio_seconds": 16.34
+  },
+  {
+   "track_no": 47,
+   "id": "sentence-047",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d7_models",
+   "group_label": "Day 7 · Sound-Change Boss Round: Part 1 Final Check — 7 tracks",
+   "day": 7,
+   "hangul": "문장 1–2",
+   "romanization": "munjang 1–2",
+   "pronunciation": "문장 1–2",
+   "pron_roman": "mun-jang 1–2",
+   "display": "munjang 1–2",
+   "sound_changed": false,
+   "meaning_en": "Sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "꽃이 예뻐요. 꽃이 예뻐요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "국물이 뜨거워요. 국물이 뜨거워요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/047_sentence_munjang-1-2.mp3",
+   "audio_bytes": 66764,
+   "audio_seconds": 11.03
+  },
+  {
+   "track_no": 48,
+   "id": "sentence-048",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d7_models",
+   "group_label": "Day 7 · Sound-Change Boss Round: Part 1 Final Check — 7 tracks",
+   "day": 7,
+   "hangul": "문장 3–4",
+   "romanization": "munjang 3–4",
+   "pronunciation": "문장 3–4",
+   "pron_roman": "mun-jang 3–4",
+   "display": "munjang 3–4",
+   "sound_changed": false,
+   "meaning_en": "Sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "학교에 가요. 학교에 가요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "감사합니다. 감사합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/048_sentence_munjang-3-4.mp3",
+   "audio_bytes": 61436,
+   "audio_seconds": 10.14
+  },
+  {
+   "track_no": 49,
+   "id": "sentence-049",
+   "kind": "sentence",
+   "category": "01_part1",
+   "category_label": "Part 1 · Sound Recognition & Minimal Pairs",
+   "group": "d7_models",
+   "group_label": "Day 7 · Sound-Change Boss Round: Part 1 Final Check — 7 tracks",
+   "day": 7,
+   "hangul": "문장 5",
+   "romanization": "munjang 5",
+   "pronunciation": "문장 5",
+   "pron_roman": "mun-jang 5",
+   "display": "munjang 5",
+   "sound_changed": false,
+   "meaning_en": "Sentence 5, twice",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "설날에 세배를 해요. 설날에 세배를 해요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/049_sentence_munjang-5.mp3",
+   "audio_bytes": 30096,
+   "audio_seconds": 5.02
+  },
+  {
+   "track_no": 50,
+   "id": "slow-050",
+   "kind": "slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d8_models",
+   "group_label": "Day 8 · At the Café: Ordering Drinks & Takeaway — 8 tracks",
+   "day": 8,
+   "hangul": "대화 — 느린 말",
+   "romanization": "daehwa — neurin mal",
+   "pronunciation": "대화 — 느린 말",
+   "pron_roman": "dae-hwa — neu-rin mal",
+   "display": "daehwa — neurin mal",
+   "sound_changed": false,
+   "meaning_en": "Dialogue at slow speed",
+   "detail_en": "dialogue at slow speed (8 lines)",
+   "segments": [
+    {
+     "text": "어서 오세요. 주문하시겠어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 아메리카노 한 잔 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "따뜻한 걸로 드릴까요, 아이스로 드릴까요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "아이스로 주세요. 큰 걸로 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "큰 아이스 아메리카노 한 잔, 사천오백 원입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "카드로 할게요. 영수증은 필요 없어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 잠시만 기다려 주세요. 포장인가요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 포장해 주세요. 감사합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/050_slow_daehwa-neurin-mal.mp3",
+   "audio_bytes": 344972,
+   "audio_seconds": 57.4
+  },
+  {
+   "track_no": 51,
+   "id": "natural-051",
+   "kind": "natural",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d8_models",
+   "group_label": "Day 8 · At the Café: Ordering Drinks & Takeaway — 8 tracks",
+   "day": 8,
+   "hangul": "대화 — 자연 말",
+   "romanization": "daehwa — jayeon mal",
+   "pronunciation": "대화 — 자연 말",
+   "pron_roman": "dae-hwa — ja-yeon mal",
+   "display": "daehwa — jayeon mal",
+   "sound_changed": false,
+   "meaning_en": "Dialogue at natural speed",
+   "detail_en": "dialogue at natural speed (8 lines)",
+   "segments": [
+    {
+     "text": "어서 오세요. 주문하시겠어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 아메리카노 한 잔 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "따뜻한 걸로 드릴까요, 아이스로 드릴까요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "아이스로 주세요. 큰 걸로 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "큰 아이스 아메리카노 한 잔, 사천오백 원입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "카드로 할게요. 영수증은 필요 없어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 잠시만 기다려 주세요. 포장인가요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 포장해 주세요. 감사합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/051_natural_daehwa-jayeon-mal.mp3",
+   "audio_bytes": 259724,
+   "audio_seconds": 43.19
+  },
+  {
+   "track_no": 52,
+   "id": "keyinfo-052",
+   "kind": "keyinfo",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d8_models",
+   "group_label": "Day 8 · At the Café: Ordering Drinks & Takeaway — 8 tracks",
+   "day": 8,
+   "hangul": "핵심 정보 1–10",
+   "romanization": "haeksim jeongbo 1–10",
+   "pronunciation": "핵씸 정보 1–10",
+   "pron_roman": "haek-ssim jeong-bo 1–10",
+   "display": "haeksim jeongbo 1–10 [haek-ssim jeong-bo 1–10]",
+   "sound_changed": true,
+   "meaning_en": "Key information drill — ten answers",
+   "detail_en": "10 key-information items",
+   "segments": [
+    {
+     "text": "아메리카노 아메리카노",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "아이스 아이스",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "큰 것 큰 것",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "사천오백 원 사천오백 원",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "카드 카드",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "아니요 아니요",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "포장 포장",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "4,500 4,500",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "아메리카노 아메리카노",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "카드 카드",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/052_keyinfo_haeksim-jeongbo-1-10.mp3",
+   "audio_bytes": 212924,
+   "audio_seconds": 35.39
+  },
+  {
+   "track_no": 53,
+   "id": "blanks-053",
+   "kind": "blanks",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d8_models",
+   "group_label": "Day 8 · At the Café: Ordering Drinks & Takeaway — 8 tracks",
+   "day": 8,
+   "hangul": "빈칸 1–10",
+   "romanization": "binkan 1–10",
+   "pronunciation": "빈칸 1–10",
+   "pron_roman": "bin-kan 1–10",
+   "display": "binkan 1–10",
+   "sound_changed": false,
+   "meaning_en": "Fill-in the blanks — ten sentences",
+   "detail_en": "10 sentences, twice each",
+   "segments": [
+    {
+     "text": "어서 오세요. 주문하시겠어요? 어서 오세요. 주문하시겠어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "아메리카노 한 잔 주세요. 아메리카노 한 잔 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "따뜻한 걸로 드릴까요, 아이스로 드릴까요? 따뜻한 걸로 드릴까요, 아이스로 드릴까요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "아이스로 주세요. 아이스로 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "큰 걸로 주세요. 큰 걸로 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "큰 아이스 아메리카노 한 잔, 사천오백 원입니다. 큰 아이스 아메리카노 한 잔, 사천오백 원입니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "카드로 할게요. 카드로 할게요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "영수증은 필요 없어요. 영수증은 필요 없어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "잠시만 기다려 주세요. 잠시만 기다려 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "포장해 주세요. 포장해 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/053_blanks_binkan-1-10.mp3",
+   "audio_bytes": 448796,
+   "audio_seconds": 74.7
+  },
+  {
+   "track_no": 54,
+   "id": "dictation-054",
+   "kind": "dictation",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d8_models",
+   "group_label": "Day 8 · At the Café: Ordering Drinks & Takeaway — 8 tracks",
+   "day": 8,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — five lines",
+   "detail_en": "5 lines, twice each",
+   "segments": [
+    {
+     "text": "아메리카노 한 잔 주세요. 아메리카노 한 잔 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "아이스로 주세요. 아이스로 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "큰 걸로 주세요. 큰 걸로 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "사천오백 원입니다. 사천오백 원입니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "카드로 할게요. 카드로 할게요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/054_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 179660,
+   "audio_seconds": 29.86
+  },
+  {
+   "track_no": 55,
+   "id": "words-055",
+   "kind": "words",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d8_models",
+   "group_label": "Day 8 · At the Café: Ordering Drinks & Takeaway — 8 tracks",
+   "day": 8,
+   "hangul": "단어 6개",
+   "romanization": "daneo 6gae",
+   "pronunciation": "다너 6개",
+   "pron_roman": "da-neo 6gae",
+   "display": "daneo 6gae [da-neo 6gae]",
+   "sound_changed": true,
+   "meaning_en": "Six key words",
+   "detail_en": "6 key words, twice each",
+   "segments": [
+    {
+     "text": "아메리카노 아메리카노",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "라테 라테",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "따뜻한 따뜻한",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "아이스 아이스",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "포장 포장",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "영수증 영수증",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/055_words_daneo-6gae.mp3",
+   "audio_bytes": 123212,
+   "audio_seconds": 20.44
+  },
+  {
+   "track_no": 56,
+   "id": "sentence-056",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d8_models",
+   "group_label": "Day 8 · At the Café: Ordering Drinks & Takeaway — 8 tracks",
+   "day": 8,
+   "hangul": "핵심 문장 1–2",
+   "romanization": "haeksim munjang 1–2",
+   "pronunciation": "핵씸 문장 1–2",
+   "pron_roman": "haek-ssim mun-jang 1–2",
+   "display": "haeksim munjang 1–2 [haek-ssim mun-jang 1–2]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "아이스로 주세요. 아이스로 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "큰 걸로 주세요. 큰 걸로 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/056_sentence_haeksim-munjang-1-2.mp3",
+   "audio_bytes": 65468,
+   "audio_seconds": 10.81
+  },
+  {
+   "track_no": 57,
+   "id": "sentence-057",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d8_models",
+   "group_label": "Day 8 · At the Café: Ordering Drinks & Takeaway — 8 tracks",
+   "day": 8,
+   "hangul": "핵심 문장 3–4",
+   "romanization": "haeksim munjang 3–4",
+   "pronunciation": "핵씸 문장 3–4",
+   "pron_roman": "haek-ssim mun-jang 3–4",
+   "display": "haeksim munjang 3–4 [haek-ssim mun-jang 3–4]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "카드로 할게요. 카드로 할게요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "포장해 주세요. 포장해 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/057_sentence_haeksim-munjang-3-4.mp3",
+   "audio_bytes": 62444,
+   "audio_seconds": 10.31
+  },
+  {
+   "track_no": 58,
+   "id": "slow-058",
+   "kind": "slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d9_models",
+   "group_label": "Day 9 · At the Convenience Store & Supermarket: Prices, Bags & Change — 8 tracks",
+   "day": 9,
+   "hangul": "대화 — 느린 말",
+   "romanization": "daehwa — neurin mal",
+   "pronunciation": "대화 — 느린 말",
+   "pron_roman": "dae-hwa — neu-rin mal",
+   "display": "daehwa — neurin mal",
+   "sound_changed": false,
+   "meaning_en": "Dialogue at slow speed",
+   "detail_en": "dialogue at slow speed (8 lines)",
+   "segments": [
+    {
+     "text": "어서 오세요. 찾으시는 거 있으세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 우유 한 개랑 사과 세 개 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "우유는 이쪽에 있어요. 봉투 필요하세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 봉투 하나 주세요. 모두 얼마예요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "우유는 이천 원, 사과는 세 개에 삼천 원이에요. 모두 오천 원입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "현금으로 낼게요. 만 원이요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "오천 원 거슬러 드릴게요. 감사합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "감사합니다. 좋은 하루 보내세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/058_slow_daehwa-neurin-mal.mp3",
+   "audio_bytes": 372476,
+   "audio_seconds": 61.98
+  },
+  {
+   "track_no": 59,
+   "id": "natural-059",
+   "kind": "natural",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d9_models",
+   "group_label": "Day 9 · At the Convenience Store & Supermarket: Prices, Bags & Change — 8 tracks",
+   "day": 9,
+   "hangul": "대화 — 자연 말",
+   "romanization": "daehwa — jayeon mal",
+   "pronunciation": "대화 — 자연 말",
+   "pron_roman": "dae-hwa — ja-yeon mal",
+   "display": "daehwa — jayeon mal",
+   "sound_changed": false,
+   "meaning_en": "Dialogue at natural speed",
+   "detail_en": "dialogue at natural speed (8 lines)",
+   "segments": [
+    {
+     "text": "어서 오세요. 찾으시는 거 있으세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 우유 한 개랑 사과 세 개 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "우유는 이쪽에 있어요. 봉투 필요하세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 봉투 하나 주세요. 모두 얼마예요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "우유는 이천 원, 사과는 세 개에 삼천 원이에요. 모두 오천 원입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "현금으로 낼게요. 만 원이요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "오천 원 거슬러 드릴게요. 감사합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "감사합니다. 좋은 하루 보내세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/059_natural_daehwa-jayeon-mal.mp3",
+   "audio_bytes": 279308,
+   "audio_seconds": 46.45
+  },
+  {
+   "track_no": 60,
+   "id": "keyinfo-060",
+   "kind": "keyinfo",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d9_models",
+   "group_label": "Day 9 · At the Convenience Store & Supermarket: Prices, Bags & Change — 8 tracks",
+   "day": 9,
+   "hangul": "핵심 정보 1–10",
+   "romanization": "haeksim jeongbo 1–10",
+   "pronunciation": "핵씸 정보 1–10",
+   "pron_roman": "haek-ssim jeong-bo 1–10",
+   "display": "haeksim jeongbo 1–10 [haek-ssim jeong-bo 1–10]",
+   "sound_changed": true,
+   "meaning_en": "Key information drill — ten answers",
+   "detail_en": "10 key-information items",
+   "segments": [
+    {
+     "text": "우유와 사과 우유와 사과",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "세 개 세 개",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "네, 봉투 하나 네, 봉투 하나",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "이천 원 이천 원",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "삼천 원 삼천 원",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오천 원 오천 원",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "현금 현금",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "만 원 만 원",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오천 원 오천 원",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "5,000 5,000",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/060_keyinfo_haeksim-jeongbo-1-10.mp3",
+   "audio_bytes": 227036,
+   "audio_seconds": 37.74
+  },
+  {
+   "track_no": 61,
+   "id": "blanks-061",
+   "kind": "blanks",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d9_models",
+   "group_label": "Day 9 · At the Convenience Store & Supermarket: Prices, Bags & Change — 8 tracks",
+   "day": 9,
+   "hangul": "빈칸 1–10",
+   "romanization": "binkan 1–10",
+   "pronunciation": "빈칸 1–10",
+   "pron_roman": "bin-kan 1–10",
+   "display": "binkan 1–10",
+   "sound_changed": false,
+   "meaning_en": "Fill-in the blanks — ten sentences",
+   "detail_en": "10 sentences, twice each",
+   "segments": [
+    {
+     "text": "찾으시는 거 있으세요? 찾으시는 거 있으세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "우유 한 개랑 사과 세 개 주세요. 우유 한 개랑 사과 세 개 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "봉투 필요하세요? 봉투 필요하세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "모두 얼마예요? 모두 얼마예요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "우유는 이천 원이에요. 우유는 이천 원이에요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "사과는 세 개에 삼천 원이에요. 사과는 세 개에 삼천 원이에요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "모두 오천 원입니다. 모두 오천 원입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "현금으로 낼게요. 현금으로 낼게요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "만 원이요. 만 원이요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오천 원 거슬러 드릴게요. 오천 원 거슬러 드릴게요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/061_blanks_binkan-1-10.mp3",
+   "audio_bytes": 396380,
+   "audio_seconds": 65.96
+  },
+  {
+   "track_no": 62,
+   "id": "dictation-062",
+   "kind": "dictation",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d9_models",
+   "group_label": "Day 9 · At the Convenience Store & Supermarket: Prices, Bags & Change — 8 tracks",
+   "day": 9,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — five lines",
+   "detail_en": "5 lines, twice each",
+   "segments": [
+    {
+     "text": "우유 한 개랑 사과 세 개 주세요. 우유 한 개랑 사과 세 개 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "봉투 필요하세요? 봉투 필요하세요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "모두 얼마예요? 모두 얼마예요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "모두 오천 원입니다. 모두 오천 원입니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오천 원 거슬러 드릴게요. 오천 원 거슬러 드릴게요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/062_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 196364,
+   "audio_seconds": 32.64
+  },
+  {
+   "track_no": 63,
+   "id": "words-063",
+   "kind": "words",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d9_models",
+   "group_label": "Day 9 · At the Convenience Store & Supermarket: Prices, Bags & Change — 8 tracks",
+   "day": 9,
+   "hangul": "단어 6개",
+   "romanization": "daneo 6gae",
+   "pronunciation": "다너 6개",
+   "pron_roman": "da-neo 6gae",
+   "display": "daneo 6gae [da-neo 6gae]",
+   "sound_changed": true,
+   "meaning_en": "Six key words",
+   "detail_en": "6 key words, twice each",
+   "segments": [
+    {
+     "text": "봉투 봉투",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "현금 현금",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "거스름돈 거스름돈",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "할인 할인",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "계산 계산",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "과일 과일",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/063_words_daneo-6gae.mp3",
+   "audio_bytes": 116156,
+   "audio_seconds": 19.26
+  },
+  {
+   "track_no": 64,
+   "id": "sentence-064",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d9_models",
+   "group_label": "Day 9 · At the Convenience Store & Supermarket: Prices, Bags & Change — 8 tracks",
+   "day": 9,
+   "hangul": "핵심 문장 1–2",
+   "romanization": "haeksim munjang 1–2",
+   "pronunciation": "핵씸 문장 1–2",
+   "pron_roman": "haek-ssim mun-jang 1–2",
+   "display": "haeksim munjang 1–2 [haek-ssim mun-jang 1–2]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "봉투 하나 주세요. 봉투 하나 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "모두 얼마예요? 모두 얼마예요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/064_sentence_haeksim-munjang-1-2.mp3",
+   "audio_bytes": 68636,
+   "audio_seconds": 11.34
+  },
+  {
+   "track_no": 65,
+   "id": "sentence-065",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d9_models",
+   "group_label": "Day 9 · At the Convenience Store & Supermarket: Prices, Bags & Change — 8 tracks",
+   "day": 9,
+   "hangul": "핵심 문장 3–4",
+   "romanization": "haeksim munjang 3–4",
+   "pronunciation": "핵씸 문장 3–4",
+   "pron_roman": "haek-ssim mun-jang 3–4",
+   "display": "haeksim munjang 3–4 [haek-ssim mun-jang 3–4]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "현금으로 낼게요. 현금으로 낼게요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오천 원 거슬러 드릴게요. 오천 원 거슬러 드릴게요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/065_sentence_haeksim-munjang-3-4.mp3",
+   "audio_bytes": 76844,
+   "audio_seconds": 12.71
+  },
+  {
+   "track_no": 66,
+   "id": "slow-066",
+   "kind": "slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d10_models",
+   "group_label": "Day 10 · Subway & Bus Announcements: Stations, Doors & Transfers — 8 tracks",
+   "day": 10,
+   "hangul": "안내방송 — 느린 말",
+   "romanization": "annaebangsong — neurin mal",
+   "pronunciation": "안내방송 — 느린 말",
+   "pron_roman": "an-nae-bang-song — neu-rin mal",
+   "display": "annaebangsong — neurin mal",
+   "sound_changed": false,
+   "meaning_en": "Announcement dialogue at slow speed",
+   "detail_en": "dialogue at slow speed (8 lines)",
+   "segments": [
+    {
+     "text": "이번 역은 시청, 시청역입니다. 내리실 문은 오른쪽입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "저기요, 시청역에서 갈아타야 해요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 일 호선으로 환승하시면 됩니다. 환승 통로는 삼 번 출구 쪽에 있습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "삼 번 출구요? 감사합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "다음 역은 서울역, 서울역입니다. 내리실 분은 미리 준비하세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "서울역에서 내려요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "이번 역이 서울역입니다. 하차하실 문은 오른쪽입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "감사합니다. 조심히 내릴게요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/066_slow_annaebangsong-neurin-mal.mp3",
+   "audio_bytes": 388172,
+   "audio_seconds": 64.6
+  },
+  {
+   "track_no": 67,
+   "id": "natural-067",
+   "kind": "natural",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d10_models",
+   "group_label": "Day 10 · Subway & Bus Announcements: Stations, Doors & Transfers — 8 tracks",
+   "day": 10,
+   "hangul": "안내방송 — 자연 말",
+   "romanization": "annaebangsong — jayeon mal",
+   "pronunciation": "안내방송 — 자연 말",
+   "pron_roman": "an-nae-bang-song — ja-yeon mal",
+   "display": "annaebangsong — jayeon mal",
+   "sound_changed": false,
+   "meaning_en": "Announcement dialogue at natural speed",
+   "detail_en": "dialogue at natural speed (8 lines)",
+   "segments": [
+    {
+     "text": "이번 역은 시청, 시청역입니다. 내리실 문은 오른쪽입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "저기요, 시청역에서 갈아타야 해요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 일 호선으로 환승하시면 됩니다. 환승 통로는 삼 번 출구 쪽에 있습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "삼 번 출구요? 감사합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "다음 역은 서울역, 서울역입니다. 내리실 분은 미리 준비하세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "서울역에서 내려요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "이번 역이 서울역입니다. 하차하실 문은 오른쪽입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "감사합니다. 조심히 내릴게요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/067_natural_annaebangsong-jayeon-mal.mp3",
+   "audio_bytes": 290828,
+   "audio_seconds": 48.37
+  },
+  {
+   "track_no": 68,
+   "id": "keyinfo-068",
+   "kind": "keyinfo",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d10_models",
+   "group_label": "Day 10 · Subway & Bus Announcements: Stations, Doors & Transfers — 8 tracks",
+   "day": 10,
+   "hangul": "핵심 정보 1–10",
+   "romanization": "haeksim jeongbo 1–10",
+   "pronunciation": "핵씸 정보 1–10",
+   "pron_roman": "haek-ssim jeong-bo 1–10",
+   "display": "haeksim jeongbo 1–10 [haek-ssim jeong-bo 1–10]",
+   "sound_changed": true,
+   "meaning_en": "Key information drill — ten answers",
+   "detail_en": "10 key-information items",
+   "segments": [
+    {
+     "text": "시청 시청",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오른쪽 오른쪽",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "네 네",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "일 호선 일 호선",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "삼 번 출구 쪽 삼 번 출구 쪽",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "서울역 서울역",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "미리 준비하세요 미리 준비하세요",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "3 3",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "환승 환승",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "다음 역 다음 역",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/068_keyinfo_haeksim-jeongbo-1-10.mp3",
+   "audio_bytes": 213932,
+   "audio_seconds": 35.56
+  },
+  {
+   "track_no": 69,
+   "id": "blanks-069",
+   "kind": "blanks",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d10_models",
+   "group_label": "Day 10 · Subway & Bus Announcements: Stations, Doors & Transfers — 8 tracks",
+   "day": 10,
+   "hangul": "빈칸 1–10",
+   "romanization": "binkan 1–10",
+   "pronunciation": "빈칸 1–10",
+   "pron_roman": "bin-kan 1–10",
+   "display": "binkan 1–10",
+   "sound_changed": false,
+   "meaning_en": "Fill-in the blanks — ten sentences",
+   "detail_en": "10 sentences, twice each",
+   "segments": [
+    {
+     "text": "이번 역은 시청역입니다. 이번 역은 시청역입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "내리실 문은 오른쪽입니다. 내리실 문은 오른쪽입니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "시청역에서 갈아타야 해요? 시청역에서 갈아타야 해요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "일 호선으로 환승하시면 됩니다. 일 호선으로 환승하시면 됩니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "환승 통로는 삼 번 출구 쪽에 있습니다. 환승 통로는 삼 번 출구 쪽에 있습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "삼 번 출구요? 삼 번 출구요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "다음 역은 서울역, 서울역입니다. 다음 역은 서울역, 서울역입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "내리실 분은 미리 준비하세요. 내리실 분은 미리 준비하세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "다음 역은 서울역입니다. 다음 역은 서울역입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "하차하실 문은 오른쪽입니다. 하차하실 문은 오른쪽입니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/069_blanks_binkan-1-10.mp3",
+   "audio_bytes": 465788,
+   "audio_seconds": 77.53
+  },
+  {
+   "track_no": 70,
+   "id": "dictation-070",
+   "kind": "dictation",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d10_models",
+   "group_label": "Day 10 · Subway & Bus Announcements: Stations, Doors & Transfers — 8 tracks",
+   "day": 10,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — five lines",
+   "detail_en": "5 lines, twice each",
+   "segments": [
+    {
+     "text": "이번 역은 시청역입니다. 이번 역은 시청역입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "내리실 문은 오른쪽입니다. 내리실 문은 오른쪽입니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "일 호선으로 환승하시면 됩니다. 일 호선으로 환승하시면 됩니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "다음 역은 서울역입니다. 다음 역은 서울역입니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "내리실 분은 미리 준비하세요. 내리실 분은 미리 준비하세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/070_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 221708,
+   "audio_seconds": 36.86
+  },
+  {
+   "track_no": 71,
+   "id": "words-071",
+   "kind": "words",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d10_models",
+   "group_label": "Day 10 · Subway & Bus Announcements: Stations, Doors & Transfers — 8 tracks",
+   "day": 10,
+   "hangul": "단어 6개",
+   "romanization": "daneo 6gae",
+   "pronunciation": "다너 6개",
+   "pron_roman": "da-neo 6gae",
+   "display": "daneo 6gae [da-neo 6gae]",
+   "sound_changed": true,
+   "meaning_en": "Six key words",
+   "detail_en": "6 key words, twice each",
+   "segments": [
+    {
+     "text": "승강장 승강장",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "환승 환승",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "하차 하차",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "출구 출구",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "도착 도착",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "노선 노선",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/071_words_daneo-6gae.mp3",
+   "audio_bytes": 117452,
+   "audio_seconds": 19.48
+  },
+  {
+   "track_no": 72,
+   "id": "sentence-072",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d10_models",
+   "group_label": "Day 10 · Subway & Bus Announcements: Stations, Doors & Transfers — 8 tracks",
+   "day": 10,
+   "hangul": "핵심 문장 1–2",
+   "romanization": "haeksim munjang 1–2",
+   "pronunciation": "핵씸 문장 1–2",
+   "pron_roman": "haek-ssim mun-jang 1–2",
+   "display": "haeksim munjang 1–2 [haek-ssim mun-jang 1–2]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "이번 역은 시청역입니다. 이번 역은 시청역입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "내리실 문은 오른쪽입니다. 내리실 문은 오른쪽입니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/072_sentence_haeksim-munjang-1-2.mp3",
+   "audio_bytes": 85196,
+   "audio_seconds": 14.1
+  },
+  {
+   "track_no": 73,
+   "id": "sentence-073",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d10_models",
+   "group_label": "Day 10 · Subway & Bus Announcements: Stations, Doors & Transfers — 8 tracks",
+   "day": 10,
+   "hangul": "핵심 문장 3–4",
+   "romanization": "haeksim munjang 3–4",
+   "pronunciation": "핵씸 문장 3–4",
+   "pron_roman": "haek-ssim mun-jang 3–4",
+   "display": "haeksim munjang 3–4 [haek-ssim mun-jang 3–4]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "일 호선으로 환승하시면 됩니다. 일 호선으로 환승하시면 됩니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "다음 역은 서울역입니다. 다음 역은 서울역입니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/073_sentence_haeksim-munjang-3-4.mp3",
+   "audio_bytes": 88652,
+   "audio_seconds": 14.68
+  },
+  {
+   "track_no": 74,
+   "id": "slow-074",
+   "kind": "slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d11_models",
+   "group_label": "Day 11 · At the Restaurant: Menus, Orders & Requests — 8 tracks",
+   "day": 11,
+   "hangul": "대화 — 느린 말",
+   "romanization": "daehwa — neurin mal",
+   "pronunciation": "대화 — 느린 말",
+   "pron_roman": "dae-hwa — neu-rin mal",
+   "display": "daehwa — neurin mal",
+   "sound_changed": false,
+   "meaning_en": "Dialogue at slow speed",
+   "detail_en": "dialogue at slow speed (8 lines)",
+   "segments": [
+    {
+     "text": "어서 오세요. 몇 분이세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "두 명이요. 창가 자리 있어요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 이쪽으로 오세요. 메뉴 여기 있습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "비빔밥 하나랑 김치찌개 하나 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "맵게 드릴까요, 안 맵게 드릴까요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "하나는 보통으로, 하나는 안 맵게 해 주세요. 물 좀 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 잠시만 기다려 주세요. 음식 나왔습니다. 맛있게 드세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "감사합니다. 계산서 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/074_slow_daehwa-neurin-mal.mp3",
+   "audio_bytes": 368588,
+   "audio_seconds": 61.33
+  },
+  {
+   "track_no": 75,
+   "id": "natural-075",
+   "kind": "natural",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d11_models",
+   "group_label": "Day 11 · At the Restaurant: Menus, Orders & Requests — 8 tracks",
+   "day": 11,
+   "hangul": "대화 — 자연 말",
+   "romanization": "daehwa — jayeon mal",
+   "pronunciation": "대화 — 자연 말",
+   "pron_roman": "dae-hwa — ja-yeon mal",
+   "display": "daehwa — jayeon mal",
+   "sound_changed": false,
+   "meaning_en": "Dialogue at natural speed",
+   "detail_en": "dialogue at natural speed (8 lines)",
+   "segments": [
+    {
+     "text": "어서 오세요. 몇 분이세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "두 명이요. 창가 자리 있어요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 이쪽으로 오세요. 메뉴 여기 있습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "비빔밥 하나랑 김치찌개 하나 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "맵게 드릴까요, 안 맵게 드릴까요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "하나는 보통으로, 하나는 안 맵게 해 주세요. 물 좀 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 잠시만 기다려 주세요. 음식 나왔습니다. 맛있게 드세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "감사합니다. 계산서 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/075_natural_daehwa-jayeon-mal.mp3",
+   "audio_bytes": 276716,
+   "audio_seconds": 46.02
+  },
+  {
+   "track_no": 76,
+   "id": "keyinfo-076",
+   "kind": "keyinfo",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d11_models",
+   "group_label": "Day 11 · At the Restaurant: Menus, Orders & Requests — 8 tracks",
+   "day": 11,
+   "hangul": "핵심 정보 1–10",
+   "romanization": "haeksim jeongbo 1–10",
+   "pronunciation": "핵씸 정보 1–10",
+   "pron_roman": "haek-ssim jeong-bo 1–10",
+   "display": "haeksim jeongbo 1–10 [haek-ssim jeong-bo 1–10]",
+   "sound_changed": true,
+   "meaning_en": "Key information drill — ten answers",
+   "detail_en": "10 key-information items",
+   "segments": [
+    {
+     "text": "두 명 두 명",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "창가 자리 창가 자리",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "비빔밥과 김치찌개 비빔밥과 김치찌개",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "두 개 두 개",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "안 맵게 안 맵게",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "물 물",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "맛있게 드세요 맛있게 드세요",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "계산서 계산서",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "두 명 두 명",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "메뉴 메뉴",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/076_keyinfo_haeksim-jeongbo-1-10.mp3",
+   "audio_bytes": 221276,
+   "audio_seconds": 36.78
+  },
+  {
+   "track_no": 77,
+   "id": "blanks-077",
+   "kind": "blanks",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d11_models",
+   "group_label": "Day 11 · At the Restaurant: Menus, Orders & Requests — 8 tracks",
+   "day": 11,
+   "hangul": "빈칸 1–10",
+   "romanization": "binkan 1–10",
+   "pronunciation": "빈칸 1–10",
+   "pron_roman": "bin-kan 1–10",
+   "display": "binkan 1–10",
+   "sound_changed": false,
+   "meaning_en": "Fill-in the blanks — ten sentences",
+   "detail_en": "10 sentences, twice each",
+   "segments": [
+    {
+     "text": "몇 분이세요? 몇 분이세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "두 명이요. 두 명이요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "창가 자리 있어요? 창가 자리 있어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "메뉴 여기 있습니다. 메뉴 여기 있습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "비빔밥 하나랑 김치찌개 하나 주세요. 비빔밥 하나랑 김치찌개 하나 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "맵게 드릴까요, 안 맵게 드릴까요? 맵게 드릴까요, 안 맵게 드릴까요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "하나는 보통으로, 하나는 안 맵게 해 주세요. 하나는 보통으로, 하나는 안 맵게 해 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "물 좀 주세요. 물 좀 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "음식 나왔습니다. 맛있게 드세요. 음식 나왔습니다. 맛있게 드세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "계산서 주세요. 계산서 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/077_blanks_binkan-1-10.mp3",
+   "audio_bytes": 441308,
+   "audio_seconds": 73.45
+  },
+  {
+   "track_no": 78,
+   "id": "dictation-078",
+   "kind": "dictation",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d11_models",
+   "group_label": "Day 11 · At the Restaurant: Menus, Orders & Requests — 8 tracks",
+   "day": 11,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — five lines",
+   "detail_en": "5 lines, twice each",
+   "segments": [
+    {
+     "text": "몇 분이세요? 몇 분이세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "두 명이요. 창가 자리 있어요? 두 명이요. 창가 자리 있어요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "비빔밥 하나랑 김치찌개 하나 주세요. 비빔밥 하나랑 김치찌개 하나 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "물 좀 주세요. 물 좀 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "계산서 주세요. 계산서 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/078_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 212348,
+   "audio_seconds": 35.3
+  },
+  {
+   "track_no": 79,
+   "id": "words-079",
+   "kind": "words",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d11_models",
+   "group_label": "Day 11 · At the Restaurant: Menus, Orders & Requests — 8 tracks",
+   "day": 11,
+   "hangul": "단어 6개",
+   "romanization": "daneo 6gae",
+   "pronunciation": "다너 6개",
+   "pron_roman": "da-neo 6gae",
+   "display": "daneo 6gae [da-neo 6gae]",
+   "sound_changed": true,
+   "meaning_en": "Six key words",
+   "detail_en": "6 key words, twice each",
+   "segments": [
+    {
+     "text": "몇 분 몇 분",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "메뉴 메뉴",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "추천 추천",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "물 물",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "계산서 계산서",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "맛있어요 맛있어요",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/079_words_daneo-6gae.mp3",
+   "audio_bytes": 118604,
+   "audio_seconds": 19.67
+  },
+  {
+   "track_no": 80,
+   "id": "sentence-080",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d11_models",
+   "group_label": "Day 11 · At the Restaurant: Menus, Orders & Requests — 8 tracks",
+   "day": 11,
+   "hangul": "핵심 문장 1–2",
+   "romanization": "haeksim munjang 1–2",
+   "pronunciation": "핵씸 문장 1–2",
+   "pron_roman": "haek-ssim mun-jang 1–2",
+   "display": "haeksim munjang 1–2 [haek-ssim mun-jang 1–2]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "몇 분이세요? 몇 분이세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "창가 자리 있어요? 창가 자리 있어요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/080_sentence_haeksim-munjang-1-2.mp3",
+   "audio_bytes": 66476,
+   "audio_seconds": 10.98
+  },
+  {
+   "track_no": 81,
+   "id": "sentence-081",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d11_models",
+   "group_label": "Day 11 · At the Restaurant: Menus, Orders & Requests — 8 tracks",
+   "day": 11,
+   "hangul": "핵심 문장 3–4",
+   "romanization": "haeksim munjang 3–4",
+   "pronunciation": "핵씸 문장 3–4",
+   "pron_roman": "haek-ssim mun-jang 3–4",
+   "display": "haeksim munjang 3–4 [haek-ssim mun-jang 3–4]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "물 좀 주세요. 물 좀 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "계산서 주세요. 계산서 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/081_sentence_haeksim-munjang-3-4.mp3",
+   "audio_bytes": 67052,
+   "audio_seconds": 11.08
+  },
+  {
+   "track_no": 82,
+   "id": "slow-082",
+   "kind": "slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d12_models",
+   "group_label": "Day 12 · On the Phone: Names, Numbers & Messages — 8 tracks",
+   "day": 12,
+   "hangul": "대화 — 느린 말",
+   "romanization": "daehwa — neurin mal",
+   "pronunciation": "대화 — 느린 말",
+   "pron_roman": "dae-hwa — neu-rin mal",
+   "display": "daehwa — neurin mal",
+   "sound_changed": false,
+   "meaning_en": "Dialogue at slow speed",
+   "detail_en": "dialogue at slow speed (8 lines)",
+   "segments": [
+    {
+     "text": "여보세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "여보세요. 수진 씨 계세요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 수진이에요. 누구세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "저 민호예요. 지금 통화 괜찮아요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 괜찮아요. 무슨 일이세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "오늘 약속 시간을 바꿀 수 있어요? 세 시 대신 네 시에 만나요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 좋아요. 그럼 네 시에 학교 앞에서 만나요. 늦으면 문자 보내 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "알겠어요. 네 시에 봐요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/082_slow_daehwa-neurin-mal.mp3",
+   "audio_bytes": 372764,
+   "audio_seconds": 62.03
+  },
+  {
+   "track_no": 83,
+   "id": "natural-083",
+   "kind": "natural",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d12_models",
+   "group_label": "Day 12 · On the Phone: Names, Numbers & Messages — 8 tracks",
+   "day": 12,
+   "hangul": "대화 — 자연 말",
+   "romanization": "daehwa — jayeon mal",
+   "pronunciation": "대화 — 자연 말",
+   "pron_roman": "dae-hwa — ja-yeon mal",
+   "display": "daehwa — jayeon mal",
+   "sound_changed": false,
+   "meaning_en": "Dialogue at natural speed",
+   "detail_en": "dialogue at natural speed (8 lines)",
+   "segments": [
+    {
+     "text": "여보세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "여보세요. 수진 씨 계세요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 수진이에요. 누구세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "저 민호예요. 지금 통화 괜찮아요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 괜찮아요. 무슨 일이세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "오늘 약속 시간을 바꿀 수 있어요? 세 시 대신 네 시에 만나요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 좋아요. 그럼 네 시에 학교 앞에서 만나요. 늦으면 문자 보내 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "알겠어요. 네 시에 봐요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/083_natural_daehwa-jayeon-mal.mp3",
+   "audio_bytes": 280604,
+   "audio_seconds": 46.67
+  },
+  {
+   "track_no": 84,
+   "id": "keyinfo-084",
+   "kind": "keyinfo",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d12_models",
+   "group_label": "Day 12 · On the Phone: Names, Numbers & Messages — 8 tracks",
+   "day": 12,
+   "hangul": "핵심 정보 1–10",
+   "romanization": "haeksim jeongbo 1–10",
+   "pronunciation": "핵씸 정보 1–10",
+   "pron_roman": "haek-ssim jeong-bo 1–10",
+   "display": "haeksim jeongbo 1–10 [haek-ssim jeong-bo 1–10]",
+   "sound_changed": true,
+   "meaning_en": "Key information drill — ten answers",
+   "detail_en": "10 key-information items",
+   "segments": [
+    {
+     "text": "민호 민호",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "수진 수진",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "네, 괜찮아요 네, 괜찮아요",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "네 시 네 시",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "세 시 세 시",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "학교 앞 학교 앞",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "문자 보내기 문자 보내기",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "세 시 세 시",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "네 시 네 시",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "문자 보내다 문자 보내다",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/084_keyinfo_haeksim-jeongbo-1-10.mp3",
+   "audio_bytes": 221708,
+   "audio_seconds": 36.85
+  },
+  {
+   "track_no": 85,
+   "id": "blanks-085",
+   "kind": "blanks",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d12_models",
+   "group_label": "Day 12 · On the Phone: Names, Numbers & Messages — 8 tracks",
+   "day": 12,
+   "hangul": "빈칸 1–10",
+   "romanization": "binkan 1–10",
+   "pronunciation": "빈칸 1–10",
+   "pron_roman": "bin-kan 1–10",
+   "display": "binkan 1–10",
+   "sound_changed": false,
+   "meaning_en": "Fill-in the blanks — ten sentences",
+   "detail_en": "10 sentences, twice each",
+   "segments": [
+    {
+     "text": "여보세요? 여보세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "수진 씨 계세요? 수진 씨 계세요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "네, 수진이에요. 네, 수진이에요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "지금 통화 괜찮아요? 지금 통화 괜찮아요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오늘 약속 시간을 바꿀 수 있어요? 오늘 약속 시간을 바꿀 수 있어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "세 시 대신 네 시에 만나요. 세 시 대신 네 시에 만나요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그럼 네 시에 학교 앞에서 만나요. 그럼 네 시에 학교 앞에서 만나요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "늦으면 문자 보내 주세요. 늦으면 문자 보내 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오늘 약속 시간을 바꿀 수 있어요? 오늘 약속 시간을 바꿀 수 있어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "네 시에 봐요. 네 시에 봐요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/085_blanks_binkan-1-10.mp3",
+   "audio_bytes": 421292,
+   "audio_seconds": 70.12
+  },
+  {
+   "track_no": 86,
+   "id": "dictation-086",
+   "kind": "dictation",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d12_models",
+   "group_label": "Day 12 · On the Phone: Names, Numbers & Messages — 8 tracks",
+   "day": 12,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — five lines",
+   "detail_en": "5 lines, twice each",
+   "segments": [
+    {
+     "text": "여보세요. 수진 씨 계세요? 여보세요. 수진 씨 계세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "네, 수진이에요. 누구세요? 네, 수진이에요. 누구세요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "지금 통화 괜찮아요? 지금 통화 괜찮아요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "세 시 대신 네 시에 만나요. 세 시 대신 네 시에 만나요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "늦으면 문자 보내 주세요. 늦으면 문자 보내 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/086_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 253964,
+   "audio_seconds": 42.24
+  },
+  {
+   "track_no": 87,
+   "id": "words-087",
+   "kind": "words",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d12_models",
+   "group_label": "Day 12 · On the Phone: Names, Numbers & Messages — 8 tracks",
+   "day": 12,
+   "hangul": "단어 6개",
+   "romanization": "daneo 6gae",
+   "pronunciation": "다너 6개",
+   "pron_roman": "da-neo 6gae",
+   "display": "daneo 6gae [da-neo 6gae]",
+   "sound_changed": true,
+   "meaning_en": "Six key words",
+   "detail_en": "6 key words, twice each",
+   "segments": [
+    {
+     "text": "여보세요 여보세요",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "전화번호 전화번호",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "메시지 메시지",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "문자 문자",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "약속 약속",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "통화 통화",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/087_words_daneo-6gae.mp3",
+   "audio_bytes": 118604,
+   "audio_seconds": 19.67
+  },
+  {
+   "track_no": 88,
+   "id": "sentence-088",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d12_models",
+   "group_label": "Day 12 · On the Phone: Names, Numbers & Messages — 8 tracks",
+   "day": 12,
+   "hangul": "핵심 문장 1–2",
+   "romanization": "haeksim munjang 1–2",
+   "pronunciation": "핵씸 문장 1–2",
+   "pron_roman": "haek-ssim mun-jang 1–2",
+   "display": "haeksim munjang 1–2 [haek-ssim mun-jang 1–2]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "여보세요? 수진 씨 계세요? 여보세요? 수진 씨 계세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "지금 통화 괜찮아요? 지금 통화 괜찮아요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/088_sentence_haeksim-munjang-1-2.mp3",
+   "audio_bytes": 94124,
+   "audio_seconds": 15.59
+  },
+  {
+   "track_no": 89,
+   "id": "sentence-089",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d12_models",
+   "group_label": "Day 12 · On the Phone: Names, Numbers & Messages — 8 tracks",
+   "day": 12,
+   "hangul": "핵심 문장 3–4",
+   "romanization": "haeksim munjang 3–4",
+   "pronunciation": "핵씸 문장 3–4",
+   "pron_roman": "haek-ssim mun-jang 3–4",
+   "display": "haeksim munjang 3–4 [haek-ssim mun-jang 3–4]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "세 시 대신 네 시에 만나요. 세 시 대신 네 시에 만나요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "늦으면 문자 보내 주세요. 늦으면 문자 보내 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/089_sentence_haeksim-munjang-3-4.mp3",
+   "audio_bytes": 85196,
+   "audio_seconds": 14.1
+  },
+  {
+   "track_no": 90,
+   "id": "slow-090",
+   "kind": "slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d13_models",
+   "group_label": "Day 13 · Making Plans: Times, Days & Places — 8 tracks",
+   "day": 13,
+   "hangul": "대화 — 느린 말",
+   "romanization": "daehwa — neurin mal",
+   "pronunciation": "대화 — 느린 말",
+   "pron_roman": "dae-hwa — neu-rin mal",
+   "display": "daehwa — neurin mal",
+   "sound_changed": false,
+   "meaning_en": "Dialogue at slow speed",
+   "detail_en": "dialogue at slow speed (8 lines)",
+   "segments": [
+    {
+     "text": "이번 주말에 시간 있어?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "토요일은 시간 있어. 일요일은 아르바이트가 있어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "그럼 토요일에 만날까? 오후 두 시 어때?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "두 시는 좀 일러. 세 시에 만나는 게 어때?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "좋아. 어디에서 만날까?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "지하철역 앞에서 만나자. 수업이 세 시에 끝나.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "알았어. 토요일 세 시에 지하철역 앞에서 만나.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "응. 늦지 말고 와!",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/090_slow_daehwa-neurin-mal.mp3",
+   "audio_bytes": 341228,
+   "audio_seconds": 56.77
+  },
+  {
+   "track_no": 91,
+   "id": "natural-091",
+   "kind": "natural",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d13_models",
+   "group_label": "Day 13 · Making Plans: Times, Days & Places — 8 tracks",
+   "day": 13,
+   "hangul": "대화 — 자연 말",
+   "romanization": "daehwa — jayeon mal",
+   "pronunciation": "대화 — 자연 말",
+   "pron_roman": "dae-hwa — ja-yeon mal",
+   "display": "daehwa — jayeon mal",
+   "sound_changed": false,
+   "meaning_en": "Dialogue at natural speed",
+   "detail_en": "dialogue at natural speed (8 lines)",
+   "segments": [
+    {
+     "text": "이번 주말에 시간 있어?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "토요일은 시간 있어. 일요일은 아르바이트가 있어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "그럼 토요일에 만날까? 오후 두 시 어때?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "두 시는 좀 일러. 세 시에 만나는 게 어때?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "좋아. 어디에서 만날까?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "지하철역 앞에서 만나자. 수업이 세 시에 끝나.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "알았어. 토요일 세 시에 지하철역 앞에서 만나.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "응. 늦지 말고 와!",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/091_natural_daehwa-jayeon-mal.mp3",
+   "audio_bytes": 257276,
+   "audio_seconds": 42.78
+  },
+  {
+   "track_no": 92,
+   "id": "keyinfo-092",
+   "kind": "keyinfo",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d13_models",
+   "group_label": "Day 13 · Making Plans: Times, Days & Places — 8 tracks",
+   "day": 13,
+   "hangul": "핵심 정보 1–10",
+   "romanization": "haeksim jeongbo 1–10",
+   "pronunciation": "핵씸 정보 1–10",
+   "pron_roman": "haek-ssim jeong-bo 1–10",
+   "display": "haeksim jeongbo 1–10 [haek-ssim jeong-bo 1–10]",
+   "sound_changed": true,
+   "meaning_en": "Key information drill — ten answers",
+   "detail_en": "10 key-information items",
+   "segments": [
+    {
+     "text": "토요일 토요일",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "아르바이트 아르바이트",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "두 시 두 시",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "세 시 세 시",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "지하철역 앞 지하철역 앞",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "세 시 세 시",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "토요일 토요일",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "일요일 일요일",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "지하철역 앞 지하철역 앞",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "몇 시 몇 시",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/092_keyinfo_haeksim-jeongbo-1-10.mp3",
+   "audio_bytes": 212636,
+   "audio_seconds": 35.34
+  },
+  {
+   "track_no": 93,
+   "id": "blanks-093",
+   "kind": "blanks",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d13_models",
+   "group_label": "Day 13 · Making Plans: Times, Days & Places — 8 tracks",
+   "day": 13,
+   "hangul": "빈칸 1–10",
+   "romanization": "binkan 1–10",
+   "pronunciation": "빈칸 1–10",
+   "pron_roman": "bin-kan 1–10",
+   "display": "binkan 1–10",
+   "sound_changed": false,
+   "meaning_en": "Fill-in the blanks — ten sentences",
+   "detail_en": "10 sentences, twice each",
+   "segments": [
+    {
+     "text": "이번 주말에 시간 있어? 이번 주말에 시간 있어?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "토요일은 시간 있어. 토요일은 시간 있어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "일요일은 아르바이트가 있어. 일요일은 아르바이트가 있어.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오후 두 시 어때? 오후 두 시 어때?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "두 시는 좀 일러. 두 시는 좀 일러.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "세 시에 만나는 게 어때? 세 시에 만나는 게 어때?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "지하철역 앞에서 만나자. 지하철역 앞에서 만나자.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "수업이 세 시에 끝나. 수업이 세 시에 끝나.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "토요일 세 시에 지하철역 앞에서 만나. 토요일 세 시에 지하철역 앞에서 만나.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "늦지 말고 와! 늦지 말고 와!",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/093_blanks_binkan-1-10.mp3",
+   "audio_bytes": 413660,
+   "audio_seconds": 68.84
+  },
+  {
+   "track_no": 94,
+   "id": "dictation-094",
+   "kind": "dictation",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d13_models",
+   "group_label": "Day 13 · Making Plans: Times, Days & Places — 8 tracks",
+   "day": 13,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — five lines",
+   "detail_en": "5 lines, twice each",
+   "segments": [
+    {
+     "text": "이번 주말에 시간 있어? 이번 주말에 시간 있어?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "토요일은 시간 있어. 토요일은 시간 있어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "세 시에 만나는 게 어때? 세 시에 만나는 게 어때?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "지하철역 앞에서 만나자. 지하철역 앞에서 만나자.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "토요일 세 시에 지하철역 앞에서 만나. 토요일 세 시에 지하철역 앞에서 만나.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/094_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 215084,
+   "audio_seconds": 35.76
+  },
+  {
+   "track_no": 95,
+   "id": "words-095",
+   "kind": "words",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d13_models",
+   "group_label": "Day 13 · Making Plans: Times, Days & Places — 8 tracks",
+   "day": 13,
+   "hangul": "단어 6개",
+   "romanization": "daneo 6gae",
+   "pronunciation": "다너 6개",
+   "pron_roman": "da-neo 6gae",
+   "display": "daneo 6gae [da-neo 6gae]",
+   "sound_changed": true,
+   "meaning_en": "Six key words",
+   "detail_en": "6 key words, twice each",
+   "segments": [
+    {
+     "text": "주말 주말",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "토요일 토요일",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "일요일 일요일",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "약속 약속",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "시간 시간",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "장소 장소",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/095_words_daneo-6gae.mp3",
+   "audio_bytes": 113420,
+   "audio_seconds": 18.8
+  },
+  {
+   "track_no": 96,
+   "id": "sentence-096",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d13_models",
+   "group_label": "Day 13 · Making Plans: Times, Days & Places — 8 tracks",
+   "day": 13,
+   "hangul": "핵심 문장 1–2",
+   "romanization": "haeksim munjang 1–2",
+   "pronunciation": "핵씸 문장 1–2",
+   "pron_roman": "haek-ssim mun-jang 1–2",
+   "display": "haeksim munjang 1–2 [haek-ssim mun-jang 1–2]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "이번 주말에 시간 있어? 이번 주말에 시간 있어?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "세 시에 만나는 게 어때? 세 시에 만나는 게 어때?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/096_sentence_haeksim-munjang-1-2.mp3",
+   "audio_bytes": 79436,
+   "audio_seconds": 13.14
+  },
+  {
+   "track_no": 97,
+   "id": "sentence-097",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d13_models",
+   "group_label": "Day 13 · Making Plans: Times, Days & Places — 8 tracks",
+   "day": 13,
+   "hangul": "핵심 문장 3–4",
+   "romanization": "haeksim munjang 3–4",
+   "pronunciation": "핵씸 문장 3–4",
+   "pron_roman": "haek-ssim mun-jang 3–4",
+   "display": "haeksim munjang 3–4 [haek-ssim mun-jang 3–4]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "지하철역 앞에서 만나자. 지하철역 앞에서 만나자.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "늦지 말고 와! 늦지 말고 와!",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/097_sentence_haeksim-munjang-3-4.mp3",
+   "audio_bytes": 73820,
+   "audio_seconds": 12.2
+  },
+  {
+   "track_no": 98,
+   "id": "slow-098",
+   "kind": "slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d14_models",
+   "group_label": "Day 14 · Weather & News Briefs: Numbers, Temperatures & Times — 8 tracks",
+   "day": 14,
+   "hangul": "단신 — 느린 말",
+   "romanization": "dansin — neurin mal",
+   "pronunciation": "단신 — 느린 말",
+   "pron_roman": "dan-sin — neu-rin mal",
+   "display": "dansin — neurin mal",
+   "sound_changed": false,
+   "meaning_en": "Weather & news brief at slow speed",
+   "detail_en": "dialogue at slow speed (8 lines)",
+   "segments": [
+    {
+     "text": "오늘의 날씨입니다. 오늘 아침 서울의 기온은 영하 삼 도입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 어제보다 오 도가 낮습니다. 오후에는 영상 이 도까지 오릅니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "비 소식은 있습니까?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 저녁부터 중부 지방에 소나기가 오겠습니다. 미세먼지는 보통입니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "내일은 맑겠습니다. 교통 소식입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "지하철 이 호선이 오전 열 시까지 늦게 운행합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "오늘은 우산을 챙기시는 게 좋겠습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "네, 감사합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/098_slow_dansin-neurin-mal.mp3",
+   "audio_bytes": 380252,
+   "audio_seconds": 63.28
+  },
+  {
+   "track_no": 99,
+   "id": "natural-099",
+   "kind": "natural",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d14_models",
+   "group_label": "Day 14 · Weather & News Briefs: Numbers, Temperatures & Times — 8 tracks",
+   "day": 14,
+   "hangul": "단신 — 자연 말",
+   "romanization": "dansin — jayeon mal",
+   "pronunciation": "단신 — 자연 말",
+   "pron_roman": "dan-sin — ja-yeon mal",
+   "display": "dansin — jayeon mal",
+   "sound_changed": false,
+   "meaning_en": "Weather & news brief at natural speed",
+   "detail_en": "dialogue at natural speed (8 lines)",
+   "segments": [
+    {
+     "text": "오늘의 날씨입니다. 오늘 아침 서울의 기온은 영하 삼 도입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 어제보다 오 도가 낮습니다. 오후에는 영상 이 도까지 오릅니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "비 소식은 있습니까?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 저녁부터 중부 지방에 소나기가 오겠습니다. 미세먼지는 보통입니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "내일은 맑겠습니다. 교통 소식입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "지하철 이 호선이 오전 열 시까지 늦게 운행합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "오늘은 우산을 챙기시는 게 좋겠습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "네, 감사합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/099_natural_dansin-jayeon-mal.mp3",
+   "audio_bytes": 285212,
+   "audio_seconds": 47.44
+  },
+  {
+   "track_no": 100,
+   "id": "keyinfo-100",
+   "kind": "keyinfo",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d14_models",
+   "group_label": "Day 14 · Weather & News Briefs: Numbers, Temperatures & Times — 8 tracks",
+   "day": 14,
+   "hangul": "핵심 정보 1–10",
+   "romanization": "haeksim jeongbo 1–10",
+   "pronunciation": "핵씸 정보 1–10",
+   "pron_roman": "haek-ssim jeong-bo 1–10",
+   "display": "haeksim jeongbo 1–10 [haek-ssim jeong-bo 1–10]",
+   "sound_changed": true,
+   "meaning_en": "Key information drill — ten answers",
+   "detail_en": "10 key-information items",
+   "segments": [
+    {
+     "text": "영하 삼 도 영하 삼 도",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오 도 오 도",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "영상 이 도 영상 이 도",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "저녁부터 저녁부터",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "중부 지방 중부 지방",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "보통 보통",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "맑겠습니다 맑겠습니다",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오전 열 시 오전 열 시",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "영하 삼 도 영하 삼 도",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "영상 이 도 영상 이 도",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/100_keyinfo_haeksim-jeongbo-1-10.mp3",
+   "audio_bytes": 234380,
+   "audio_seconds": 38.96
+  },
+  {
+   "track_no": 101,
+   "id": "blanks-101",
+   "kind": "blanks",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d14_models",
+   "group_label": "Day 14 · Weather & News Briefs: Numbers, Temperatures & Times — 8 tracks",
+   "day": 14,
+   "hangul": "빈칸 1–10",
+   "romanization": "binkan 1–10",
+   "pronunciation": "빈칸 1–10",
+   "pron_roman": "bin-kan 1–10",
+   "display": "binkan 1–10",
+   "sound_changed": false,
+   "meaning_en": "Fill-in the blanks — ten sentences",
+   "detail_en": "10 sentences, twice each",
+   "segments": [
+    {
+     "text": "오늘 아침 서울의 기온은 영하 삼 도입니다. 오늘 아침 서울의 기온은 영하 삼 도입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "어제보다 오 도가 낮습니다. 어제보다 오 도가 낮습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오후에는 영상 이 도까지 오릅니다. 오후에는 영상 이 도까지 오릅니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "저녁부터 중부 지방에 소나기가 오겠습니다. 저녁부터 중부 지방에 소나기가 오겠습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "미세먼지는 보통입니다. 미세먼지는 보통입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "내일은 맑겠습니다. 내일은 맑겠습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "지하철 이 호선이 오전 열 시까지 늦게 운행합니다. 지하철 이 호선이 오전 열 시까지 늦게 운행합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오늘의 날씨입니다. 오늘의 날씨입니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오후에는 영상 이 도까지 오릅니다. 오후에는 영상 이 도까지 오릅니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "내일은 맑겠습니다. 내일은 맑겠습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/101_blanks_binkan-1-10.mp3",
+   "audio_bytes": 505244,
+   "audio_seconds": 84.11
+  },
+  {
+   "track_no": 102,
+   "id": "dictation-102",
+   "kind": "dictation",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d14_models",
+   "group_label": "Day 14 · Weather & News Briefs: Numbers, Temperatures & Times — 8 tracks",
+   "day": 14,
+   "hangul": "받아쓰기 1–5",
+   "romanization": "badasseugi 1–5",
+   "pronunciation": "바다쓰기 1–5",
+   "pron_roman": "ba-da-sseu-gi 1–5",
+   "display": "badasseugi 1–5 [ba-da-sseu-gi 1–5]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — five lines",
+   "detail_en": "5 lines, twice each",
+   "segments": [
+    {
+     "text": "오늘 아침 서울의 기온은 영하 삼 도입니다. 오늘 아침 서울의 기온은 영하 삼 도입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "어제보다 오 도가 낮습니다. 어제보다 오 도가 낮습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "저녁부터 중부 지방에 소나기가 오겠습니다. 저녁부터 중부 지방에 소나기가 오겠습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "미세먼지는 보통입니다. 미세먼지는 보통입니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "내일은 맑겠습니다. 내일은 맑겠습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/102_dictation_badasseugi-1-5.mp3",
+   "audio_bytes": 243308,
+   "audio_seconds": 40.46
+  },
+  {
+   "track_no": 103,
+   "id": "words-103",
+   "kind": "words",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d14_models",
+   "group_label": "Day 14 · Weather & News Briefs: Numbers, Temperatures & Times — 8 tracks",
+   "day": 14,
+   "hangul": "단어 6개",
+   "romanization": "daneo 6gae",
+   "pronunciation": "다너 6개",
+   "pron_roman": "da-neo 6gae",
+   "display": "daneo 6gae [da-neo 6gae]",
+   "sound_changed": true,
+   "meaning_en": "Six key words",
+   "detail_en": "6 key words, twice each",
+   "segments": [
+    {
+     "text": "날씨 날씨",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "기온 기온",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "영하 영하",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "소나기 소나기",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "미세먼지 미세먼지",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오전 오전",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/103_words_daneo-6gae.mp3",
+   "audio_bytes": 117020,
+   "audio_seconds": 19.4
+  },
+  {
+   "track_no": 104,
+   "id": "sentence-104",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d14_models",
+   "group_label": "Day 14 · Weather & News Briefs: Numbers, Temperatures & Times — 8 tracks",
+   "day": 14,
+   "hangul": "핵심 문장 1–2",
+   "romanization": "haeksim munjang 1–2",
+   "pronunciation": "핵씸 문장 1–2",
+   "pron_roman": "haek-ssim mun-jang 1–2",
+   "display": "haeksim munjang 1–2 [haek-ssim mun-jang 1–2]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 1–2, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "오늘 아침 기온은 영하 삼 도입니다. 오늘 아침 기온은 영하 삼 도입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오후에는 영상 이 도까지 오릅니다. 오후에는 영상 이 도까지 오릅니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/104_sentence_haeksim-munjang-1-2.mp3",
+   "audio_bytes": 104780,
+   "audio_seconds": 17.36
+  },
+  {
+   "track_no": 105,
+   "id": "sentence-105",
+   "kind": "sentence",
+   "category": "02_part2",
+   "category_label": "Part 2 · Real-Life Audio Comprehension",
+   "group": "d14_models",
+   "group_label": "Day 14 · Weather & News Briefs: Numbers, Temperatures & Times — 8 tracks",
+   "day": 14,
+   "hangul": "핵심 문장 3–4",
+   "romanization": "haeksim munjang 3–4",
+   "pronunciation": "핵씸 문장 3–4",
+   "pron_roman": "haek-ssim mun-jang 3–4",
+   "display": "haeksim munjang 3–4 [haek-ssim mun-jang 3–4]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 3–4, twice each",
+   "detail_en": "sentences, twice each",
+   "segments": [
+    {
+     "text": "미세먼지는 보통입니다. 미세먼지는 보통입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "내일은 맑겠습니다. 내일은 맑겠습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/105_sentence_haeksim-munjang-3-4.mp3",
+   "audio_bytes": 78860,
+   "audio_seconds": 13.04
+  },
+  {
+   "track_no": 106,
+   "id": "model-106",
+   "kind": "model",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d15_models",
+   "group_label": "Day 15 · Everyday Contractions (1): 뭐, 뭘, 난, 이건, 그랬어 — 6 tracks",
+   "day": 15,
+   "hangul": "모범 대본 1–4",
+   "romanization": "mobeom daebon 1–4",
+   "pronunciation": "모범 대본 1–4",
+   "pron_roman": "mo-beom dae-bon 1–4",
+   "display": "mobeom daebon 1–4",
+   "sound_changed": false,
+   "meaning_en": "Model dialogue lines 1–4",
+   "detail_en": "model script lines",
+   "segments": [
+    {
+     "text": "지민아, 지금 뭐 해?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "컴퓨터를 하고 있어. 너는?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "난 지금 책을 읽고 있어.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "이건 새 책이야? 꽤 두꺼워 보여.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/106_model_mobeom-daebon-1-4.mp3",
+   "audio_bytes": 113852,
+   "audio_seconds": 18.88
+  },
+  {
+   "track_no": 107,
+   "id": "model-107",
+   "kind": "model",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d15_models",
+   "group_label": "Day 15 · Everyday Contractions (1): 뭐, 뭘, 난, 이건, 그랬어 — 6 tracks",
+   "day": 15,
+   "hangul": "모범 대본 5–8",
+   "romanization": "mobeom daebon 5–8",
+   "pronunciation": "모범 대본 5–8",
+   "pron_roman": "mo-beom dae-bon 5–8",
+   "display": "mobeom daebon 5–8",
+   "sound_changed": false,
+   "meaning_en": "Model dialogue lines 5–8",
+   "detail_en": "model script lines",
+   "segments": [
+    {
+     "text": "응, 어제 샀어. 저건 도서관에서 빌린 책이야.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "재미있어? 그랬어?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "응, 정말 재미있어. 너는 뭘 찾고 있어?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "아니, 그냥 물어봤어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/107_model_mobeom-daebon-5-8.mp3",
+   "audio_bytes": 137468,
+   "audio_seconds": 22.81
+  },
+  {
+   "track_no": 108,
+   "id": "shadow-108",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d15_models",
+   "group_label": "Day 15 · Everyday Contractions (1): 뭐, 뭘, 난, 이건, 그랬어 — 6 tracks",
+   "day": 15,
+   "hangul": "따라 말하기 1–2",
+   "romanization": "ttara malhagi 1–2",
+   "pronunciation": "따라 말하기 1–2",
+   "pron_roman": "tta-ra mal-ha-gi 1–2",
+   "display": "ttara malhagi 1–2",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 1–2, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "지민아, 지금 뭐 해? 지민아, 지금 뭐 해?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "난 지금 책을 읽고 있어. 난 지금 책을 읽고 있어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/108_shadow_ttara-malhagi-1-2.mp3",
+   "audio_bytes": 81596,
+   "audio_seconds": 13.5
+  },
+  {
+   "track_no": 109,
+   "id": "shadow-109",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d15_models",
+   "group_label": "Day 15 · Everyday Contractions (1): 뭐, 뭘, 난, 이건, 그랬어 — 6 tracks",
+   "day": 15,
+   "hangul": "따라 말하기 3–4",
+   "romanization": "ttara malhagi 3–4",
+   "pronunciation": "따라 말하기 3–4",
+   "pron_roman": "tta-ra mal-ha-gi 3–4",
+   "display": "ttara malhagi 3–4",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 3–4, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "이건 새 책이야? 이건 새 책이야?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "저건 도서관에서 빌린 책이야. 저건 도서관에서 빌린 책이야.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/109_shadow_ttara-malhagi-3-4.mp3",
+   "audio_bytes": 77132,
+   "audio_seconds": 12.76
+  },
+  {
+   "track_no": 110,
+   "id": "shadow-110",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d15_models",
+   "group_label": "Day 15 · Everyday Contractions (1): 뭐, 뭘, 난, 이건, 그랬어 — 6 tracks",
+   "day": 15,
+   "hangul": "따라 말하기 5",
+   "romanization": "ttara malhagi 5",
+   "pronunciation": "따라 말하기 5",
+   "pron_roman": "tta-ra mal-ha-gi 5",
+   "display": "ttara malhagi 5",
+   "sound_changed": false,
+   "meaning_en": "Shadow line 5, twice",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "너는 뭘 찾고 있어? 너는 뭘 찾고 있어?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/110_shadow_ttara-malhagi-5.mp3",
+   "audio_bytes": 30672,
+   "audio_seconds": 5.11
+  },
+  {
+   "track_no": 111,
+   "id": "dictation-111",
+   "kind": "dictation",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d15_models",
+   "group_label": "Day 15 · Everyday Contractions (1): 뭐, 뭘, 난, 이건, 그랬어 — 6 tracks",
+   "day": 15,
+   "hangul": "받아쓰기 1–4",
+   "romanization": "badasseugi 1–4",
+   "pronunciation": "바다쓰기 1–4",
+   "pron_roman": "ba-da-sseu-gi 1–4",
+   "display": "badasseugi 1–4 [ba-da-sseu-gi 1–4]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — four lines",
+   "detail_en": "4 dictation lines, twice each",
+   "segments": [
+    {
+     "text": "지민아, 지금 뭐 해? 지민아, 지금 뭐 해?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "난 지금 책을 읽고 있어. 난 지금 책을 읽고 있어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "이건 새 책이야? 이건 새 책이야?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "저건 도서관에서 빌린 책이야. 저건 도서관에서 빌린 책이야.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/111_dictation_badasseugi-1-4.mp3",
+   "audio_bytes": 163532,
+   "audio_seconds": 27.16
+  },
+  {
+   "track_no": 112,
+   "id": "model-112",
+   "kind": "model",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d16_models",
+   "group_label": "Day 16 · Everyday Contractions (2): 거야, -고요, -잖아요, -는데요 — 6 tracks",
+   "day": 16,
+   "hangul": "모범 대본 1–4",
+   "romanization": "mobeom daebon 1–4",
+   "pronunciation": "모범 대본 1–4",
+   "pron_roman": "mo-beom dae-bon 1–4",
+   "display": "mobeom daebon 1–4",
+   "sound_changed": false,
+   "meaning_en": "Model dialogue lines 1–4",
+   "detail_en": "model script lines",
+   "segments": [
+    {
+     "text": "주말에 뭐 할 거야?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "나는 친구를 만날 거야. 너는?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "나는 집에서 쉴 거예요. 좀 피곤하거든요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그럼 영화 보는 건 어때?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/112_model_mobeom-daebon-1-4.mp3",
+   "audio_bytes": 114860,
+   "audio_seconds": 19.04
+  },
+  {
+   "track_no": 113,
+   "id": "model-113",
+   "kind": "model",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d16_models",
+   "group_label": "Day 16 · Everyday Contractions (2): 거야, -고요, -잖아요, -는데요 — 6 tracks",
+   "day": 16,
+   "hangul": "모범 대본 5–8",
+   "romanization": "mobeom daebon 5–8",
+   "pronunciation": "모범 대본 5–8",
+   "pron_roman": "mo-beom dae-bon 5–8",
+   "display": "mobeom daebon 5–8",
+   "sound_changed": false,
+   "meaning_en": "Model dialogue lines 5–8",
+   "detail_en": "model script lines",
+   "segments": [
+    {
+     "text": "좋아. 그런데 나는 먼저 청소 좀 하고요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "알겠어. 끝나면 연락해. 기다리고 있을게.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "응, 끝나고 연락할게요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "주말에 시간이 있잖아. 천천히 해.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/113_model_mobeom-daebon-5-8.mp3",
+   "audio_bytes": 145964,
+   "audio_seconds": 24.23
+  },
+  {
+   "track_no": 114,
+   "id": "shadow-114",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d16_models",
+   "group_label": "Day 16 · Everyday Contractions (2): 거야, -고요, -잖아요, -는데요 — 6 tracks",
+   "day": 16,
+   "hangul": "따라 말하기 1–2",
+   "romanization": "ttara malhagi 1–2",
+   "pronunciation": "따라 말하기 1–2",
+   "pron_roman": "tta-ra mal-ha-gi 1–2",
+   "display": "ttara malhagi 1–2",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 1–2, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "주말에 뭐 할 거야? 주말에 뭐 할 거야?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "나는 친구를 만날 거야. 나는 친구를 만날 거야.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/114_shadow_ttara-malhagi-1-2.mp3",
+   "audio_bytes": 74540,
+   "audio_seconds": 12.32
+  },
+  {
+   "track_no": 115,
+   "id": "shadow-115",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d16_models",
+   "group_label": "Day 16 · Everyday Contractions (2): 거야, -고요, -잖아요, -는데요 — 6 tracks",
+   "day": 16,
+   "hangul": "따라 말하기 3–4",
+   "romanization": "ttara malhagi 3–4",
+   "pronunciation": "따라 말하기 3–4",
+   "pron_roman": "tta-ra mal-ha-gi 3–4",
+   "display": "ttara malhagi 3–4",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 3–4, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "나는 집에서 쉴 거예요. 나는 집에서 쉴 거예요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그럼 영화 보는 건 어때? 그럼 영화 보는 건 어때?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/115_shadow_ttara-malhagi-3-4.mp3",
+   "audio_bytes": 79580,
+   "audio_seconds": 13.16
+  },
+  {
+   "track_no": 116,
+   "id": "shadow-116",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d16_models",
+   "group_label": "Day 16 · Everyday Contractions (2): 거야, -고요, -잖아요, -는데요 — 6 tracks",
+   "day": 16,
+   "hangul": "따라 말하기 5",
+   "romanization": "ttara malhagi 5",
+   "pronunciation": "따라 말하기 5",
+   "pron_roman": "tta-ra mal-ha-gi 5",
+   "display": "ttara malhagi 5",
+   "sound_changed": false,
+   "meaning_en": "Shadow line 5, twice",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "기다리고 있을게. 기다리고 있을게.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/116_shadow_ttara-malhagi-5.mp3",
+   "audio_bytes": 27792,
+   "audio_seconds": 4.63
+  },
+  {
+   "track_no": 117,
+   "id": "dictation-117",
+   "kind": "dictation",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d16_models",
+   "group_label": "Day 16 · Everyday Contractions (2): 거야, -고요, -잖아요, -는데요 — 6 tracks",
+   "day": 16,
+   "hangul": "받아쓰기 1–4",
+   "romanization": "badasseugi 1–4",
+   "pronunciation": "바다쓰기 1–4",
+   "pron_roman": "ba-da-sseu-gi 1–4",
+   "display": "badasseugi 1–4 [ba-da-sseu-gi 1–4]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — four lines",
+   "detail_en": "4 dictation lines, twice each",
+   "segments": [
+    {
+     "text": "주말에 뭐 할 거야? 주말에 뭐 할 거야?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "나는 친구를 만날 거야. 나는 친구를 만날 거야.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "나는 집에서 쉴 거예요. 나는 집에서 쉴 거예요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그럼 영화 보는 건 어때? 그럼 영화 보는 건 어때?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/117_dictation_badasseugi-1-4.mp3",
+   "audio_bytes": 158924,
+   "audio_seconds": 26.39
+  },
+  {
+   "track_no": 118,
+   "id": "model-118",
+   "kind": "model",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d17_models",
+   "group_label": "Day 17 · Reactions & Fillers: 아, 어, 글쎄요, 진짜요?, 그래요? — 6 tracks",
+   "day": 17,
+   "hangul": "모범 대본 1–4",
+   "romanization": "mobeom daebon 1–4",
+   "pronunciation": "모범 대본 1–4",
+   "pron_roman": "mo-beom dae-bon 1–4",
+   "display": "mobeom daebon 1–4",
+   "sound_changed": false,
+   "meaning_en": "Model dialogue lines 1–4",
+   "detail_en": "model script lines",
+   "segments": [
+    {
+     "text": "어제 그 영화 봤어?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "어, 봤어. 정말 재미있었어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "진짜요? 나는 별로였는데.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그래요? 나는 마지막 장면이 좋았어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/118_model_mobeom-daebon-1-4.mp3",
+   "audio_bytes": 129116,
+   "audio_seconds": 21.42
+  },
+  {
+   "track_no": 119,
+   "id": "model-119",
+   "kind": "model",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d17_models",
+   "group_label": "Day 17 · Reactions & Fillers: 아, 어, 글쎄요, 진짜요?, 그래요? — 6 tracks",
+   "day": 17,
+   "hangul": "모범 대본 5–8",
+   "romanization": "mobeom daebon 5–8",
+   "pronunciation": "모범 대본 5–8",
+   "pron_roman": "mo-beom dae-bon 5–8",
+   "display": "mobeom daebon 5–8",
+   "sound_changed": false,
+   "meaning_en": "Model dialogue lines 5–8",
+   "detail_en": "model script lines",
+   "segments": [
+    {
+     "text": "음, 글쎄요. 조금 어려웠어.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "아, 그래? 나는 잘 이해했어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "와, 대단하다! 나도 다시 봐야겠다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "응, 한 번 더 보면 더 재미있을 거야.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/119_model_mobeom-daebon-5-8.mp3",
+   "audio_bytes": 141644,
+   "audio_seconds": 23.51
+  },
+  {
+   "track_no": 120,
+   "id": "shadow-120",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d17_models",
+   "group_label": "Day 17 · Reactions & Fillers: 아, 어, 글쎄요, 진짜요?, 그래요? — 6 tracks",
+   "day": 17,
+   "hangul": "따라 말하기 1–2",
+   "romanization": "ttara malhagi 1–2",
+   "pronunciation": "따라 말하기 1–2",
+   "pron_roman": "tta-ra mal-ha-gi 1–2",
+   "display": "ttara malhagi 1–2",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 1–2, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "어, 봤어. 정말 재미있었어. 어, 봤어. 정말 재미있었어.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "진짜요? 나는 별로였는데. 진짜요? 나는 별로였는데.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/120_shadow_ttara-malhagi-1-2.mp3",
+   "audio_bytes": 128252,
+   "audio_seconds": 21.28
+  },
+  {
+   "track_no": 121,
+   "id": "shadow-121",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d17_models",
+   "group_label": "Day 17 · Reactions & Fillers: 아, 어, 글쎄요, 진짜요?, 그래요? — 6 tracks",
+   "day": 17,
+   "hangul": "따라 말하기 3–4",
+   "romanization": "ttara malhagi 3–4",
+   "pronunciation": "따라 말하기 3–4",
+   "pron_roman": "tta-ra mal-ha-gi 3–4",
+   "display": "ttara malhagi 3–4",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 3–4, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "그래요? 나는 마지막 장면이 좋았어. 그래요? 나는 마지막 장면이 좋았어.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "음, 글쎄요. 조금 어려웠어. 음, 글쎄요. 조금 어려웠어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/121_shadow_ttara-malhagi-3-4.mp3",
+   "audio_bytes": 133292,
+   "audio_seconds": 22.12
+  },
+  {
+   "track_no": 122,
+   "id": "shadow-122",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d17_models",
+   "group_label": "Day 17 · Reactions & Fillers: 아, 어, 글쎄요, 진짜요?, 그래요? — 6 tracks",
+   "day": 17,
+   "hangul": "따라 말하기 5",
+   "romanization": "ttara malhagi 5",
+   "pronunciation": "따라 말하기 5",
+   "pron_roman": "tta-ra mal-ha-gi 5",
+   "display": "ttara malhagi 5",
+   "sound_changed": false,
+   "meaning_en": "Shadow line 5, twice",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "와, 대단하다! 나도 다시 봐야겠다. 와, 대단하다! 나도 다시 봐야겠다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/122_shadow_ttara-malhagi-5.mp3",
+   "audio_bytes": 67680,
+   "audio_seconds": 11.28
+  },
+  {
+   "track_no": 123,
+   "id": "dictation-123",
+   "kind": "dictation",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d17_models",
+   "group_label": "Day 17 · Reactions & Fillers: 아, 어, 글쎄요, 진짜요?, 그래요? — 6 tracks",
+   "day": 17,
+   "hangul": "받아쓰기 1–4",
+   "romanization": "badasseugi 1–4",
+   "pronunciation": "바다쓰기 1–4",
+   "pron_roman": "ba-da-sseu-gi 1–4",
+   "display": "badasseugi 1–4 [ba-da-sseu-gi 1–4]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — four lines",
+   "detail_en": "4 dictation lines, twice each",
+   "segments": [
+    {
+     "text": "어, 봤어. 정말 재미있었어. 어, 봤어. 정말 재미있었어.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "진짜요? 나는 별로였는데. 진짜요? 나는 별로였는데.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그래요? 나는 마지막 장면이 좋았어. 그래요? 나는 마지막 장면이 좋았어.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "음, 글쎄요. 조금 어려웠어. 음, 글쎄요. 조금 어려웠어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/123_dictation_badasseugi-1-4.mp3",
+   "audio_bytes": 266348,
+   "audio_seconds": 44.29
+  },
+  {
+   "track_no": 124,
+   "id": "model-124",
+   "kind": "model",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d18_models",
+   "group_label": "Day 18 · Formal ↔ Casual: Switching between 해요체 and 반말 — 6 tracks",
+   "day": 18,
+   "hangul": "모범 대본 1–4",
+   "romanization": "mobeom daebon 1–4",
+   "pronunciation": "모범 대본 1–4",
+   "pron_roman": "mo-beom dae-bon 1–4",
+   "display": "mobeom daebon 1–4",
+   "sound_changed": false,
+   "meaning_en": "Model dialogue lines 1–4 (polite)",
+   "detail_en": "model script lines",
+   "segments": [
+    {
+     "text": "어서 오세요. 뭘 찾으세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "저기요, 이거 얼마예요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그건 오천 원입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그럼 이걸로 할게요. 감사합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/124_model_mobeom-daebon-1-4.mp3",
+   "audio_bytes": 116012,
+   "audio_seconds": 19.24
+  },
+  {
+   "track_no": 125,
+   "id": "model-125",
+   "kind": "model",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d18_models",
+   "group_label": "Day 18 · Formal ↔ Casual: Switching between 해요체 and 반말 — 6 tracks",
+   "day": 18,
+   "hangul": "모범 대본 5–8",
+   "romanization": "mobeom daebon 5–8",
+   "pronunciation": "모범 대본 5–8",
+   "pron_roman": "mo-beom dae-bon 5–8",
+   "display": "mobeom daebon 5–8",
+   "sound_changed": false,
+   "meaning_en": "Model dialogue lines 5–8 (casual)",
+   "detail_en": "model script lines",
+   "segments": [
+    {
+     "text": "야, 이거 뭐야?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그거 내 가방이야.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "이거 얼마야?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "만 원이야. 싸지? 나도 하나 사고 싶어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-InJoonNeural",
+   "audio": "audio/125_model_mobeom-daebon-5-8.mp3",
+   "audio_bytes": 114860,
+   "audio_seconds": 19.04
+  },
+  {
+   "track_no": 126,
+   "id": "shadow-126",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d18_models",
+   "group_label": "Day 18 · Formal ↔ Casual: Switching between 해요체 and 반말 — 6 tracks",
+   "day": 18,
+   "hangul": "따라 말하기 1–2",
+   "romanization": "ttara malhagi 1–2",
+   "pronunciation": "따라 말하기 1–2",
+   "pron_roman": "tta-ra mal-ha-gi 1–2",
+   "display": "ttara malhagi 1–2",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 1–2, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "어서 오세요. 뭘 찾으세요? 어서 오세요. 뭘 찾으세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "이거 얼마예요? 이거 얼마예요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/126_shadow_ttara-malhagi-1-2.mp3",
+   "audio_bytes": 88508,
+   "audio_seconds": 14.65
+  },
+  {
+   "track_no": 127,
+   "id": "shadow-127",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d18_models",
+   "group_label": "Day 18 · Formal ↔ Casual: Switching between 해요체 and 반말 — 6 tracks",
+   "day": 18,
+   "hangul": "따라 말하기 3–4",
+   "romanization": "ttara malhagi 3–4",
+   "pronunciation": "따라 말하기 3–4",
+   "pron_roman": "tta-ra mal-ha-gi 3–4",
+   "display": "ttara malhagi 3–4",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 3–4, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "그건 오천 원입니다. 그건 오천 원입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "야, 이거 뭐야? 야, 이거 뭐야?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/127_shadow_ttara-malhagi-3-4.mp3",
+   "audio_bytes": 77420,
+   "audio_seconds": 12.8
+  },
+  {
+   "track_no": 128,
+   "id": "shadow-128",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d18_models",
+   "group_label": "Day 18 · Formal ↔ Casual: Switching between 해요체 and 반말 — 6 tracks",
+   "day": 18,
+   "hangul": "따라 말하기 5",
+   "romanization": "ttara malhagi 5",
+   "pronunciation": "따라 말하기 5",
+   "pron_roman": "tta-ra mal-ha-gi 5",
+   "display": "ttara malhagi 5",
+   "sound_changed": false,
+   "meaning_en": "Shadow line 5, twice",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "만 원이야. 싸지? 만 원이야. 싸지?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/128_shadow_ttara-malhagi-5.mp3",
+   "audio_bytes": 43488,
+   "audio_seconds": 7.25
+  },
+  {
+   "track_no": 129,
+   "id": "dictation-129",
+   "kind": "dictation",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d18_models",
+   "group_label": "Day 18 · Formal ↔ Casual: Switching between 해요체 and 반말 — 6 tracks",
+   "day": 18,
+   "hangul": "받아쓰기 1–4",
+   "romanization": "badasseugi 1–4",
+   "pronunciation": "바다쓰기 1–4",
+   "pron_roman": "ba-da-sseu-gi 1–4",
+   "display": "badasseugi 1–4 [ba-da-sseu-gi 1–4]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — four lines",
+   "detail_en": "4 dictation lines, twice each",
+   "segments": [
+    {
+     "text": "어서 오세요. 뭘 찾으세요? 어서 오세요. 뭘 찾으세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "이거 얼마예요? 이거 얼마예요?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그건 오천 원입니다. 그건 오천 원입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "야, 이거 뭐야? 야, 이거 뭐야?",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/129_dictation_badasseugi-1-4.mp3",
+   "audio_bytes": 170732,
+   "audio_seconds": 28.36
+  },
+  {
+   "track_no": 130,
+   "id": "model-130",
+   "kind": "model",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d19_models",
+   "group_label": "Day 19 · Short Radio & Podcast: Listening to a Monologue — 6 tracks",
+   "day": 19,
+   "hangul": "모범 대본 1–4",
+   "romanization": "mobeom daebon 1–4",
+   "pronunciation": "모범 대본 1–4",
+   "pron_roman": "mo-beom dae-bon 1–4",
+   "display": "mobeom daebon 1–4",
+   "sound_changed": false,
+   "meaning_en": "Podcast lines 1–4",
+   "detail_en": "model script lines",
+   "segments": [
+    {
+     "text": "여러분, 안녕하세요. 오늘은 제가 좋아하는 가을 산책을 이야기해 볼게요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "먼저, 아침에 공원에 가면 공기가 정말 좋아요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그리고 따뜻한 차 한 잔을 들고 천천히 걸어요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "가을에는 단풍이 예뻐서 사진도 많이 찍어요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/130_model_mobeom-daebon-1-4.mp3",
+   "audio_bytes": 148124,
+   "audio_seconds": 24.59
+  },
+  {
+   "track_no": 131,
+   "id": "model-131",
+   "kind": "model",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d19_models",
+   "group_label": "Day 19 · Short Radio & Podcast: Listening to a Monologue — 6 tracks",
+   "day": 19,
+   "hangul": "모범 대본 5–8",
+   "romanization": "mobeom daebon 5–8",
+   "pronunciation": "모범 대본 5–8",
+   "pron_roman": "mo-beom dae-bon 5–8",
+   "display": "mobeom daebon 5–8",
+   "sound_changed": false,
+   "meaning_en": "Podcast lines 5–8",
+   "detail_en": "model script lines",
+   "segments": [
+    {
+     "text": "마지막으로, 산책 후에는 따뜻한 국물 요리를 먹어요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "여러분은 주말에 어디를 가고 싶어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "오늘도 들어 주셔서 감사합니다. 다음에 또 만나요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그럼, 좋은 하루 보내세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/131_model_mobeom-daebon-5-8.mp3",
+   "audio_bytes": 126524,
+   "audio_seconds": 20.99
+  },
+  {
+   "track_no": 132,
+   "id": "shadow-132",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d19_models",
+   "group_label": "Day 19 · Short Radio & Podcast: Listening to a Monologue — 6 tracks",
+   "day": 19,
+   "hangul": "따라 말하기 1–2",
+   "romanization": "ttara malhagi 1–2",
+   "pronunciation": "따라 말하기 1–2",
+   "pron_roman": "tta-ra mal-ha-gi 1–2",
+   "display": "ttara malhagi 1–2",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 1–2, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "오늘은 가을 산책을 이야기해 볼게요. 오늘은 가을 산책을 이야기해 볼게요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "먼저, 아침에 공원에 가면 공기가 정말 좋아요. 먼저, 아침에 공원에 가면 공기가 정말 좋아요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/132_shadow_ttara-malhagi-1-2.mp3",
+   "audio_bytes": 120620,
+   "audio_seconds": 20.0
+  },
+  {
+   "track_no": 133,
+   "id": "shadow-133",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d19_models",
+   "group_label": "Day 19 · Short Radio & Podcast: Listening to a Monologue — 6 tracks",
+   "day": 19,
+   "hangul": "따라 말하기 3–4",
+   "romanization": "ttara malhagi 3–4",
+   "pronunciation": "따라 말하기 3–4",
+   "pron_roman": "tta-ra mal-ha-gi 3–4",
+   "display": "ttara malhagi 3–4",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 3–4, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "그리고 따뜻한 차 한 잔을 들고 천천히 걸어요. 그리고 따뜻한 차 한 잔을 들고 천천히 걸어요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "마지막으로, 산책 후에는 따뜻한 국물 요리를 먹어요. 마지막으로, 산책 후에는 따뜻한 국물 요리를 먹어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/133_shadow_ttara-malhagi-3-4.mp3",
+   "audio_bytes": 128540,
+   "audio_seconds": 21.32
+  },
+  {
+   "track_no": 134,
+   "id": "shadow-134",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d19_models",
+   "group_label": "Day 19 · Short Radio & Podcast: Listening to a Monologue — 6 tracks",
+   "day": 19,
+   "hangul": "따라 말하기 5",
+   "romanization": "ttara malhagi 5",
+   "pronunciation": "따라 말하기 5",
+   "pron_roman": "tta-ra mal-ha-gi 5",
+   "display": "ttara malhagi 5",
+   "sound_changed": false,
+   "meaning_en": "Shadow line 5, twice",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "오늘도 들어 주셔서 감사합니다. 오늘도 들어 주셔서 감사합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/134_shadow_ttara-malhagi-5.mp3",
+   "audio_bytes": 40752,
+   "audio_seconds": 6.79
+  },
+  {
+   "track_no": 135,
+   "id": "dictation-135",
+   "kind": "dictation",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d19_models",
+   "group_label": "Day 19 · Short Radio & Podcast: Listening to a Monologue — 6 tracks",
+   "day": 19,
+   "hangul": "받아쓰기 1–4",
+   "romanization": "badasseugi 1–4",
+   "pronunciation": "바다쓰기 1–4",
+   "pron_roman": "ba-da-sseu-gi 1–4",
+   "display": "badasseugi 1–4 [ba-da-sseu-gi 1–4]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — four lines",
+   "detail_en": "4 dictation lines, twice each",
+   "segments": [
+    {
+     "text": "오늘은 가을 산책을 이야기해 볼게요. 오늘은 가을 산책을 이야기해 볼게요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "먼저, 아침에 공원에 가면 공기가 정말 좋아요. 먼저, 아침에 공원에 가면 공기가 정말 좋아요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그리고 따뜻한 차 한 잔을 들고 천천히 걸어요. 그리고 따뜻한 차 한 잔을 들고 천천히 걸어요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "마지막으로, 산책 후에는 따뜻한 국물 요리를 먹어요. 마지막으로, 산책 후에는 따뜻한 국물 요리를 먹어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/135_dictation_badasseugi-1-4.mp3",
+   "audio_bytes": 253964,
+   "audio_seconds": 42.23
+  },
+  {
+   "track_no": 136,
+   "id": "model-136",
+   "kind": "model",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d20_models",
+   "group_label": "Day 20 · Interview Listening: Questions and Answers — 6 tracks",
+   "day": 20,
+   "hangul": "모범 대본 1–4",
+   "romanization": "mobeom daebon 1–4",
+   "pronunciation": "모범 대본 1–4",
+   "pron_roman": "mo-beom dae-bon 1–4",
+   "display": "mobeom daebon 1–4",
+   "sound_changed": false,
+   "meaning_en": "Interview lines 1–4",
+   "detail_en": "model script lines",
+   "segments": [
+    {
+     "text": "오늘은 그림을 좋아하는 김 선생님을 만났습니다. 언제부터 그림을 그리셨어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "어릴 때부터 그렸어요. 삼 년 전부터는 본격적으로 배우고 있어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "주로 무엇을 그리세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "주로 산과 나무를 그려요. 사람보다 자연을 좋아해요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/136_model_mobeom-daebon-1-4.mp3",
+   "audio_bytes": 170156,
+   "audio_seconds": 28.26
+  },
+  {
+   "track_no": 137,
+   "id": "model-137",
+   "kind": "model",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d20_models",
+   "group_label": "Day 20 · Interview Listening: Questions and Answers — 6 tracks",
+   "day": 20,
+   "hangul": "모범 대본 5–8",
+   "romanization": "mobeom daebon 5–8",
+   "pronunciation": "모범 대본 5–8",
+   "pron_roman": "mo-beom dae-bon 5–8",
+   "display": "mobeom daebon 5–8",
+   "sound_changed": false,
+   "meaning_en": "Interview lines 5–8",
+   "detail_en": "model script lines",
+   "segments": [
+    {
+     "text": "그림을 그리면 기분이 어때요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "마음이 편해져요. 스트레스가 없어져요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "앞으로 어떤 그림을 그리고 싶으세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "한국의 계절을 그리는 그림을 그리고 싶어요. 응원해 주셔서 감사합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/137_model_mobeom-daebon-5-8.mp3",
+   "audio_bytes": 142940,
+   "audio_seconds": 23.72
+  },
+  {
+   "track_no": 138,
+   "id": "shadow-138",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d20_models",
+   "group_label": "Day 20 · Interview Listening: Questions and Answers — 6 tracks",
+   "day": 20,
+   "hangul": "따라 말하기 1–2",
+   "romanization": "ttara malhagi 1–2",
+   "pronunciation": "따라 말하기 1–2",
+   "pron_roman": "tta-ra mal-ha-gi 1–2",
+   "display": "ttara malhagi 1–2",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 1–2, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "언제부터 그림을 그리셨어요? 언제부터 그림을 그리셨어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "어릴 때부터 그렸어요. 어릴 때부터 그렸어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/138_shadow_ttara-malhagi-1-2.mp3",
+   "audio_bytes": 84188,
+   "audio_seconds": 13.93
+  },
+  {
+   "track_no": 139,
+   "id": "shadow-139",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d20_models",
+   "group_label": "Day 20 · Interview Listening: Questions and Answers — 6 tracks",
+   "day": 20,
+   "hangul": "따라 말하기 3–4",
+   "romanization": "ttara malhagi 3–4",
+   "pronunciation": "따라 말하기 3–4",
+   "pron_roman": "tta-ra mal-ha-gi 3–4",
+   "display": "ttara malhagi 3–4",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 3–4, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "주로 산과 나무를 그려요. 주로 산과 나무를 그려요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그림을 그리면 마음이 편해져요. 그림을 그리면 마음이 편해져요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/139_shadow_ttara-malhagi-3-4.mp3",
+   "audio_bytes": 88364,
+   "audio_seconds": 14.63
+  },
+  {
+   "track_no": 140,
+   "id": "shadow-140",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d20_models",
+   "group_label": "Day 20 · Interview Listening: Questions and Answers — 6 tracks",
+   "day": 20,
+   "hangul": "따라 말하기 5",
+   "romanization": "ttara malhagi 5",
+   "pronunciation": "따라 말하기 5",
+   "pron_roman": "tta-ra mal-ha-gi 5",
+   "display": "ttara malhagi 5",
+   "sound_changed": false,
+   "meaning_en": "Shadow line 5, twice",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "앞으로 어떤 그림을 그리고 싶으세요? 앞으로 어떤 그림을 그리고 싶으세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/140_shadow_ttara-malhagi-5.mp3",
+   "audio_bytes": 42336,
+   "audio_seconds": 7.06
+  },
+  {
+   "track_no": 141,
+   "id": "dictation-141",
+   "kind": "dictation",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d20_models",
+   "group_label": "Day 20 · Interview Listening: Questions and Answers — 6 tracks",
+   "day": 20,
+   "hangul": "받아쓰기 1–4",
+   "romanization": "badasseugi 1–4",
+   "pronunciation": "바다쓰기 1–4",
+   "pron_roman": "ba-da-sseu-gi 1–4",
+   "display": "badasseugi 1–4 [ba-da-sseu-gi 1–4]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — four lines",
+   "detail_en": "4 dictation lines, twice each",
+   "segments": [
+    {
+     "text": "언제부터 그림을 그리셨어요? 언제부터 그림을 그리셨어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "어릴 때부터 그렸어요. 어릴 때부터 그렸어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "주로 산과 나무를 그려요. 주로 산과 나무를 그려요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "그림을 그리면 마음이 편해져요. 그림을 그리면 마음이 편해져요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/141_dictation_badasseugi-1-4.mp3",
+   "audio_bytes": 177356,
+   "audio_seconds": 29.46
+  },
+  {
+   "track_no": 142,
+   "id": "slow-142",
+   "kind": "slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d21_models",
+   "group_label": "Day 21 · Shadowing Challenge: One Minute at Native Speed — 9 tracks",
+   "day": 21,
+   "hangul": "전체 대본 — 느린 말",
+   "romanization": "jeonche daebon — neurin mal",
+   "pronunciation": "전체 대본 — 느린 말",
+   "pron_roman": "jeon-che dae-bon — neu-rin mal",
+   "display": "jeonche daebon — neurin mal",
+   "sound_changed": false,
+   "meaning_en": "Full dialogue at slow speed",
+   "detail_en": "full script at slow speed",
+   "segments": [
+    {
+     "text": "민수 씨, 오늘 한국어 공부 다 했어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "거의 다 했어요. 이제 듣기만 남았어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "어때요? 많이 들려요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "처음에는 전혀 몰랐는데, 지금은 조금씩 들려요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "대단해요! 어떤 부분이 제일 어려워요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "받침 발음이요. 특히 꽃이가 꼬치로 들려서 놀랐어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "맞아요. 저도 처음에는 그랬어요. 계속 들으세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%"
+    },
+    {
+     "text": "응원해 주셔서 감사합니다. 내일 다시 도전할게요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/142_slow_jeonche-daebon-neurin-mal.mp3",
+   "audio_bytes": 379244,
+   "audio_seconds": 63.11
+  },
+  {
+   "track_no": 143,
+   "id": "natural-143",
+   "kind": "natural",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d21_models",
+   "group_label": "Day 21 · Shadowing Challenge: One Minute at Native Speed — 9 tracks",
+   "day": 21,
+   "hangul": "전체 대본 — 자연 말",
+   "romanization": "jeonche daebon — jayeon mal",
+   "pronunciation": "전체 대본 — 자연 말",
+   "pron_roman": "jeon-che dae-bon — ja-yeon mal",
+   "display": "jeonche daebon — jayeon mal",
+   "sound_changed": false,
+   "meaning_en": "Full dialogue at natural speed",
+   "detail_en": "full script at natural speed",
+   "segments": [
+    {
+     "text": "민수 씨, 오늘 한국어 공부 다 했어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "거의 다 했어요. 이제 듣기만 남았어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "어때요? 많이 들려요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "처음에는 전혀 몰랐는데, 지금은 조금씩 들려요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "대단해요! 어떤 부분이 제일 어려워요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "받침 발음이요. 특히 꽃이가 꼬치로 들려서 놀랐어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "맞아요. 저도 처음에는 그랬어요. 계속 들으세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%"
+    },
+    {
+     "text": "응원해 주셔서 감사합니다. 내일 다시 도전할게요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/143_natural_jeonche-daebon-jayeon-mal.mp3",
+   "audio_bytes": 284492,
+   "audio_seconds": 47.32
+  },
+  {
+   "track_no": 144,
+   "id": "shadow-144",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d21_models",
+   "group_label": "Day 21 · Shadowing Challenge: One Minute at Native Speed — 9 tracks",
+   "day": 21,
+   "hangul": "따라 말하기 1–2",
+   "romanization": "ttara malhagi 1–2",
+   "pronunciation": "따라 말하기 1–2",
+   "pron_roman": "tta-ra mal-ha-gi 1–2",
+   "display": "ttara malhagi 1–2",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 1–2, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "민수 씨, 오늘 한국어 공부 다 했어요? 민수 씨, 오늘 한국어 공부 다 했어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "거의 다 했어요. 이제 듣기만 남았어요. 거의 다 했어요. 이제 듣기만 남았어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/144_shadow_ttara-malhagi-1-2.mp3",
+   "audio_bytes": 129548,
+   "audio_seconds": 21.49
+  },
+  {
+   "track_no": 145,
+   "id": "shadow-145",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d21_models",
+   "group_label": "Day 21 · Shadowing Challenge: One Minute at Native Speed — 9 tracks",
+   "day": 21,
+   "hangul": "따라 말하기 3–4",
+   "romanization": "ttara malhagi 3–4",
+   "pronunciation": "따라 말하기 3–4",
+   "pron_roman": "tta-ra mal-ha-gi 3–4",
+   "display": "ttara malhagi 3–4",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 3–4, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "어때요? 많이 들려요? 어때요? 많이 들려요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "처음에는 전혀 몰랐는데, 지금은 조금씩 들려요. 처음에는 전혀 몰랐는데, 지금은 조금씩 들려요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/145_shadow_ttara-malhagi-3-4.mp3",
+   "audio_bytes": 117884,
+   "audio_seconds": 19.55
+  },
+  {
+   "track_no": 146,
+   "id": "shadow-146",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d21_models",
+   "group_label": "Day 21 · Shadowing Challenge: One Minute at Native Speed — 9 tracks",
+   "day": 21,
+   "hangul": "따라 말하기 5–6",
+   "romanization": "ttara malhagi 5–6",
+   "pronunciation": "따라 말하기 5–6",
+   "pron_roman": "tta-ra mal-ha-gi 5–6",
+   "display": "ttara malhagi 5–6",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 5–6, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "대단해요! 어떤 부분이 제일 어려워요? 대단해요! 어떤 부분이 제일 어려워요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "받침 발음이요. 특히 꽃이가 꼬치로 들려서 놀랐어요. 받침 발음이요. 특히 꽃이가 꼬치로 들려서 놀랐어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/146_shadow_ttara-malhagi-5-6.mp3",
+   "audio_bytes": 148268,
+   "audio_seconds": 24.61
+  },
+  {
+   "track_no": 147,
+   "id": "shadow-147",
+   "kind": "shadow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d21_models",
+   "group_label": "Day 21 · Shadowing Challenge: One Minute at Native Speed — 9 tracks",
+   "day": 21,
+   "hangul": "따라 말하기 7–8",
+   "romanization": "ttara malhagi 7–8",
+   "pronunciation": "따라 말하기 7–8",
+   "pron_roman": "tta-ra mal-ha-gi 7–8",
+   "display": "ttara malhagi 7–8",
+   "sound_changed": false,
+   "meaning_en": "Shadow lines 7–8, twice each",
+   "detail_en": "shadowing lines, twice each",
+   "segments": [
+    {
+     "text": "맞아요. 저도 처음에는 그랬어요. 계속 들으세요. 맞아요. 저도 처음에는 그랬어요. 계속 들으세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "응원해 주셔서 감사합니다. 내일 다시 도전할게요. 응원해 주셔서 감사합니다. 내일 다시 도전할게요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/147_shadow_ttara-malhagi-7-8.mp3",
+   "audio_bytes": 169292,
+   "audio_seconds": 28.12
+  },
+  {
+   "track_no": 148,
+   "id": "dictation-148",
+   "kind": "dictation",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d21_models",
+   "group_label": "Day 21 · Shadowing Challenge: One Minute at Native Speed — 9 tracks",
+   "day": 21,
+   "hangul": "받아쓰기 1–4",
+   "romanization": "badasseugi 1–4",
+   "pronunciation": "바다쓰기 1–4",
+   "pron_roman": "ba-da-sseu-gi 1–4",
+   "display": "badasseugi 1–4 [ba-da-sseu-gi 1–4]",
+   "sound_changed": true,
+   "meaning_en": "Dictation — four lines",
+   "detail_en": "4 dictation lines, twice each",
+   "segments": [
+    {
+     "text": "민수 씨, 오늘 한국어 공부 다 했어요? 민수 씨, 오늘 한국어 공부 다 했어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "거의 다 했어요. 이제 듣기만 남았어요. 거의 다 했어요. 이제 듣기만 남았어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "어때요? 많이 들려요? 어때요? 많이 들려요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "처음에는 전혀 몰랐는데, 지금은 조금씩 들려요. 처음에는 전혀 몰랐는데, 지금은 조금씩 들려요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/148_dictation_badasseugi-1-4.mp3",
+   "audio_bytes": 252236,
+   "audio_seconds": 41.94
+  },
+  {
+   "track_no": 149,
+   "id": "sentence-149",
+   "kind": "sentence",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d21_models",
+   "group_label": "Day 21 · Shadowing Challenge: One Minute at Native Speed — 9 tracks",
+   "day": 21,
+   "hangul": "핵심 문장 1–2",
+   "romanization": "haeksim munjang 1–2",
+   "pronunciation": "핵씸 문장 1–2",
+   "pron_roman": "haek-ssim mun-jang 1–2",
+   "display": "haeksim munjang 1–2 [haek-ssim mun-jang 1–2]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 1–2, twice each",
+   "detail_en": "key sentences, twice each",
+   "segments": [
+    {
+     "text": "오늘 한국어 공부 다 했어요? 오늘 한국어 공부 다 했어요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "이제 듣기만 남았어요. 이제 듣기만 남았어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/149_sentence_haeksim-munjang-1-2.mp3",
+   "audio_bytes": 81740,
+   "audio_seconds": 13.52
+  },
+  {
+   "track_no": 150,
+   "id": "sentence-150",
+   "kind": "sentence",
+   "category": "03_part3",
+   "category_label": "Part 3 · Fast Native Speech & Shadowing (NO-ROMAN)",
+   "group": "d21_models",
+   "group_label": "Day 21 · Shadowing Challenge: One Minute at Native Speed — 9 tracks",
+   "day": 21,
+   "hangul": "핵심 문장 3–4",
+   "romanization": "haeksim munjang 3–4",
+   "pronunciation": "핵씸 문장 3–4",
+   "pron_roman": "haek-ssim mun-jang 3–4",
+   "display": "haeksim munjang 3–4 [haek-ssim mun-jang 3–4]",
+   "sound_changed": true,
+   "meaning_en": "Key sentences 3–4, twice each",
+   "detail_en": "key sentences, twice each",
+   "segments": [
+    {
+     "text": "처음에는 전혀 몰랐는데, 지금은 조금씩 들려요. 처음에는 전혀 몰랐는데, 지금은 조금씩 들려요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-10%"
+    },
+    {
+     "text": "특히 꽃이가 꼬치로 들려서 놀랐어요. 특히 꽃이가 꼬치로 들려서 놀랐어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-10%"
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/150_sentence_haeksim-munjang-3-4.mp3",
+   "audio_bytes": 118748,
+   "audio_seconds": 19.69
+  }
+ ],
+ "audio_summary": {
+  "total_bytes": 22907384,
+  "total_seconds": 3805.2,
+  "all_exist": true
+ },
+ "engine_verification": {
+  "tracks_checked": 150,
+  "romanization_mismatches": 0,
+  "pronunciation_mismatches": 0,
+  "note": "Every romanization / pronunciation / bracketed hint field equals hangul_pron.py output."
+ }
+}
