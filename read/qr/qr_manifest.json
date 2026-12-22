@@ -1,0 +1,113 @@
+{
+ "base_url": "https://loaddogg.github.io/hangul-master-14days/read/",
+ "codes": [
+  {
+   "file": "qr/qr_main_hub.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/read/",
+   "description": "Book 5 Grammar & Reading audio hub — all 120 tracks (main QR)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "decoded_small_px": 360,
+   "pure_black_white": true,
+   "bytes": 4003
+  },
+  {
+   "file": "qr/qr_part1.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/read/#part1",
+   "description": "Part 1 — Essential Grammar & Verb Conjugation (tracks 001–042)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "decoded_small_px": 400,
+   "pure_black_white": true,
+   "bytes": 3990
+  },
+  {
+   "file": "qr/qr_part2.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/read/#part2",
+   "description": "Part 2 — 500 Core Words & Sentence Building (tracks 043–084)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "decoded_small_px": 400,
+   "pure_black_white": true,
+   "bytes": 3985
+  },
+  {
+   "file": "qr/qr_part3.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/read/#part3",
+   "description": "Part 3 — Real Short Stories, NO-ROMAN (tracks 085–120)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "decoded_small_px": 400,
+   "pure_black_white": true,
+   "bytes": 3986
+  },
+  {
+   "file": "qr/qr_back_cover.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/read/#hub",
+   "description": "Back page / back cover — all 120 tracks",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "decoded_small_px": 400,
+   "pure_black_white": true,
+   "bytes": 3983
+  },
+  {
+   "file": "qr/qr_book1.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/",
+   "description": "Book 1 audio hub (series)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "decoded_small_px": 400,
+   "pure_black_white": true,
+   "bytes": 3988
+  }
+ ]
+}
