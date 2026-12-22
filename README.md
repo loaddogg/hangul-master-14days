@@ -1,6 +1,6 @@
 # Read Hangul in 14 Days · Official Free Audio & Flashcards
 
-Free companion hub for **Read Hangul in 14 Days: The Real-Sound Korean Master Workbook** — written by a Native Korean Author (Sungchul Shin).
+Free companion hub for **Read Hangul in 14 Days: The Real-Sound Korean Master Workbook** — written by a Native Korean Author (S. C. Shin).
 
 **Live site:** https://loaddogg.github.io/hangul-master-14days/
 
@@ -28,4 +28,4 @@ Free companion hub for **Read Hangul in 14 Days: The Real-Sound Korean Master Wo
 - **Audio:** Microsoft Edge neural TTS via `edge-tts` (voice `ko-KR-SunHiNeural`, rate −10%).
 - No real brand, trademark or chain-store name is used anywhere.
 
-© 2026 Sungchul Shin. Free to use alongside the workbook.
+© 2026 S. C. Shin. Free to use alongside the workbook.
