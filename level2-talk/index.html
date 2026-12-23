@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#263238">
+<title>Real Korean Conversation &amp; Nuance · Official Free Audio Hub (150 tracks)</title>
+<meta name="description" content="Official free audio companion for Real Korean Conversation &amp; Nuance (Book 1 of The Korean Master Series · Level 2) — 150 Korean audio tracks: key expressions, textbook vs real, drill cues, shadowing and 25 real dialogues in slow and natural speed. Written by a Native Korean Author.">
+<style>
+  :root{
+    --cream:#f1f4f5; --paper:#ffffff; --ink:#1c262b; --ink-soft:#3a4a52;
+    --muted:#64727a; --line:#d7e0e3; --accent:#e8b954; --accent-ink:#2a1c00;
+    --slate:#263238; --slate-2:#334850; --teal:#1f5c66; --steel:#4f7c8c; --ok:#1d7a4a;
+    --shadow:0 6px 20px rgba(20,32,38,.10); --radius:18px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans KR","Malgun Gothic","Nanum Gothic",sans-serif;
+    line-height:1.5;-webkit-text-size-adjust:100%;padding-bottom:calc(18px + env(safe-area-inset-bottom));}
+  body.has-player{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+  button{font:inherit;color:inherit;cursor:pointer}
+  a{color:var(--teal)}
+  .hero{background:
+      radial-gradient(1100px 420px at 88% -70%, rgba(232,185,84,.34), transparent 60%),
+      radial-gradient(900px 420px at -10% 130%, rgba(79,124,140,.36), transparent 60%),
+      linear-gradient(160deg,#263238 0%,#334850 55%,#263238 100%);
+    color:#f6f1e6;padding:26px 18px 30px;}
+  .hero-inner{max-width:760px;margin:0 auto;text-align:center}
+  .seal{width:52px;height:52px;margin:0 auto 12px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+    background:var(--accent);color:var(--slate);font-weight:900;font-size:22px;box-shadow:0 4px 0 #9c7420,0 8px 18px rgba(0,0,0,.25)}
+  .kicker{margin:0 0 8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#f2cf8a;font-weight:700}
+  .hero h1{margin:0;font-family:"Noto Serif KR","Nanum Myeongjo",serif;font-weight:700;
+    font-size:clamp(22px,5.2vw,34px);line-height:1.25;letter-spacing:-.01em}
+  .hero h1 .hl{display:block;color:#f8d9a3;font-size:.8em;margin-top:4px}
+  .byline{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0;padding:7px 14px;border-radius:999px;
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);font-size:14px;font-weight:700}
+  .byline .dot{width:6px;height:6px;border-radius:50%;background:#f2cf8a}
+  .hero .sub{margin:12px auto 0;max-width:620px;font-size:13.5px;color:#dfe8ea;opacity:.95}
+  .tabs{position:sticky;top:0;z-index:30;display:flex;gap:6px;justify-content:center;background:rgba(241,244,245,.95);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:8px 10px}
+  .tab{flex:1 1 0;max-width:220px;border:1px solid transparent;background:transparent;padding:10px 6px;border-radius:12px;
+    font-weight:800;font-size:14.5px;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px}
+  .tab.active{background:var(--slate);color:#fff;box-shadow:var(--shadow)}
+  main{max-width:760px;margin:0 auto;padding:16px 14px 30px}
+  .panel{display:none}.panel.active{display:block;animation:fade .18s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 13px;
+    font-size:13.5px;font-weight:700;color:var(--ink-soft);min-height:40px;display:inline-flex;align-items:center;gap:6px}
+  .chip span{font-size:11.5px;font-weight:800;color:var(--muted);background:#e6edef;padding:1px 7px;border-radius:999px}
+  .chip.active{background:var(--steel);border-color:var(--steel);color:#fff}
+  .chip.active span{background:rgba(255,255,255,.22);color:#fff}
+  .groupbar{display:flex;align-items:center;gap:10px;margin:2px 0 10px}
+  .groupbar label{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .groupbar select{flex:1;min-width:0;padding:9px 12px;border-radius:12px;border:1px solid var(--line);
+    background:var(--paper);font:inherit;font-size:13.5px;color:var(--ink);font-weight:600}
+  .hint{font-size:12.5px;color:var(--muted);margin:6px 2px 12px}.hint strong{color:var(--ink-soft)}
+  .grouphead{display:flex;align-items:baseline;gap:8px;margin:18px 4px 8px;font-size:14px;font-weight:800;color:var(--slate)}
+  .grouphead .cnt{font-size:11.5px;font-weight:800;color:var(--muted);background:#e3eaec;border-radius:999px;padding:1px 8px}
+  .groupdesc{font-size:12px;color:var(--muted);margin:-4px 4px 8px}
+  .tracklist{display:flex;flex-direction:column;gap:8px}
+  .track{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--paper);
+    border:1px solid var(--line);border-radius:16px;padding:11px 12px;box-shadow:0 2px 6px rgba(20,32,38,.04);
+    transition:border-color .12s,box-shadow .12s,transform .08s}
+  .track:active{transform:scale(.992)}
+  .track.active{border-color:var(--steel);box-shadow:0 0 0 2px rgba(79,124,140,.18)}
+  .track.playing{background:#f6f9fa}
+  .tno{flex:0 0 30px;text-align:center;font-size:11.5px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
+  .tmain{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+  .line1{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+  .hangul{font-size:19px;font-weight:900;letter-spacing:-.01em;line-height:1.25;word-break:keep-all}
+  .pill{font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:#e9f0f2;color:var(--teal);white-space:nowrap}
+  .pill.slow{background:#fdf3dc;color:#8a5a00}
+  .pill.real{background:#e7f1ec;color:var(--ok)}
+  .pill.tb{background:#eef0f1;color:var(--muted)}
+  .rom{font-size:13.5px;font-weight:700;color:var(--slate-2);word-break:break-word}
+  .rom .br{color:var(--muted);font-weight:600}
+  .meta{font-size:12.5px;color:var(--muted);word-break:break-word}.meta b{color:var(--ink-soft)}
+  .tplay{flex:0 0 40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#e9eff1;color:var(--ink);font-size:14px}
+  .track.playing .tplay{background:var(--steel);color:#fff}
+  .miniplayer{position:fixed;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));transform:translateX(-50%);
+    width:min(740px,calc(100% - 20px));z-index:40;background:var(--slate);color:#f6f1e6;border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.32);padding:10px 12px 12px;display:flex;align-items:center;gap:8px}
+  .miniplayer[hidden]{display:none}
+  .mp-progress{position:absolute;left:14px;right:14px;top:0;height:3px;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden}
+  .mp-progress span{display:block;height:100%;width:0;background:#f2cf8a;transition:width .15s linear}
+  .mp-btn{flex:0 0 40px;height:40px;border-radius:50%;border:none;background:rgba(255,255,255,.12);color:#fff;font-size:15px;
+    display:flex;align-items:center;justify-content:center}
+  .mp-btn.main{background:var(--steel);flex-basis:44px;height:44px;font-size:17px}
+  .mp-info{flex:1;min-width:0;padding:0 2px}
+  .mp-title{font-size:14.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mp-sub{font-size:11.5px;color:#cbd7db;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+  .panel h2{font-size:19px;margin:6px 4px 4px}
+  table.plan{width:100%;border-collapse:collapse;font-size:12.5px;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  table.plan th{background:var(--slate);color:#fff;text-align:left;padding:8px 8px;font-size:11.5px;letter-spacing:.04em}
+  table.plan td{padding:8px 8px;border-top:1px solid var(--line);vertical-align:top}
+  table.plan tr:nth-child(even) td{background:#f6f9fa}
+  .dl-grid{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+  .dl-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:0 2px 8px rgba(20,32,38,.04)}
+  .dl-card h3{margin:0 0 4px;font-size:16px}.dl-card p{margin:0 0 12px;font-size:13px;color:var(--muted)}
+  .dl-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 16px;border-radius:13px;
+    background:var(--steel);color:#fff;text-decoration:none;font-weight:800;font-size:14.5px;width:100%}
+  .dl-btn.alt{background:var(--slate-2)}.dl-btn.ghost{background:#e9eff1;color:var(--ink)}
+  .about{margin-top:18px;background:#e9eff1;border-radius:var(--radius);padding:14px 16px;font-size:12.5px;color:var(--ink-soft)}
+  .about h3{margin:0 0 6px;font-size:14px;color:var(--ink)}.about p{margin:0 0 6px}
+  footer{max-width:760px;margin:0 auto;padding:8px 18px 26px;text-align:center;font-size:12px;color:var(--muted)}
+  footer a{color:var(--teal);font-weight:700;text-decoration:none}
+  .toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);z-index:60;background:var(--slate);color:#fff;
+    padding:10px 16px;border-radius:999px;font-size:13px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.3);opacity:0;
+    pointer-events:none;transition:opacity .2s;max-width:88vw;text-align:center}
+  .toast.show{opacity:1}
+  @media (min-width:700px){.hero{padding:36px 24px 38px}.track{padding:13px 16px;gap:14px}.hangul{font-size:21px}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="seal" aria-hidden="true">실</div>
+    <p class="kicker">Official Free Companion · 150 Audio Tracks · Level 2 · Book 1</p>
+    <h1>Real Korean Conversation &amp; Nuance · <span class="hl">Official Free Audio Hub</span></h1>
+    <p class="byline"><span class="dot"></span>Written by a Native Korean Author<span class="dot"></span></p>
+    <p class="sub">Book 1 of The Korean Master Series · Level 2 — 15 chapters, 25 real dialogues, natural (+0%) and slow (−28%) versions, and a textbook version to hear the difference. 100% free, no app or sign-up needed.</p>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Companion sections">
+  <button class="tab active" data-tab="audio" role="tab" aria-selected="true" id="tabbtn-audio">🎧 Audio</button>
+  <button class="tab" data-tab="plan" role="tab" aria-selected="false" id="tabbtn-plan">🗺️ Book Map</button>
+  <button class="tab" data-tab="download" role="tab" aria-selected="false" id="tabbtn-download">⬇️ Downloads</button>
+</nav>
+
+<main>
+  <section id="tab-audio" class="panel active" role="tabpanel" aria-labelledby="tabbtn-audio">
+    <div class="chips" id="audioFilter" role="group" aria-label="Audio part filter">
+      <button class="chip active" data-filter="all">All <span>150</span></button>
+      <button class="chip" data-filter="part1">Part 1 · Levels &amp; Relationships <span>25</span></button>
+      <button class="chip" data-filter="part2">Part 2 · Contractions &amp; Endings <span>25</span></button>
+      <button class="chip" data-filter="part3">Part 3 · Emotion &amp; Tone <span>25</span></button>
+      <button class="chip" data-filter="part4">Part 4 · 25 Real Dialogues <span>75</span></button>
+    </div>
+    <div class="groupbar">
+      <label for="audioGroup">Group</label>
+      <select id="audioGroup" aria-label="Filter by group"></select>
+    </div>
+    <p class="hint">Tap any row to hear it instantly. <span class="pill slow" style="padding:1px 6px">slow −28%</span> is the slowed version — <span class="pill real" style="padding:1px 6px">real +0%</span> is the natural dialogue, and <span class="pill tb" style="padding:1px 6px">textbook</span> is the stiff version to compare. Every TRACK number matches the pill printed in your book.</p>
+    <div id="trackList" class="tracklist" aria-live="polite"></div>
+  </section>
+
+  <section id="tab-plan" class="panel" role="tabpanel" aria-labelledby="tabbtn-plan">
+    <h2>The book map</h2>
+    <p class="hint">Each chapter and each dialogue maps to a group of tracks. Chapter N = tracks 5N−4 to 5N; Dialogue N = tracks 73+3N to 75+3N.</p>
+    <table class="plan">
+      <thead><tr><th>Section</th><th>Focus</th><th>Book pages</th><th>Audio</th><th>Listen</th></tr></thead>
+      <tbody>
+<tr><td><b>Ch 1</b></td><td>The Four Speech Levels — 네 가지 말투, 한 장의 지도</td><td>p.10–16</td><td>Tracks 001–005</td><td><a href="#part1">Open</a></td></tr>
+<tr><td><b>Ch 2</b></td><td>Making the Switch — 어색하지 않게 말 놓기</td><td>p.17–23</td><td>Tracks 006–010</td><td><a href="#part1">Open</a></td></tr>
+<tr><td><b>Ch 3</b></td><td>Soft Requests, Polite No — 정중한 거절, 완곡한 부탁</td><td>p.24–30</td><td>Tracks 011–015</td><td><a href="#part1">Open</a></td></tr>
+<tr><td><b>Ch 4</b></td><td>What the Textbook Taught — 교과서 말투 vs 실제 한국인 말투</td><td>p.31–37</td><td>Tracks 016–020</td><td><a href="#part1">Open</a></td></tr>
+<tr><td><b>Ch 5</b></td><td>Who You Are to Me — 호칭과 관계의 뉘앙스</td><td>p.38–44</td><td>Tracks 021–025</td><td><a href="#part1">Open</a></td></tr>
+<tr><td><b>Ch 6</b></td><td>Contractions I: Pronouns & Particles — 구어 축약 1 — 뭘, 그건, 난</td><td>p.48–54</td><td>Tracks 026–030</td><td><a href="#part2">Open</a></td></tr>
+<tr><td><b>Ch 7</b></td><td>Contractions II: Verbs & Endings — 구어 축약 2 — 돼요, 봤어요, ~고 있어요</td><td>p.55–61</td><td>Tracks 031–035</td><td><a href="#part2">Open</a></td></tr>
+<tr><td><b>Ch 8</b></td><td>The Sound of Thinking — 추임새와 담화표지</td><td>p.62–68</td><td>Tracks 036–040</td><td><a href="#part2">Open</a></td></tr>
+<tr><td><b>Ch 9</b></td><td>Core Endings I: -잖아요 · -거든요 · -더라고요 — 핵심 종결어미 1 — 아는 것, 이유, 본 것</td><td>p.69–75</td><td>Tracks 041–045</td><td><a href="#part2">Open</a></td></tr>
+<tr><td><b>Ch 10</b></td><td>Core Endings II: -네요 · -는 편이에요 · -길래 · -(으)ㄹ 텐데 — 핵심 종결어미 2 — 발견, 경향, 관찰, 짐작</td><td>p.76–82</td><td>Tracks 046–050</td><td><a href="#part2">Open</a></td></tr>
+<tr><td><b>Ch 11</b></td><td>The Temperature of No — 거절의 온도 — 1에서 5까지</td><td>p.86–92</td><td>Tracks 051–055</td><td><a href="#part3">Open</a></td></tr>
+<tr><td><b>Ch 12</b></td><td>Sorry, and What Comes After — 사과와 수습의 말</td><td>p.93–99</td><td>Tracks 056–060</td><td><a href="#part3">Open</a></td></tr>
+<tr><td><b>Ch 13</b></td><td>Sitting Beside Sadness — 위로의 말 — 곁에 있어 주는 말</td><td>p.100–106</td><td>Tracks 061–065</td><td><a href="#part3">Open</a></td></tr>
+<tr><td><b>Ch 14</b></td><td>When You Are Not Happy — 불만과 빈정거림의 온도</td><td>p.107–113</td><td>Tracks 066–070</td><td><a href="#part3">Open</a></td></tr>
+<tr><td><b>Ch 15</b></td><td>Affection in Odd Places — 반가움·장난·진심의 톤</td><td>p.114–120</td><td>Tracks 071–075</td><td><a href="#part3">Open</a></td></tr>
+<tr><td><b>Domain 1</b></td><td>Friends, Couples & Crushes · 친구·연인·썸 — Dialogues 1–5</td><td>p.124–133</td><td>Tracks 076–090</td><td><a href="#part4">Open</a></td></tr>
+<tr><td><b>Domain 2</b></td><td>Work: Bosses, Colleagues & Office Dinners · 직장 — Dialogues 6–10</td><td>p.134–143</td><td>Tracks 091–105</td><td><a href="#part4">Open</a></td></tr>
+<tr><td><b>Domain 3</b></td><td>Family, Elders & Holidays · 가족·어른·명절 — Dialogues 11–15</td><td>p.144–153</td><td>Tracks 106–120</td><td><a href="#part4">Open</a></td></tr>
+<tr><td><b>Domain 4</b></td><td>Phone, Doctor & Daily Friction · 전화·병원·일상 마찰 — Dialogues 16–20</td><td>p.154–163</td><td>Tracks 121–135</td><td><a href="#part4">Open</a></td></tr>
+<tr><td><b>Domain 5</b></td><td>Gatherings & Small Talk · 모임·스몰토크 — Dialogues 21–25</td><td>p.164–173</td><td>Tracks 136–150</td><td><a href="#part4">Open</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="tab-download" class="panel" role="tabpanel" aria-labelledby="tabbtn-download">
+    <h2>Download &amp; study offline</h2>
+    <p class="hint">Every file below is free. Save them to your phone or computer and study without a connection.</p>
+    <div class="dl-grid">
+      <div class="dl-card">
+        <h3>🎧 All 150 audio tracks (MP3 pack)</h3>
+        <p>Every track in one ZIP file — 15 chapters × 5 tracks and 25 dialogues × 3 tracks.</p>
+        <a class="dl-btn alt" href="downloads/audio_150_tracks.zip" download>⬇️ Download audio pack (ZIP · 150 MP3)</a>
+      </div>
+      <div class="dl-card">
+        <h3>🗂️ Full curriculum &amp; audio manifest</h3>
+        <p>Master JSON: all 150 tracks with romanization, standard pronunciation, meanings, audio file names and segments.</p>
+        <a class="dl-btn ghost" href="curriculum_audio.json" download>⬇️ Download curriculum_audio.json</a>
+      </div>
+      <div class="dl-card">
+        <h3>📱 QR codes for print</h3>
+        <p>Print-ready 1215 × 1215 px QR codes for Part 1–4, the hub, the back cover and the series hub.</p>
+        <a class="dl-btn ghost" href="qr/qr_manifest.json" download>⬇️ QR manifest (choose a PNG in /qr/)</a>
+      </div>
+    </div>
+    <div class="about">
+      <h3>About this free companion</h3>
+      <p>Made to accompany <strong>Real Korean Conversation &amp; Nuance: Natural Speech, Honorifics, Contractions &amp; Emotional Tone</strong> — Book 1 of The Korean Master Series · Level 2, written by a Native Korean Author.</p>
+      <p>Romanization (Revised Romanization) and pronunciation hints are generated from the Hangul by the standard-pronunciation engine used throughout the book — the printed book itself contains no romanization. Audio is narrated by clear Korean neural voices (female SunHi and male InJoon), with natural (+0%) and slow (−28%) versions of every key line and every dialogue.</p>
+      <p>Scan the QR codes printed in your book to jump straight to each part: <strong>#part1</strong> speech levels &amp; relationships · <strong>#part2</strong> contractions, fillers &amp; endings · <strong>#part3</strong> emotion &amp; tone · <strong>#part4</strong> 25 real dialogues · <strong>#hub</strong> all 150 tracks.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 S. C. Shin · <strong>Real Korean Conversation &amp; Nuance</strong> · The Korean Master Series · Level 2 · Book 1 of 5 · <a href="https://loaddogg.github.io/hangul-master-14days/">Level 1 series hub</a>
+</footer>
+
+<div id="miniPlayer" class="miniplayer" hidden aria-label="Audio player">
+  <div class="mp-progress"><span id="mpBar"></span></div>
+  <button id="mpPrev" class="mp-btn" aria-label="Previous track">⏮</button>
+  <button id="mpToggle" class="mp-btn main" aria-label="Play or pause">▶</button>
+  <div class="mp-info">
+    <div class="mp-title" id="mpTitle">—</div>
+    <div class="mp-sub" id="mpSub"></div>
+  </div>
+  <button id="mpNext" class="mp-btn" aria-label="Next track">⏭</button>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var FILTER_TO_CAT = { all: null, part1: "01_part1", part2: "02_part2", part3: "03_part3", part4: "04_part4" };
+  var DATA = null, BY_NO = {}, GROUP_DESC = {};
+  var state = { tab: "audio", audioFilter: "all", audioGroup: "all" };
+  var player = new Audio(); player.preload = "none";
+  var current = null, toastTimer = null;
+
+  function $(id){ return document.getElementById(id); }
+  function esc(s){ return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/\"/g,"&quot;").replace(/'/g,"&#39;"); }
+  function toast(msg){ var el = $("toast"); el.textContent = msg; el.classList.add("show"); clearTimeout(toastTimer); toastTimer = setTimeout(function(){ el.classList.remove("show"); }, 2400); }
+
+  fetch("curriculum_audio.json")
+    .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(init)
+    .catch(function(err){ $("trackList").innerHTML = '<div class="dl-card"><h3>Could not load the curriculum data</h3><p>' + esc(err.message) + ' — please check your connection and reload.</p></div>'; });
+
+  function init(d){
+    DATA = d;
+    d.tracks.forEach(function(t){ BY_NO[t.track_no] = t; });
+    d.categories.forEach(function(c){ c.groups.forEach(function(g){ if(g.desc_en) GROUP_DESC[g.id] = g.desc_en; }); });
+    bindTabs(); bindAudio(); bindPlayer();
+    window.addEventListener("hashchange", applyHash);
+    applyHash();
+  }
+
+  function getTracks(){
+    var cat = FILTER_TO_CAT[state.audioFilter];
+    return DATA.tracks.filter(function(t){
+      return (!cat || t.category === cat) && (state.audioGroup === "all" || t.group === state.audioGroup);
+    });
+  }
+  function switchTab(tab, fromHash){
+    state.tab = tab;
+    var tabs = document.querySelectorAll(".tab"), panels = document.querySelectorAll(".panel"), i;
+    for(i=0;i<tabs.length;i++){ var on = tabs[i].getAttribute("data-tab") === tab; tabs[i].classList.toggle("active", on); tabs[i].setAttribute("aria-selected", on ? "true" : "false"); }
+    for(i=0;i<panels.length;i++){ panels[i].classList.toggle("active", panels[i].id === "tab-" + tab); }
+    if(!fromHash) syncHash();
+  }
+  function syncHash(){
+    var h = "";
+    if(state.tab === "plan") h = "#plan";
+    else if(state.tab === "download") h = "#download";
+    else if(state.tab === "audio") h = (state.audioFilter === "all") ? "#hub" : "#" + state.audioFilter;
+    var target = location.pathname + location.search + h;
+    if(location.pathname + location.search + location.hash !== target){ history.replaceState(null, "", target); }
+  }
+  function applyHash(){
+    var h = location.hash.replace(/^#/, "").toLowerCase();
+    if(h === "plan"){ switchTab("plan", true); }
+    else if(h === "download" || h === "downloads"){ switchTab("download", true); }
+    else if(h === "part1" || h === "part2" || h === "part3" || h === "part4"){
+      switchTab("audio", true); setAudioFilter(h, true); window.scrollTo({top:0, behavior:"auto"});
+    } else { switchTab("audio", true); setAudioFilter("all", true); }
+  }
+  function bindTabs(){
+    var tabs = document.querySelectorAll(".tab");
+    for(var i=0;i<tabs.length;i++){ tabs[i].addEventListener("click", function(){ switchTab(this.getAttribute("data-tab"), false); window.scrollTo({top:0, behavior:"auto"}); }); }
+  }
+  function bindAudio(){
+    var chips = $("audioFilter").querySelectorAll(".chip");
+    for(var i=0;i<chips.length;i++){ chips[i].addEventListener("click", function(){ setAudioFilter(this.getAttribute("data-filter"), false); }); }
+    $("audioGroup").addEventListener("change", function(){ state.audioGroup = this.value; renderTrackList(); });
+  }
+  function setAudioFilter(f, fromHash){
+    state.audioFilter = f; state.audioGroup = "all";
+    var chips = $("audioFilter").querySelectorAll(".chip");
+    for(var i=0;i<chips.length;i++){ chips[i].classList.toggle("active", chips[i].getAttribute("data-filter") === f); }
+    populateGroupSelect(); renderTrackList();
+    if(!fromHash) syncHash();
+  }
+  function populateGroupSelect(){
+    var sel = $("audioGroup"), catId = FILTER_TO_CAT[state.audioFilter];
+    var html = '<option value="all">All groups</option>';
+    DATA.categories.forEach(function(cat){
+      if(catId && cat.id !== catId) return;
+      html += '<optgroup label="' + esc(cat.label) + '">';
+      cat.groups.forEach(function(g){ html += '<option value="' + esc(g.id) + '">' + esc(g.label) + '</option>'; });
+      html += '</optgroup>';
+    });
+    sel.innerHTML = html; sel.value = "all";
+  }
+  function kindClass(k){
+    if(k === "key_slow" || k === "dialogue_slow") return "slow";
+    if(k === "dialogue") return "real";
+    if(k === "textbook") return "tb";
+    return "";
+  }
+  function kindLabel(k){
+    return ({ key: "key expressions", key_slow: "key · slow −28%", compare: "textbook vs real", drill: "drill cues",
+              shadow: "shadowing", dialogue: "real dialogue +0%", dialogue_slow: "real dialogue −28%",
+              textbook: "textbook version" })[k] || k;
+  }
+  function rowHtml(t){
+    var h = '<button class="track" data-no="' + t.track_no + '" aria-label="Play track ' + t.track_no + '">';
+    h += '<span class="tno">' + (t.track_no < 10 ? "0" : "") + (t.track_no < 100 ? "0" : "") + t.track_no + '</span>';
+    h += '<span class="tmain"><span class="line1">';
+    h += '<span class="hangul">' + esc(t.hangul) + '</span>';
+    h += '<span class="pill ' + kindClass(t.kind) + '">' + esc(kindLabel(t.kind)) + '</span>';
+    h += '</span><span class="line2"><span class="rom">' + esc(t.romanization) + ' <span class="br">[' + esc(t.pron_roman) + ']</span></span>';
+    h += ' <span class="meta">· ' + esc(t.detail_en) + '</span>';
+    h += '</span></span><span class="tplay" aria-hidden="true">▶</span></button>';
+    return h;
+  }
+  function renderTrackList(){
+    var list = $("trackList"), items = getTracks(), html = "", lastGroup = null, counts = {};
+    items.forEach(function(t){ counts[t.group] = (counts[t.group] || 0) + 1; });
+    items.forEach(function(t){
+      if(t.group !== lastGroup){
+        lastGroup = t.group;
+        html += '<div class="grouphead">' + esc(t.group_label) + ' <span class="cnt">' + counts[t.group] + '</span></div>';
+        if(GROUP_DESC[t.group]) html += '<div class="groupdesc">' + esc(GROUP_DESC[t.group]) + '</div>';
+      }
+      html += rowHtml(t);
+    });
+    list.innerHTML = html || '<p class="hint">No tracks in this group.</p>';
+    var rows = list.querySelectorAll(".track");
+    for(var i=0;i<rows.length;i++){ rows[i].addEventListener("click", function(){ playTrack(parseInt(this.getAttribute("data-no"), 10)); }); }
+    updateRowStates();
+  }
+  function playTrack(no){
+    var t = BY_NO[no]; if(!t) return;
+    if(current && current.track_no === no && !player.paused){ player.pause(); return; }
+    if(current && current.track_no === no && player.paused && player.src && player.currentTime > 0 && !player.ended){ resume(); return; }
+    current = t; player.src = t.audio; player.currentTime = 0;
+    var p = player.play(); if(p && p.catch){ p.catch(function(err){ toast("Could not play audio: " + (err && err.message ? err.message : "tap again")); }); }
+    updateNowPlaying();
+  }
+  function resume(){ var p = player.play(); if(p && p.catch) p.catch(function(){}); updateNowPlaying(); }
+  function neighborTrack(dir){
+    if(!current) return null;
+    var list = getTracks(), i = list.findIndex(function(t){ return t.track_no === current.track_no; });
+    if(i < 0){ list = DATA.tracks; i = list.findIndex(function(t){ return t.track_no === current.track_no; }); }
+    if(i < 0 || list.length === 0) return null;
+    return list[(i + dir + list.length) % list.length];
+  }
+  function bindPlayer(){
+    $("mpToggle").addEventListener("click", function(){ if(!current) return; if(player.paused) resume(); else player.pause(); });
+    $("mpPrev").addEventListener("click", function(){ var t = neighborTrack(-1); if(t) playTrack(t.track_no); });
+    $("mpNext").addEventListener("click", function(){ var t = neighborTrack(1); if(t) playTrack(t.track_no); });
+    player.addEventListener("play", updateNowPlaying); player.addEventListener("pause", updateNowPlaying);
+    player.addEventListener("ended", updateNowPlaying); player.addEventListener("timeupdate", updateProgress);
+    player.addEventListener("loadedmetadata", updateProgress);
+    player.addEventListener("error", function(){ if(current) toast("Audio file could not be loaded. Check your connection."); updateNowPlaying(); });
+  }
+  function updateProgress(){
+    var bar = $("mpBar"); if(!bar) return;
+    var d = player.duration, ratio = (isFinite(d) && d > 0) ? Math.min(1, player.currentTime / d) : 0;
+    bar.style.width = (ratio * 100).toFixed(1) + "%";
+  }
+  function updateNowPlaying(){
+    var mp = $("miniPlayer");
+    if(!current){ mp.hidden = true; document.body.classList.remove("has-player"); return; }
+    mp.hidden = false; document.body.classList.add("has-player");
+    $("mpTitle").textContent = current.hangul + " · " + kindLabel(current.kind);
+    $("mpSub").textContent = current.detail_en || "";
+    $("mpToggle").textContent = player.paused ? "▶" : "⏸";
+    updateRowStates();
+  }
+  function updateRowStates(){
+    var rows = document.querySelectorAll(".track");
+    for(var i=0;i<rows.length;i++){
+      var no = parseInt(rows[i].getAttribute("data-no"), 10);
+      var on = current && current.track_no === no;
+      rows[i].classList.toggle("active", !!on);
+      rows[i].classList.toggle("playing", !!(on && !player.paused));
+    }
+  }
+})();
+</script>
+</body>
+</html>
