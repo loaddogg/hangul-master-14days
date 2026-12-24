@@ -4928,10 +4928,10 @@
    "detail_en": "5 key lines, natural speed",
    "segments": [
     {
-     "text": "엄마가 일찍 자래요.",
+     "text": "엄마가 일찍 쉬래요.",
      "voice": "ko-KR-SunHiNeural",
      "rate": "+0%",
-     "hangul": "엄마가 일찍 자래요."
+     "hangul": "엄마가 일찍 쉬래요."
     },
     {
      "text": "친구가 점심을 같이 먹재요.",
@@ -4960,8 +4960,8 @@
    ],
    "voice": "ko-KR-SunHiNeural",
    "audio": "audio/092_key_namui-mareul-jeonhaneun-beop-2-eu-rago-jag.mp3",
-   "audio_bytes": 111692,
-   "audio_seconds": 18.51
+   "audio_bytes": 111404,
+   "audio_seconds": 18.46
   },
   {
    "track_no": 93,
@@ -4981,10 +4981,10 @@
    "detail_en": "the same 5 lines at −28%",
    "segments": [
     {
-     "text": "엄마가 일찍 자래요.",
+     "text": "엄마가 일찍 쉬래요.",
      "voice": "ko-KR-SunHiNeural",
      "rate": "-28%",
-     "hangul": "엄마가 일찍 자래요."
+     "hangul": "엄마가 일찍 쉬래요."
     },
     {
      "text": "친구가 점심을 같이 먹재요.",
@@ -5013,8 +5013,8 @@
    ],
    "voice": "ko-KR-SunHiNeural",
    "audio": "audio/093_key_slow_namui-mareul-jeonhaneun-beop-2-eu-rago-jag.mp3",
-   "audio_bytes": 146684,
-   "audio_seconds": 24.34
+   "audio_bytes": 146252,
+   "audio_seconds": 24.27
   },
   {
    "track_no": 94,
@@ -5034,10 +5034,10 @@
    "detail_en": "4 full-step chain sentences, natural speed",
    "segments": [
     {
-     "text": "엄마가 오늘은 일찍 자라고 하셨어요.",
+     "text": "엄마가 오늘은 일찍 쉬라고 하셨어요.",
      "voice": "ko-KR-SunHiNeural",
      "rate": "+0%",
-     "hangul": "엄마가 오늘은 일찍 자라고 하셨어요."
+     "hangul": "엄마가 오늘은 일찍 쉬라고 하셨어요."
     },
     {
      "text": "친구가 점심을 같이 먹자고 해요.",
@@ -5060,8 +5060,8 @@
    ],
    "voice": "ko-KR-SunHiNeural",
    "audio": "audio/094_chain_namui-mareul-jeonhaneun-beop-2-eu-rago-jag.mp3",
-   "audio_bytes": 102620,
-   "audio_seconds": 17.02
+   "audio_bytes": 102476,
+   "audio_seconds": 16.99
   },
   {
    "track_no": 95,
@@ -5081,10 +5081,10 @@
    "detail_en": "the same 4 chain sentences at −28%",
    "segments": [
     {
-     "text": "엄마가 오늘은 일찍 자라고 하셨어요.",
+     "text": "엄마가 오늘은 일찍 쉬라고 하셨어요.",
      "voice": "ko-KR-SunHiNeural",
      "rate": "-28%",
-     "hangul": "엄마가 오늘은 일찍 자라고 하셨어요."
+     "hangul": "엄마가 오늘은 일찍 쉬라고 하셨어요."
     },
     {
      "text": "친구가 점심을 같이 먹자고 해요.",
@@ -5107,8 +5107,8 @@
    ],
    "voice": "ko-KR-SunHiNeural",
    "audio": "audio/095_chain_slow_namui-mareul-jeonhaneun-beop-2-eu-rago-jag.mp3",
-   "audio_bytes": 136172,
-   "audio_seconds": 22.61
+   "audio_bytes": 136028,
+   "audio_seconds": 22.58
   },
   {
    "track_no": 96,
@@ -5128,10 +5128,10 @@
    "detail_en": "8 corrected sentences from Fix-It Drill A, alternating voices",
    "segments": [
     {
-     "text": "엄마가 일찍 자래요.",
+     "text": "엄마가 일찍 쉬래요.",
      "voice": "ko-KR-SunHiNeural",
      "rate": "+0%",
-     "hangul": "엄마가 일찍 자래요."
+     "hangul": "엄마가 일찍 쉬래요."
     },
     {
      "text": "친구가 점심을 같이 먹재요.",
@@ -5178,8 +5178,8 @@
    ],
    "voice": "ko-KR-SunHiNeural",
    "audio": "audio/096_fix_namui-mareul-jeonhaneun-beop-2-eu-rago-jag.mp3",
-   "audio_bytes": 179228,
-   "audio_seconds": 29.77
+   "audio_bytes": 178940,
+   "audio_seconds": 29.72
   },
   {
    "track_no": 97,
@@ -5199,10 +5199,10 @@
    "detail_en": "4 shadowing lines, natural speed",
    "segments": [
     {
-     "text": "엄마가 오늘은 일찍 자라고 하셨어요.",
+     "text": "엄마가 오늘은 일찍 쉬라고 하셨어요.",
      "voice": "ko-KR-SunHiNeural",
      "rate": "+0%",
-     "hangul": "엄마가 오늘은 일찍 자라고 하셨어요."
+     "hangul": "엄마가 오늘은 일찍 쉬라고 하셨어요."
     },
     {
      "text": "친구가 점심을 같이 먹자고 해요.",
@@ -5225,8 +5225,8 @@
    ],
    "voice": "ko-KR-SunHiNeural",
    "audio": "audio/097_shadow_namui-mareul-jeonhaneun-beop-2-eu-rago-jag.mp3",
-   "audio_bytes": 102620,
-   "audio_seconds": 17.02
+   "audio_bytes": 102476,
+   "audio_seconds": 16.99
   },
   {
    "track_no": 98,
@@ -5246,10 +5246,10 @@
    "detail_en": "the same 4 shadowing lines at −28%",
    "segments": [
     {
-     "text": "엄마가 오늘은 일찍 자라고 하셨어요.",
+     "text": "엄마가 오늘은 일찍 쉬라고 하셨어요.",
      "voice": "ko-KR-SunHiNeural",
      "rate": "-28%",
-     "hangul": "엄마가 오늘은 일찍 자라고 하셨어요."
+     "hangul": "엄마가 오늘은 일찍 쉬라고 하셨어요."
     },
     {
      "text": "친구가 점심을 같이 먹자고 해요.",
@@ -5272,8 +5272,8 @@
    ],
    "voice": "ko-KR-SunHiNeural",
    "audio": "audio/098_shadow_slow_namui-mareul-jeonhaneun-beop-2-eu-rago-jag.mp3",
-   "audio_bytes": 136172,
-   "audio_seconds": 22.61
+   "audio_bytes": 136028,
+   "audio_seconds": 22.58
   },
   {
    "track_no": 99,
@@ -7961,16 +7961,16 @@
      "hangul": "갑자기 비가 올지도 몰라요."
     },
     {
-     "text": "엄마가 일찍 자래요.",
+     "text": "엄마가 일찍 쉬래요.",
      "voice": "ko-KR-InJoonNeural",
      "rate": "+0%",
-     "hangul": "엄마가 일찍 자래요."
+     "hangul": "엄마가 일찍 쉬래요."
     }
    ],
    "voice": "ko-KR-SunHiNeural",
    "audio": "audio/149_review_pateu-2-bokseup.mp3",
-   "audio_bytes": 172316,
-   "audio_seconds": 28.62
+   "audio_bytes": 172604,
+   "audio_seconds": 28.66
   },
   {
    "track_no": 150,
@@ -8045,8 +8045,8 @@
   }
  ],
  "audio_summary": {
-  "total_bytes": 21476424,
-  "total_seconds": 3565.3,
+  "total_bytes": 21475128,
+  "total_seconds": 3565.0,
   "all_exist": true
  },
  "engine_verification": {
