@@ -1,0 +1,4770 @@
+{
+ "title": "Read Longer Korean Stories",
+ "subtitle": "30 Short Real-World Readings & Nuance Notes (Intermediate Korean)",
+ "series": "The Korean Master Series · Level 2",
+ "book_line": "Book 3 of 5",
+ "package_title": "Read Longer Korean Stories · Official Free Audio Hub (120 tracks)",
+ "author": "S. C. Shin",
+ "author_line": "Written by a Native Korean Author",
+ "year": "2026",
+ "version": "1.0",
+ "site_url": "https://loaddogg.github.io/hangul-master-14days/level2-read/",
+ "book_pages": 190,
+ "engine": "hangul_pron.py — standard Korean pronunciation (표준 발음법) + Revised Romanization (개정 로마자, NIKL 2000)",
+ "tts_voice": "edge-tts neural Korean voices — ko-KR-SunHiNeural and ko-KR-InJoonNeural; natural +0%, slow −28%",
+ "counts": {
+  "total": 120,
+  "part1_tracks": 40,
+  "part2_tracks": 40,
+  "part3_tracks": 40,
+  "stories": 30,
+  "stories_per_part": 10,
+  "tracks_per_story": 4
+ },
+ "categories": [
+  {
+   "id": "01_part1",
+   "label": "Part 1 · Short Daily Texts (40)",
+   "hash": "#part1",
+   "groups": [
+    {
+     "id": "story01",
+     "label": "Story 01 · 저녁 먹었어? — 4 tracks",
+     "desc_en": "Tracks 001–004 · Have You Eaten? · Message thread · 90 words"
+    },
+    {
+     "id": "story02",
+     "label": "Story 02 · 창가 자리가 진짜 좋아요 — 4 tracks",
+     "desc_en": "Tracks 005–008 · The Window Seat Is Worth It · Cafe review · 80 words"
+    },
+    {
+     "id": "story03",
+     "label": "Story 03 · 혹시 아직 안 팔렸나요? — 4 tracks",
+     "desc_en": "Tracks 009–012 · Is It Still for Sale? · Secondhand deal · 83 words"
+    },
+    {
+     "id": "story04",
+     "label": "Story 04 · 이번 주 토요일, 동네 한 바퀴 — 4 tracks",
+     "desc_en": "Tracks 013–016 · This Saturday: A Walk Around the Neighborhood · Neighborhood notice · 83 words"
+    },
+    {
+     "id": "story05",
+     "label": "Story 05 · 문 앞에 두었습니다 — 4 tracks",
+     "desc_en": "Tracks 017–020 · Left at Your Door · Delivery alert · 50 words"
+    },
+    {
+     "id": "story06",
+     "label": "Story 06 · 주 3일, 저녁 여섯 시부터 — 4 tracks",
+     "desc_en": "Tracks 021–024 · Three Days a Week, From Six in the Evening · Job ad · 59 words"
+    },
+    {
+     "id": "story07",
+     "label": "Story 07 · 빌린 책, 반납일을 꼭 확인하세요 — 4 tracks",
+     "desc_en": "Tracks 025–028 · Check the Due Date on Your Books · Library notice · 72 words"
+    },
+    {
+     "id": "story08",
+     "label": "Story 08 · 예약 확인 안내 — 4 tracks",
+     "desc_en": "Tracks 029–032 · Appointment Confirmation · Clinic reminder · 63 words"
+    },
+    {
+     "id": "story09",
+     "label": "Story 09 · 감자 나눔합니다 — 4 tracks",
+     "desc_en": "Tracks 033–036 · Sharing Potatoes · Giveaway post · 49 words"
+    },
+    {
+     "id": "story10",
+     "label": "Story 10 · 금요일 저녁, 팀 회식 — 4 tracks",
+     "desc_en": "Tracks 037–040 · Team Dinner, Friday Evening · Team notice · 63 words"
+    }
+   ]
+  },
+  {
+   "id": "02_part2",
+   "label": "Part 2 · Living Essays (40)",
+   "hash": "#part2",
+   "groups": [
+    {
+     "id": "story11",
+     "label": "Story 11 · 버스 창에 걸린 노을 — 4 tracks",
+     "desc_en": "Tracks 041–044 · Sunset in the Bus Window · Essay · the ride home · 95 words"
+    },
+    {
+     "id": "story12",
+     "label": "Story 12 · 산책을 시작한 지 세 달 — 4 tracks",
+     "desc_en": "Tracks 045–048 · Three Months Since I Started Walking · Essay · a daily habit · 104 words"
+    },
+    {
+     "id": "story13",
+     "label": "Story 13 · 설날 전날, 어머니의 부엌 — 4 tracks",
+     "desc_en": "Tracks 049–052 · The Day Before the New Year, My Mother's Kitchen · Essay · a holiday memory · 94 words"
+    },
+    {
+     "id": "story14",
+     "label": "Story 14 · 말 한마디 — 4 tracks",
+     "desc_en": "Tracks 053–056 · One Sentence · Essay · a small quarrel · 91 words"
+    },
+    {
+     "id": "story15",
+     "label": "Story 15 · 혼자 보내는 주말 — 4 tracks",
+     "desc_en": "Tracks 057–060 · A Weekend Alone · Essay · a quiet weekend · 109 words"
+    },
+    {
+     "id": "story16",
+     "label": "Story 16 · 십 년 쓴 전기밥솥 — 4 tracks",
+     "desc_en": "Tracks 061–064 · The Rice Cooker I've Used for Ten Years · Essay · an old object · 105 words"
+    },
+    {
+     "id": "story17",
+     "label": "Story 17 · 비 오는 날의 버스 — 4 tracks",
+     "desc_en": "Tracks 065–068 · The Bus on a Rainy Day · Essay · rain and strangers · 96 words"
+    },
+    {
+     "id": "story18",
+     "label": "Story 18 · 인사팀에서 배운 것 — 4 tracks",
+     "desc_en": "Tracks 069–072 · What I Learned in the HR Team · Essay · a lesson at work · 103 words"
+    },
+    {
+     "id": "story19",
+     "label": "Story 19 · 물을 너무 자주 주지 마세요 — 4 tracks",
+     "desc_en": "Tracks 073–076 · Don't Water It Too Often · Essay · a houseplant · 105 words"
+    },
+    {
+     "id": "story20",
+     "label": "Story 20 · 작은 약속 — 4 tracks",
+     "desc_en": "Tracks 077–080 · A Small Promise · Essay · a small promise · 102 words"
+    }
+   ]
+  },
+  {
+   "id": "03_part3",
+   "label": "Part 3 · Columns & News (40)",
+   "hash": "#part3",
+   "groups": [
+    {
+     "id": "story21",
+     "label": "Story 21 · 문 앞에서 식탁까지 — 4 tracks",
+     "desc_en": "Tracks 081–084 · From the Door to the Table · Column · delivery culture · 156 words"
+    },
+    {
+     "id": "story22",
+     "label": "Story 22 · 밥상 위의 반찬 — 4 tracks",
+     "desc_en": "Tracks 085–088 · Side Dishes on the Table · Column · food culture · 147 words"
+    },
+    {
+     "id": "story23",
+     "label": "Story 23 · 사수와 신입 사이 — 4 tracks",
+     "desc_en": "Tracks 089–092 · Between Mentor and Newcomer · Column · generations at work · 132 words"
+    },
+    {
+     "id": "story24",
+     "label": "Story 24 · 책을 안 읽는 사람의 독서법 — 4 tracks",
+     "desc_en": "Tracks 093–096 · A Non-Reader's Guide to Reading · Column · reading habits · 143 words"
+    },
+    {
+     "id": "story25",
+     "label": "Story 25 · 알림을 꺼 본 일주일 — 4 tracks",
+     "desc_en": "Tracks 097–100 · One Week With Notifications Off · Column · digital habits · 128 words"
+    },
+    {
+     "id": "story26",
+     "label": "Story 26 · 새벽 시장을 지키는 사람 — 4 tracks",
+     "desc_en": "Tracks 101–104 · The Person Who Keeps the Dawn Market · Interview · a market at dawn · 135 words"
+    },
+    {
+     "id": "story27",
+     "label": "Story 27 · 동네 도서관, 밤 10시까지 연다 — 4 tracks",
+     "desc_en": "Tracks 105–108 · Neighborhood Library to Stay Open Until 10 p.m. · News summary · local · 126 words"
+    },
+    {
+     "id": "story28",
+     "label": "Story 28 · 커피 한 잔의 가격 — 4 tracks",
+     "desc_en": "Tracks 109–112 · The Price of One Cup of Coffee · Column · the price of coffee · 130 words"
+    },
+    {
+     "id": "story29",
+     "label": "Story 29 · 혼자 사는 집의 변화 — 4 tracks",
+     "desc_en": "Tracks 113–116 · How the Single Household Is Changing · Column · living alone · 134 words"
+    },
+    {
+     "id": "story30",
+     "label": "Story 30 · 국내 여행이 다시 늘었다 — 4 tracks",
+     "desc_en": "Tracks 117–120 · Travel Within the Country Is Growing Again · Column · travel at home · 141 words"
+    }
+   ]
+  }
+ ],
+ "tracks": [
+  {
+   "track_no": 1,
+   "id": "story-001",
+   "kind": "story",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story01",
+   "group_label": "Story 01 · 저녁 먹었어? — 4 tracks",
+   "hangul": "저녁 먹었어?",
+   "romanization": "jeonyeok meogeosseo?",
+   "pronunciation": "저녁 머거써?",
+   "pron_roman": "jeo-nyeok meo-geo-sseo?",
+   "display": "jeonyeok meogeosseo? [jeo-nyeok meo-geo-sseo?]",
+   "sound_changed": true,
+   "meaning_en": "Story 01 · Have You Eaten? — full text (natural speed)",
+   "detail_en": "full text · 90 words · natural +0%",
+   "segments": [
+    {
+     "text": "엄마 오늘 저녁은 뭐 먹을 거야? 나 아직 회사야. 집에 가면 여덟 시쯤 돼. 엄마 그럼 그때는 문 닫겠네. 라면이라도 끓여 먹어. 냉장고에 계란 있어. 동생 나는 오늘 친구랑 먹고 들어가. 엄마는 뭐 드셔? 엄마 나는 어제 김치찌개 데워 먹었어. 아직 배가 안 고파. 나 알겠어. 퇴근하고 들어가는 길에 빵이라도 사 갈게. 엄마 것도? 엄마 아니야, 나는 괜찮아. 너나 잘 챙겨 먹어. 늦게 오면 택시 타고 와. 동생 형, 오는 길에 우유 좀 사 와. 나 알았어. 그런데 나는 형이 아니라 오빠야. 동생 아, 미안. 오빠, 우유 좀 사 와.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "엄마 오늘 저녁은 뭐 먹을 거야? 나 아직 회사야. 집에 가면 여덟 시쯤 돼. 엄마 그럼 그때는 문 닫겠네. 라면이라도 끓여 먹어. 냉장고에 계란 있어. 동생 나는 오늘 친구랑 먹고 들어가. 엄마는 뭐 드셔? 엄마 나는 어제 김치찌개 데워 먹었어. 아직 배가 안 고파. 나 알겠어. 퇴근하고 들어가는 길에 빵이라도 사 갈게. 엄마 것도? 엄마 아니야, 나는 괜찮아. 너나 잘 챙겨 먹어. 늦게 오면 택시 타고 와. 동생 형, 오는 길에 우유 좀 사 와. 나 알았어. 그런데 나는 형이 아니라 오빠야. 동생 아, 미안. 오빠, 우유 좀 사 와."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/001_story_jeonyeok-meogeosseo.mp3",
+   "audio_bytes": 319248,
+   "audio_seconds": 53.21
+  },
+  {
+   "track_no": 2,
+   "id": "story_slow-002",
+   "kind": "story_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story01",
+   "group_label": "Story 01 · 저녁 먹었어? — 4 tracks",
+   "hangul": "저녁 먹었어?",
+   "romanization": "jeonyeok meogeosseo?",
+   "pronunciation": "저녁 머거써?",
+   "pron_roman": "jeo-nyeok meo-geo-sseo?",
+   "display": "jeonyeok meogeosseo? [jeo-nyeok meo-geo-sseo?]",
+   "sound_changed": true,
+   "meaning_en": "Story 01 · Have You Eaten? — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "엄마 오늘 저녁은 뭐 먹을 거야? 나 아직 회사야. 집에 가면 여덟 시쯤 돼. 엄마 그럼 그때는 문 닫겠네. 라면이라도 끓여 먹어. 냉장고에 계란 있어. 동생 나는 오늘 친구랑 먹고 들어가. 엄마는 뭐 드셔? 엄마 나는 어제 김치찌개 데워 먹었어. 아직 배가 안 고파. 나 알겠어. 퇴근하고 들어가는 길에 빵이라도 사 갈게. 엄마 것도? 엄마 아니야, 나는 괜찮아. 너나 잘 챙겨 먹어. 늦게 오면 택시 타고 와. 동생 형, 오는 길에 우유 좀 사 와. 나 알았어. 그런데 나는 형이 아니라 오빠야. 동생 아, 미안. 오빠, 우유 좀 사 와.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "엄마 오늘 저녁은 뭐 먹을 거야? 나 아직 회사야. 집에 가면 여덟 시쯤 돼. 엄마 그럼 그때는 문 닫겠네. 라면이라도 끓여 먹어. 냉장고에 계란 있어. 동생 나는 오늘 친구랑 먹고 들어가. 엄마는 뭐 드셔? 엄마 나는 어제 김치찌개 데워 먹었어. 아직 배가 안 고파. 나 알겠어. 퇴근하고 들어가는 길에 빵이라도 사 갈게. 엄마 것도? 엄마 아니야, 나는 괜찮아. 너나 잘 챙겨 먹어. 늦게 오면 택시 타고 와. 동생 형, 오는 길에 우유 좀 사 와. 나 알았어. 그런데 나는 형이 아니라 오빠야. 동생 아, 미안. 오빠, 우유 좀 사 와."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/002_story_slow_jeonyeok-meogeosseo.mp3",
+   "audio_bytes": 443520,
+   "audio_seconds": 73.92
+  },
+  {
+   "track_no": 3,
+   "id": "key-003",
+   "kind": "key",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story01",
+   "group_label": "Story 01 · 저녁 먹었어? — 4 tracks",
+   "hangul": "저녁 먹었어?",
+   "romanization": "jeonyeok meogeosseo?",
+   "pronunciation": "저녁 머거써?",
+   "pron_roman": "jeo-nyeok meo-geo-sseo?",
+   "display": "jeonyeok meogeosseo? [jeo-nyeok meo-geo-sseo?]",
+   "sound_changed": true,
+   "meaning_en": "Story 01 · Have You Eaten? — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "아직 회사야. 집에 가면 여덟 시쯤 돼.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "아직 회사야. 집에 가면 여덟 시쯤 돼."
+    },
+    {
+     "text": "그때는 문 닫겠네. 라면이라도 끓여 먹어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "그때는 문 닫겠네. 라면이라도 끓여 먹어."
+    },
+    {
+     "text": "퇴근하고 들어가는 길에 빵이라도 사 갈게.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "퇴근하고 들어가는 길에 빵이라도 사 갈게."
+    },
+    {
+     "text": "늦게 오면 택시 타고 와.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "늦게 오면 택시 타고 와."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/003_key_jeonyeok-meogeosseo.mp3",
+   "audio_bytes": 77036,
+   "audio_seconds": 19.15
+  },
+  {
+   "track_no": 4,
+   "id": "key_slow-004",
+   "kind": "key_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story01",
+   "group_label": "Story 01 · 저녁 먹었어? — 4 tracks",
+   "hangul": "저녁 먹었어?",
+   "romanization": "jeonyeok meogeosseo?",
+   "pronunciation": "저녁 머거써?",
+   "pron_roman": "jeo-nyeok meo-geo-sseo?",
+   "display": "jeonyeok meogeosseo? [jeo-nyeok meo-geo-sseo?]",
+   "sound_changed": true,
+   "meaning_en": "Story 01 · Have You Eaten? — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "아직 회사야. 집에 가면 여덟 시쯤 돼.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "아직 회사야. 집에 가면 여덟 시쯤 돼."
+    },
+    {
+     "text": "그때는 문 닫겠네. 라면이라도 끓여 먹어.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "그때는 문 닫겠네. 라면이라도 끓여 먹어."
+    },
+    {
+     "text": "퇴근하고 들어가는 길에 빵이라도 사 갈게.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "퇴근하고 들어가는 길에 빵이라도 사 갈게."
+    },
+    {
+     "text": "늦게 오면 택시 타고 와.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "늦게 오면 택시 타고 와."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/004_key_slow_jeonyeok-meogeosseo.mp3",
+   "audio_bytes": 103052,
+   "audio_seconds": 25.66
+  },
+  {
+   "track_no": 5,
+   "id": "story-005",
+   "kind": "story",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story02",
+   "group_label": "Story 02 · 창가 자리가 진짜 좋아요 — 4 tracks",
+   "hangul": "창가 자리가 진짜 좋아요",
+   "romanization": "changga jariga jinjja joayo",
+   "pronunciation": "창가 자리가 진짜 조아요",
+   "pron_roman": "chang-ga ja-ri-ga jin-jja jo-a-yo",
+   "display": "changga jariga jinjja joayo [chang-ga ja-ri-ga jin-jja jo-a-yo]",
+   "sound_changed": true,
+   "meaning_en": "Story 02 · The Window Seat Is Worth It — full text (natural speed)",
+   "detail_en": "full text · 80 words · natural +0%",
+   "segments": [
+    {
+     "text": "별점 5.0 · 동네 작은 카페 · 3일 전 퇴근길에 자주 들르는 카페예요. 가게는 작지만 창가 자리가 넓어서 노트북을 놓고 일하기 좋아요. 주문은 카운터에서 하고, 음료는 직접 받아 가는 방식이에요. 처음에는 조금 낯설었는데, 익숙해지고 나니 편하더라고요. 아메리카노는 산미가 적고 묵직한 편이에요. 단 거 좋아하는 분들은 연유 라떼를 추천해요. 제가 마셔 본 것 중에 제일 고소했어요. 단점은 저녁 일곱 시가 넘으면 음악 소리가 조금 커진다는 거예요. 대화는 되지만 공부하기엔 아쉬워요. 그래도 사장님이 친절하시고 화장실도 깨끗해요. 낮에 조용한 자리를 찾는다면 여기 괜찮아요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "별점 5.0 · 동네 작은 카페 · 3일 전 퇴근길에 자주 들르는 카페예요. 가게는 작지만 창가 자리가 넓어서 노트북을 놓고 일하기 좋아요. 주문은 카운터에서 하고, 음료는 직접 받아 가는 방식이에요. 처음에는 조금 낯설었는데, 익숙해지고 나니 편하더라고요. 아메리카노는 산미가 적고 묵직한 편이에요. 단 거 좋아하는 분들은 연유 라떼를 추천해요. 제가 마셔 본 것 중에 제일 고소했어요. 단점은 저녁 일곱 시가 넘으면 음악 소리가 조금 커진다는 거예요. 대화는 되지만 공부하기엔 아쉬워요. 그래도 사장님이 친절하시고 화장실도 깨끗해요. 낮에 조용한 자리를 찾는다면 여기 괜찮아요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/005_story_changga-jariga-jinjja-joayo.mp3",
+   "audio_bytes": 295200,
+   "audio_seconds": 49.2
+  },
+  {
+   "track_no": 6,
+   "id": "story_slow-006",
+   "kind": "story_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story02",
+   "group_label": "Story 02 · 창가 자리가 진짜 좋아요 — 4 tracks",
+   "hangul": "창가 자리가 진짜 좋아요",
+   "romanization": "changga jariga jinjja joayo",
+   "pronunciation": "창가 자리가 진짜 조아요",
+   "pron_roman": "chang-ga ja-ri-ga jin-jja jo-a-yo",
+   "display": "changga jariga jinjja joayo [chang-ga ja-ri-ga jin-jja jo-a-yo]",
+   "sound_changed": true,
+   "meaning_en": "Story 02 · The Window Seat Is Worth It — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "별점 5.0 · 동네 작은 카페 · 3일 전 퇴근길에 자주 들르는 카페예요. 가게는 작지만 창가 자리가 넓어서 노트북을 놓고 일하기 좋아요. 주문은 카운터에서 하고, 음료는 직접 받아 가는 방식이에요. 처음에는 조금 낯설었는데, 익숙해지고 나니 편하더라고요. 아메리카노는 산미가 적고 묵직한 편이에요. 단 거 좋아하는 분들은 연유 라떼를 추천해요. 제가 마셔 본 것 중에 제일 고소했어요. 단점은 저녁 일곱 시가 넘으면 음악 소리가 조금 커진다는 거예요. 대화는 되지만 공부하기엔 아쉬워요. 그래도 사장님이 친절하시고 화장실도 깨끗해요. 낮에 조용한 자리를 찾는다면 여기 괜찮아요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "별점 5.0 · 동네 작은 카페 · 3일 전 퇴근길에 자주 들르는 카페예요. 가게는 작지만 창가 자리가 넓어서 노트북을 놓고 일하기 좋아요. 주문은 카운터에서 하고, 음료는 직접 받아 가는 방식이에요. 처음에는 조금 낯설었는데, 익숙해지고 나니 편하더라고요. 아메리카노는 산미가 적고 묵직한 편이에요. 단 거 좋아하는 분들은 연유 라떼를 추천해요. 제가 마셔 본 것 중에 제일 고소했어요. 단점은 저녁 일곱 시가 넘으면 음악 소리가 조금 커진다는 거예요. 대화는 되지만 공부하기엔 아쉬워요. 그래도 사장님이 친절하시고 화장실도 깨끗해요. 낮에 조용한 자리를 찾는다면 여기 괜찮아요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/006_story_slow_changga-jariga-jinjja-joayo.mp3",
+   "audio_bytes": 410112,
+   "audio_seconds": 68.35
+  },
+  {
+   "track_no": 7,
+   "id": "key-007",
+   "kind": "key",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story02",
+   "group_label": "Story 02 · 창가 자리가 진짜 좋아요 — 4 tracks",
+   "hangul": "창가 자리가 진짜 좋아요",
+   "romanization": "changga jariga jinjja joayo",
+   "pronunciation": "창가 자리가 진짜 조아요",
+   "pron_roman": "chang-ga ja-ri-ga jin-jja jo-a-yo",
+   "display": "changga jariga jinjja joayo [chang-ga ja-ri-ga jin-jja jo-a-yo]",
+   "sound_changed": true,
+   "meaning_en": "Story 02 · The Window Seat Is Worth It — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "퇴근길에 자주 들르는 카페예요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "퇴근길에 자주 들르는 카페예요."
+    },
+    {
+     "text": "처음에는 조금 낯설었는데, 익숙해지고 나니 편하더라고요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "처음에는 조금 낯설었는데, 익숙해지고 나니 편하더라고요."
+    },
+    {
+     "text": "단점은 저녁 일곱 시가 넘으면 음악 소리가 조금 커진다는 거예요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "단점은 저녁 일곱 시가 넘으면 음악 소리가 조금 커진다는 거예요."
+    },
+    {
+     "text": "그래도 사장님이 친절하시고 화장실도 깨끗해요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "그래도 사장님이 친절하시고 화장실도 깨끗해요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/007_key_changga-jariga-jinjja-joayo.mp3",
+   "audio_bytes": 84140,
+   "audio_seconds": 20.93
+  },
+  {
+   "track_no": 8,
+   "id": "key_slow-008",
+   "kind": "key_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story02",
+   "group_label": "Story 02 · 창가 자리가 진짜 좋아요 — 4 tracks",
+   "hangul": "창가 자리가 진짜 좋아요",
+   "romanization": "changga jariga jinjja joayo",
+   "pronunciation": "창가 자리가 진짜 조아요",
+   "pron_roman": "chang-ga ja-ri-ga jin-jja jo-a-yo",
+   "display": "changga jariga jinjja joayo [chang-ga ja-ri-ga jin-jja jo-a-yo]",
+   "sound_changed": true,
+   "meaning_en": "Story 02 · The Window Seat Is Worth It — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "퇴근길에 자주 들르는 카페예요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "퇴근길에 자주 들르는 카페예요."
+    },
+    {
+     "text": "처음에는 조금 낯설었는데, 익숙해지고 나니 편하더라고요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "처음에는 조금 낯설었는데, 익숙해지고 나니 편하더라고요."
+    },
+    {
+     "text": "단점은 저녁 일곱 시가 넘으면 음악 소리가 조금 커진다는 거예요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "단점은 저녁 일곱 시가 넘으면 음악 소리가 조금 커진다는 거예요."
+    },
+    {
+     "text": "그래도 사장님이 친절하시고 화장실도 깨끗해요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "그래도 사장님이 친절하시고 화장실도 깨끗해요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/008_key_slow_changga-jariga-jinjja-joayo.mp3",
+   "audio_bytes": 112556,
+   "audio_seconds": 28.03
+  },
+  {
+   "track_no": 9,
+   "id": "story-009",
+   "kind": "story",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story03",
+   "group_label": "Story 03 · 혹시 아직 안 팔렸나요? — 4 tracks",
+   "hangul": "혹시 아직 안 팔렸나요?",
+   "romanization": "hoksi ajik an pallyeonnayo?",
+   "pronunciation": "혹씨 아직 안 팔련나요?",
+   "pron_roman": "hok-ssi a-jik an pal-lyeon-na-yo?",
+   "display": "hoksi ajik an pallyeonnayo? [hok-ssi a-jik an pal-lyeon-na-yo?]",
+   "sound_changed": true,
+   "meaning_en": "Story 03 · Is It Still for Sale? — full text (natural speed)",
+   "detail_en": "full text · 83 words · natural +0%",
+   "segments": [
+    {
+     "text": "판매자 올림: 책상 의자 팝니다 (흰색, 2년 사용) 구매자 안녕하세요, 혹시 아직 안 팔렸나요? 판매자 네, 아직 있어요. 오늘 저녁에 가져가실 수 있으면 좋아요. 구매자 저는 여덟 시까지는 집에 들어가야 해서요. 내일 아침도 괜찮으세요? 판매자 내일 아침에는 일이 있어서요. 토요일 오후는 어떠세요? 구매자 좋아요. 토요일 오후 세 시에 역 앞으로 갈게요. 판매자 네. 그런데 냉장고 옆에 있어서 혼자 옮기기는 좀 무거워요. 같이 들고 내려야 해요. 구매자 알겠습니다. 그럼 그때 뵙겠습니다. 입금은 언제 하면 될까요? 판매자 가져가실 때 현금으로 주세요. 깨끗하게 써서 상태는 괜찮아요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "판매자 올림: 책상 의자 팝니다 (흰색, 2년 사용) 구매자 안녕하세요, 혹시 아직 안 팔렸나요? 판매자 네, 아직 있어요. 오늘 저녁에 가져가실 수 있으면 좋아요. 구매자 저는 여덟 시까지는 집에 들어가야 해서요. 내일 아침도 괜찮으세요? 판매자 내일 아침에는 일이 있어서요. 토요일 오후는 어떠세요? 구매자 좋아요. 토요일 오후 세 시에 역 앞으로 갈게요. 판매자 네. 그런데 냉장고 옆에 있어서 혼자 옮기기는 좀 무거워요. 같이 들고 내려야 해요. 구매자 알겠습니다. 그럼 그때 뵙겠습니다. 입금은 언제 하면 될까요? 판매자 가져가실 때 현금으로 주세요. 깨끗하게 써서 상태는 괜찮아요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/009_story_hoksi-ajik-an-pallyeonnayo.mp3",
+   "audio_bytes": 328752,
+   "audio_seconds": 54.79
+  },
+  {
+   "track_no": 10,
+   "id": "story_slow-010",
+   "kind": "story_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story03",
+   "group_label": "Story 03 · 혹시 아직 안 팔렸나요? — 4 tracks",
+   "hangul": "혹시 아직 안 팔렸나요?",
+   "romanization": "hoksi ajik an pallyeonnayo?",
+   "pronunciation": "혹씨 아직 안 팔련나요?",
+   "pron_roman": "hok-ssi a-jik an pal-lyeon-na-yo?",
+   "display": "hoksi ajik an pallyeonnayo? [hok-ssi a-jik an pal-lyeon-na-yo?]",
+   "sound_changed": true,
+   "meaning_en": "Story 03 · Is It Still for Sale? — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "판매자 올림: 책상 의자 팝니다 (흰색, 2년 사용) 구매자 안녕하세요, 혹시 아직 안 팔렸나요? 판매자 네, 아직 있어요. 오늘 저녁에 가져가실 수 있으면 좋아요. 구매자 저는 여덟 시까지는 집에 들어가야 해서요. 내일 아침도 괜찮으세요? 판매자 내일 아침에는 일이 있어서요. 토요일 오후는 어떠세요? 구매자 좋아요. 토요일 오후 세 시에 역 앞으로 갈게요. 판매자 네. 그런데 냉장고 옆에 있어서 혼자 옮기기는 좀 무거워요. 같이 들고 내려야 해요. 구매자 알겠습니다. 그럼 그때 뵙겠습니다. 입금은 언제 하면 될까요? 판매자 가져가실 때 현금으로 주세요. 깨끗하게 써서 상태는 괜찮아요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "판매자 올림: 책상 의자 팝니다 (흰색, 2년 사용) 구매자 안녕하세요, 혹시 아직 안 팔렸나요? 판매자 네, 아직 있어요. 오늘 저녁에 가져가실 수 있으면 좋아요. 구매자 저는 여덟 시까지는 집에 들어가야 해서요. 내일 아침도 괜찮으세요? 판매자 내일 아침에는 일이 있어서요. 토요일 오후는 어떠세요? 구매자 좋아요. 토요일 오후 세 시에 역 앞으로 갈게요. 판매자 네. 그런데 냉장고 옆에 있어서 혼자 옮기기는 좀 무거워요. 같이 들고 내려야 해요. 구매자 알겠습니다. 그럼 그때 뵙겠습니다. 입금은 언제 하면 될까요? 판매자 가져가실 때 현금으로 주세요. 깨끗하게 써서 상태는 괜찮아요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/010_story_slow_hoksi-ajik-an-pallyeonnayo.mp3",
+   "audio_bytes": 456768,
+   "audio_seconds": 76.13
+  },
+  {
+   "track_no": 11,
+   "id": "key-011",
+   "kind": "key",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story03",
+   "group_label": "Story 03 · 혹시 아직 안 팔렸나요? — 4 tracks",
+   "hangul": "혹시 아직 안 팔렸나요?",
+   "romanization": "hoksi ajik an pallyeonnayo?",
+   "pronunciation": "혹씨 아직 안 팔련나요?",
+   "pron_roman": "hok-ssi a-jik an pal-lyeon-na-yo?",
+   "display": "hoksi ajik an pallyeonnayo? [hok-ssi a-jik an pal-lyeon-na-yo?]",
+   "sound_changed": true,
+   "meaning_en": "Story 03 · Is It Still for Sale? — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "안녕하세요, 혹시 아직 안 팔렸나요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "안녕하세요, 혹시 아직 안 팔렸나요?"
+    },
+    {
+     "text": "저는 여덟 시까지는 집에 들어가야 해서요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "저는 여덟 시까지는 집에 들어가야 해서요."
+    },
+    {
+     "text": "토요일 오후는 어떠세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "토요일 오후는 어떠세요?"
+    },
+    {
+     "text": "냉장고 옆에 있어서 혼자 옮기기는 좀 무거워요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "냉장고 옆에 있어서 혼자 옮기기는 좀 무거워요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/011_key_hoksi-ajik-an-pallyeonnayo.mp3",
+   "audio_bytes": 71276,
+   "audio_seconds": 17.71
+  },
+  {
+   "track_no": 12,
+   "id": "key_slow-012",
+   "kind": "key_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story03",
+   "group_label": "Story 03 · 혹시 아직 안 팔렸나요? — 4 tracks",
+   "hangul": "혹시 아직 안 팔렸나요?",
+   "romanization": "hoksi ajik an pallyeonnayo?",
+   "pronunciation": "혹씨 아직 안 팔련나요?",
+   "pron_roman": "hok-ssi a-jik an pal-lyeon-na-yo?",
+   "display": "hoksi ajik an pallyeonnayo? [hok-ssi a-jik an pal-lyeon-na-yo?]",
+   "sound_changed": true,
+   "meaning_en": "Story 03 · Is It Still for Sale? — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "안녕하세요, 혹시 아직 안 팔렸나요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "안녕하세요, 혹시 아직 안 팔렸나요?"
+    },
+    {
+     "text": "저는 여덟 시까지는 집에 들어가야 해서요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "저는 여덟 시까지는 집에 들어가야 해서요."
+    },
+    {
+     "text": "토요일 오후는 어떠세요?",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "토요일 오후는 어떠세요?"
+    },
+    {
+     "text": "냉장고 옆에 있어서 혼자 옮기기는 좀 무거워요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "냉장고 옆에 있어서 혼자 옮기기는 좀 무거워요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/012_key_slow_hoksi-ajik-an-pallyeonnayo.mp3",
+   "audio_bytes": 94892,
+   "audio_seconds": 23.62
+  },
+  {
+   "track_no": 13,
+   "id": "story-013",
+   "kind": "story",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story04",
+   "group_label": "Story 04 · 이번 주 토요일, 동네 한 바퀴 — 4 tracks",
+   "hangul": "이번 주 토요일, 동네 한 바퀴",
+   "romanization": "ibeon ju toyoil, dongne han bakwi",
+   "pronunciation": "이번 주 토요일, 동네 한 바퀴",
+   "pron_roman": "i-beon ju to-yo-il, dong-ne han ba-kwi",
+   "display": "ibeon ju toyoil, dongne han bakwi",
+   "sound_changed": false,
+   "meaning_en": "Story 04 · This Saturday: A Walk Around the Neighborhood — full text (natural speed)",
+   "detail_en": "full text · 83 words · natural +0%",
+   "segments": [
+    {
+     "text": "동네 알림 이번 주 토요일, 동네 한 바퀴 안녕하세요, 이웃 여러분. 이번 주 토요일 오전 열 시부터 오후 두 시까지 이웃 장터를 엽니다. 장소는 마을 회관 앞 주차장이고, 비가 오면 실내에서 합니다. 파는 것은 집에서 안 쓰는 물건이면 무엇이나 괜찮습니다. 옷, 책, 그릇, 장난감을 많이 가져오세요. 참가 신청은 금요일 오후 여섯 시까지 관리실로 연락해 주세요. 자리는 선착순입니다. 행사 시간에는 주차장 일부를 차량이 다닐 수 없습니다. 차를 가져오시는 분들은 미리 다른 곳에 세워 주세요. 어린이 그림 그리기 대회도 함께 열립니다. 참가한 어린이에게는 간식이 제공됩니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "동네 알림 이번 주 토요일, 동네 한 바퀴 안녕하세요, 이웃 여러분. 이번 주 토요일 오전 열 시부터 오후 두 시까지 이웃 장터를 엽니다. 장소는 마을 회관 앞 주차장이고, 비가 오면 실내에서 합니다. 파는 것은 집에서 안 쓰는 물건이면 무엇이나 괜찮습니다. 옷, 책, 그릇, 장난감을 많이 가져오세요. 참가 신청은 금요일 오후 여섯 시까지 관리실로 연락해 주세요. 자리는 선착순입니다. 행사 시간에는 주차장 일부를 차량이 다닐 수 없습니다. 차를 가져오시는 분들은 미리 다른 곳에 세워 주세요. 어린이 그림 그리기 대회도 함께 열립니다. 참가한 어린이에게는 간식이 제공됩니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/013_story_ibeon-ju-toyoil-dongne-han-bakwi.mp3",
+   "audio_bytes": 298800,
+   "audio_seconds": 49.8
+  },
+  {
+   "track_no": 14,
+   "id": "story_slow-014",
+   "kind": "story_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story04",
+   "group_label": "Story 04 · 이번 주 토요일, 동네 한 바퀴 — 4 tracks",
+   "hangul": "이번 주 토요일, 동네 한 바퀴",
+   "romanization": "ibeon ju toyoil, dongne han bakwi",
+   "pronunciation": "이번 주 토요일, 동네 한 바퀴",
+   "pron_roman": "i-beon ju to-yo-il, dong-ne han ba-kwi",
+   "display": "ibeon ju toyoil, dongne han bakwi",
+   "sound_changed": false,
+   "meaning_en": "Story 04 · This Saturday: A Walk Around the Neighborhood — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "동네 알림 이번 주 토요일, 동네 한 바퀴 안녕하세요, 이웃 여러분. 이번 주 토요일 오전 열 시부터 오후 두 시까지 이웃 장터를 엽니다. 장소는 마을 회관 앞 주차장이고, 비가 오면 실내에서 합니다. 파는 것은 집에서 안 쓰는 물건이면 무엇이나 괜찮습니다. 옷, 책, 그릇, 장난감을 많이 가져오세요. 참가 신청은 금요일 오후 여섯 시까지 관리실로 연락해 주세요. 자리는 선착순입니다. 행사 시간에는 주차장 일부를 차량이 다닐 수 없습니다. 차를 가져오시는 분들은 미리 다른 곳에 세워 주세요. 어린이 그림 그리기 대회도 함께 열립니다. 참가한 어린이에게는 간식이 제공됩니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "동네 알림 이번 주 토요일, 동네 한 바퀴 안녕하세요, 이웃 여러분. 이번 주 토요일 오전 열 시부터 오후 두 시까지 이웃 장터를 엽니다. 장소는 마을 회관 앞 주차장이고, 비가 오면 실내에서 합니다. 파는 것은 집에서 안 쓰는 물건이면 무엇이나 괜찮습니다. 옷, 책, 그릇, 장난감을 많이 가져오세요. 참가 신청은 금요일 오후 여섯 시까지 관리실로 연락해 주세요. 자리는 선착순입니다. 행사 시간에는 주차장 일부를 차량이 다닐 수 없습니다. 차를 가져오시는 분들은 미리 다른 곳에 세워 주세요. 어린이 그림 그리기 대회도 함께 열립니다. 참가한 어린이에게는 간식이 제공됩니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/014_story_slow_ibeon-ju-toyoil-dongne-han-bakwi.mp3",
+   "audio_bytes": 415008,
+   "audio_seconds": 69.17
+  },
+  {
+   "track_no": 15,
+   "id": "key-015",
+   "kind": "key",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story04",
+   "group_label": "Story 04 · 이번 주 토요일, 동네 한 바퀴 — 4 tracks",
+   "hangul": "이번 주 토요일, 동네 한 바퀴",
+   "romanization": "ibeon ju toyoil, dongne han bakwi",
+   "pronunciation": "이번 주 토요일, 동네 한 바퀴",
+   "pron_roman": "i-beon ju to-yo-il, dong-ne han ba-kwi",
+   "display": "ibeon ju toyoil, dongne han bakwi",
+   "sound_changed": false,
+   "meaning_en": "Story 04 · This Saturday: A Walk Around the Neighborhood — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "이번 주 토요일 오전 열 시부터 오후 두 시까지 이웃 장터를 엽니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "이번 주 토요일 오전 열 시부터 오후 두 시까지 이웃 장터를 엽니다."
+    },
+    {
+     "text": "장소는 마을 회관 앞 주차장이고, 비가 오면 실내에서 합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "장소는 마을 회관 앞 주차장이고, 비가 오면 실내에서 합니다."
+    },
+    {
+     "text": "참가 신청은 금요일 오후 여섯 시까지 관리실로 연락해 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "참가 신청은 금요일 오후 여섯 시까지 관리실로 연락해 주세요."
+    },
+    {
+     "text": "행사 시간에는 주차장 일부를 차량이 다닐 수 없습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "행사 시간에는 주차장 일부를 차량이 다닐 수 없습니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/015_key_ibeon-ju-toyoil-dongne-han-bakwi.mp3",
+   "audio_bytes": 96428,
+   "audio_seconds": 24.0
+  },
+  {
+   "track_no": 16,
+   "id": "key_slow-016",
+   "kind": "key_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story04",
+   "group_label": "Story 04 · 이번 주 토요일, 동네 한 바퀴 — 4 tracks",
+   "hangul": "이번 주 토요일, 동네 한 바퀴",
+   "romanization": "ibeon ju toyoil, dongne han bakwi",
+   "pronunciation": "이번 주 토요일, 동네 한 바퀴",
+   "pron_roman": "i-beon ju to-yo-il, dong-ne han ba-kwi",
+   "display": "ibeon ju toyoil, dongne han bakwi",
+   "sound_changed": false,
+   "meaning_en": "Story 04 · This Saturday: A Walk Around the Neighborhood — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "이번 주 토요일 오전 열 시부터 오후 두 시까지 이웃 장터를 엽니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "이번 주 토요일 오전 열 시부터 오후 두 시까지 이웃 장터를 엽니다."
+    },
+    {
+     "text": "장소는 마을 회관 앞 주차장이고, 비가 오면 실내에서 합니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "장소는 마을 회관 앞 주차장이고, 비가 오면 실내에서 합니다."
+    },
+    {
+     "text": "참가 신청은 금요일 오후 여섯 시까지 관리실로 연락해 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "참가 신청은 금요일 오후 여섯 시까지 관리실로 연락해 주세요."
+    },
+    {
+     "text": "행사 시간에는 주차장 일부를 차량이 다닐 수 없습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "행사 시간에는 주차장 일부를 차량이 다닐 수 없습니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/016_key_slow_ibeon-ju-toyoil-dongne-han-bakwi.mp3",
+   "audio_bytes": 129548,
+   "audio_seconds": 32.28
+  },
+  {
+   "track_no": 17,
+   "id": "story-017",
+   "kind": "story",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story05",
+   "group_label": "Story 05 · 문 앞에 두었습니다 — 4 tracks",
+   "hangul": "문 앞에 두었습니다",
+   "romanization": "mun ape dueotseumnida",
+   "pronunciation": "문 아페 두얻씀니다",
+   "pron_roman": "mun a-pe du-eot-sseum-ni-da",
+   "display": "mun ape dueotseumnida [mun a-pe du-eot-sseum-ni-da]",
+   "sound_changed": true,
+   "meaning_en": "Story 05 · Left at Your Door — full text (natural speed)",
+   "detail_en": "full text · 50 words · natural +0%",
+   "segments": [
+    {
+     "text": "배송 안내 고객님, 주문하신 물건을 문 앞에 두었습니다. 배송 시간: 오늘 오후 네 시 이십 분 초인종을 눌러도 응답이 없어 문 앞에 놓았습니다. 물건이 망가지지 않도록 조심해서 세워 두었으니 걱정하지 마세요. 혹시 물건을 못 찾으시면 이 문자에 답장으로 알려 주세요. 오후 여섯 시 이후에는 고객센터로 연락해야 합니다. 기다려 주셔서 감사합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "배송 안내 고객님, 주문하신 물건을 문 앞에 두었습니다. 배송 시간: 오늘 오후 네 시 이십 분 초인종을 눌러도 응답이 없어 문 앞에 놓았습니다. 물건이 망가지지 않도록 조심해서 세워 두었으니 걱정하지 마세요. 혹시 물건을 못 찾으시면 이 문자에 답장으로 알려 주세요. 오후 여섯 시 이후에는 고객센터로 연락해야 합니다. 기다려 주셔서 감사합니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/017_story_mun-ape-dueotseumnida.mp3",
+   "audio_bytes": 172656,
+   "audio_seconds": 28.78
+  },
+  {
+   "track_no": 18,
+   "id": "story_slow-018",
+   "kind": "story_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story05",
+   "group_label": "Story 05 · 문 앞에 두었습니다 — 4 tracks",
+   "hangul": "문 앞에 두었습니다",
+   "romanization": "mun ape dueotseumnida",
+   "pronunciation": "문 아페 두얻씀니다",
+   "pron_roman": "mun a-pe du-eot-sseum-ni-da",
+   "display": "mun ape dueotseumnida [mun a-pe du-eot-sseum-ni-da]",
+   "sound_changed": true,
+   "meaning_en": "Story 05 · Left at Your Door — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "배송 안내 고객님, 주문하신 물건을 문 앞에 두었습니다. 배송 시간: 오늘 오후 네 시 이십 분 초인종을 눌러도 응답이 없어 문 앞에 놓았습니다. 물건이 망가지지 않도록 조심해서 세워 두었으니 걱정하지 마세요. 혹시 물건을 못 찾으시면 이 문자에 답장으로 알려 주세요. 오후 여섯 시 이후에는 고객센터로 연락해야 합니다. 기다려 주셔서 감사합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "배송 안내 고객님, 주문하신 물건을 문 앞에 두었습니다. 배송 시간: 오늘 오후 네 시 이십 분 초인종을 눌러도 응답이 없어 문 앞에 놓았습니다. 물건이 망가지지 않도록 조심해서 세워 두었으니 걱정하지 마세요. 혹시 물건을 못 찾으시면 이 문자에 답장으로 알려 주세요. 오후 여섯 시 이후에는 고객센터로 연락해야 합니다. 기다려 주셔서 감사합니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/018_story_slow_mun-ape-dueotseumnida.mp3",
+   "audio_bytes": 239904,
+   "audio_seconds": 39.98
+  },
+  {
+   "track_no": 19,
+   "id": "key-019",
+   "kind": "key",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story05",
+   "group_label": "Story 05 · 문 앞에 두었습니다 — 4 tracks",
+   "hangul": "문 앞에 두었습니다",
+   "romanization": "mun ape dueotseumnida",
+   "pronunciation": "문 아페 두얻씀니다",
+   "pron_roman": "mun a-pe du-eot-sseum-ni-da",
+   "display": "mun ape dueotseumnida [mun a-pe du-eot-sseum-ni-da]",
+   "sound_changed": true,
+   "meaning_en": "Story 05 · Left at Your Door — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "고객님, 주문하신 물건을 문 앞에 두었습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "고객님, 주문하신 물건을 문 앞에 두었습니다."
+    },
+    {
+     "text": "초인종을 눌러도 응답이 없어 문 앞에 놓았습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "초인종을 눌러도 응답이 없어 문 앞에 놓았습니다."
+    },
+    {
+     "text": "물건이 망가지지 않도록 조심해서 세워 두었으니 걱정하지 마세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "물건이 망가지지 않도록 조심해서 세워 두었으니 걱정하지 마세요."
+    },
+    {
+     "text": "혹시 물건을 못 찾으시면 이 문자에 답장으로 알려 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "혹시 물건을 못 찾으시면 이 문자에 답장으로 알려 주세요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/019_key_mun-ape-dueotseumnida.mp3",
+   "audio_bytes": 88748,
+   "audio_seconds": 22.08
+  },
+  {
+   "track_no": 20,
+   "id": "key_slow-020",
+   "kind": "key_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story05",
+   "group_label": "Story 05 · 문 앞에 두었습니다 — 4 tracks",
+   "hangul": "문 앞에 두었습니다",
+   "romanization": "mun ape dueotseumnida",
+   "pronunciation": "문 아페 두얻씀니다",
+   "pron_roman": "mun a-pe du-eot-sseum-ni-da",
+   "display": "mun ape dueotseumnida [mun a-pe du-eot-sseum-ni-da]",
+   "sound_changed": true,
+   "meaning_en": "Story 05 · Left at Your Door — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "고객님, 주문하신 물건을 문 앞에 두었습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "고객님, 주문하신 물건을 문 앞에 두었습니다."
+    },
+    {
+     "text": "초인종을 눌러도 응답이 없어 문 앞에 놓았습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "초인종을 눌러도 응답이 없어 문 앞에 놓았습니다."
+    },
+    {
+     "text": "물건이 망가지지 않도록 조심해서 세워 두었으니 걱정하지 마세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "물건이 망가지지 않도록 조심해서 세워 두었으니 걱정하지 마세요."
+    },
+    {
+     "text": "혹시 물건을 못 찾으시면 이 문자에 답장으로 알려 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "혹시 물건을 못 찾으시면 이 문자에 답장으로 알려 주세요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/020_key_slow_mun-ape-dueotseumnida.mp3",
+   "audio_bytes": 119084,
+   "audio_seconds": 29.66
+  },
+  {
+   "track_no": 21,
+   "id": "story-021",
+   "kind": "story",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story06",
+   "group_label": "Story 06 · 주 3일, 저녁 여섯 시부터 — 4 tracks",
+   "hangul": "주 3일, 저녁 여섯 시부터",
+   "romanization": "ju 3il, jeonyeok yeoseot sibuteo",
+   "pronunciation": "주 3일, 저녁 여섣 시부터",
+   "pron_roman": "ju 3il, jeo-nyeok yeo-seot si-bu-teo",
+   "display": "ju 3il, jeonyeok yeoseot sibuteo",
+   "sound_changed": true,
+   "meaning_en": "Story 06 · Three Days a Week, From Six in the Evening — full text (natural speed)",
+   "detail_en": "full text · 59 words · natural +0%",
+   "segments": [
+    {
+     "text": "아르바이트 모집 동네 작은 가게에서 함께 일할 분을 찾습니다. 하는 일: 계산, 음료 만들기, 가게 정리 시간: 주 3일, 저녁 여섯 시부터 열 시까지 급여: 시급 만 이백 원, 주휴 수당은 따로 드립니다. 조건: 성인은 누구나 지원할 수 있고, 학생도 환영합니다. 처음 해 보는 분도 괜찮습니다. 지원 방법: 가게로 이름과 가능한 시간을 적어서 보내 주세요. 면담 후에 바로 연락드립니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "아르바이트 모집 동네 작은 가게에서 함께 일할 분을 찾습니다. 하는 일: 계산, 음료 만들기, 가게 정리 시간: 주 3일, 저녁 여섯 시부터 열 시까지 급여: 시급 만 이백 원, 주휴 수당은 따로 드립니다. 조건: 성인은 누구나 지원할 수 있고, 학생도 환영합니다. 처음 해 보는 분도 괜찮습니다. 지원 방법: 가게로 이름과 가능한 시간을 적어서 보내 주세요. 면담 후에 바로 연락드립니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/021_story_ju-3il-jeonyeok-yeoseot-sibuteo.mp3",
+   "audio_bytes": 198144,
+   "audio_seconds": 33.02
+  },
+  {
+   "track_no": 22,
+   "id": "story_slow-022",
+   "kind": "story_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story06",
+   "group_label": "Story 06 · 주 3일, 저녁 여섯 시부터 — 4 tracks",
+   "hangul": "주 3일, 저녁 여섯 시부터",
+   "romanization": "ju 3il, jeonyeok yeoseot sibuteo",
+   "pronunciation": "주 3일, 저녁 여섣 시부터",
+   "pron_roman": "ju 3il, jeo-nyeok yeo-seot si-bu-teo",
+   "display": "ju 3il, jeonyeok yeoseot sibuteo",
+   "sound_changed": true,
+   "meaning_en": "Story 06 · Three Days a Week, From Six in the Evening — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "아르바이트 모집 동네 작은 가게에서 함께 일할 분을 찾습니다. 하는 일: 계산, 음료 만들기, 가게 정리 시간: 주 3일, 저녁 여섯 시부터 열 시까지 급여: 시급 만 이백 원, 주휴 수당은 따로 드립니다. 조건: 성인은 누구나 지원할 수 있고, 학생도 환영합니다. 처음 해 보는 분도 괜찮습니다. 지원 방법: 가게로 이름과 가능한 시간을 적어서 보내 주세요. 면담 후에 바로 연락드립니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "아르바이트 모집 동네 작은 가게에서 함께 일할 분을 찾습니다. 하는 일: 계산, 음료 만들기, 가게 정리 시간: 주 3일, 저녁 여섯 시부터 열 시까지 급여: 시급 만 이백 원, 주휴 수당은 따로 드립니다. 조건: 성인은 누구나 지원할 수 있고, 학생도 환영합니다. 처음 해 보는 분도 괜찮습니다. 지원 방법: 가게로 이름과 가능한 시간을 적어서 보내 주세요. 면담 후에 바로 연락드립니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/022_story_slow_ju-3il-jeonyeok-yeoseot-sibuteo.mp3",
+   "audio_bytes": 275184,
+   "audio_seconds": 45.86
+  },
+  {
+   "track_no": 23,
+   "id": "key-023",
+   "kind": "key",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story06",
+   "group_label": "Story 06 · 주 3일, 저녁 여섯 시부터 — 4 tracks",
+   "hangul": "주 3일, 저녁 여섯 시부터",
+   "romanization": "ju 3il, jeonyeok yeoseot sibuteo",
+   "pronunciation": "주 3일, 저녁 여섣 시부터",
+   "pron_roman": "ju 3il, jeo-nyeok yeo-seot si-bu-teo",
+   "display": "ju 3il, jeonyeok yeoseot sibuteo",
+   "sound_changed": true,
+   "meaning_en": "Story 06 · Three Days a Week, From Six in the Evening — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "동네 작은 가게에서 함께 일할 분을 찾습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "동네 작은 가게에서 함께 일할 분을 찾습니다."
+    },
+    {
+     "text": "급여: 시급 만 이백 원, 주휴 수당은 따로 드립니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "급여: 시급 만 이백 원, 주휴 수당은 따로 드립니다."
+    },
+    {
+     "text": "성인은 누구나 지원할 수 있고, 학생도 환영합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "성인은 누구나 지원할 수 있고, 학생도 환영합니다."
+    },
+    {
+     "text": "가게로 이름과 가능한 시간을 적어서 보내 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "가게로 이름과 가능한 시간을 적어서 보내 주세요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/023_key_ju-3il-jeonyeok-yeoseot-sibuteo.mp3",
+   "audio_bytes": 86636,
+   "audio_seconds": 21.55
+  },
+  {
+   "track_no": 24,
+   "id": "key_slow-024",
+   "kind": "key_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story06",
+   "group_label": "Story 06 · 주 3일, 저녁 여섯 시부터 — 4 tracks",
+   "hangul": "주 3일, 저녁 여섯 시부터",
+   "romanization": "ju 3il, jeonyeok yeoseot sibuteo",
+   "pronunciation": "주 3일, 저녁 여섣 시부터",
+   "pron_roman": "ju 3il, jeo-nyeok yeo-seot si-bu-teo",
+   "display": "ju 3il, jeonyeok yeoseot sibuteo",
+   "sound_changed": true,
+   "meaning_en": "Story 06 · Three Days a Week, From Six in the Evening — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "동네 작은 가게에서 함께 일할 분을 찾습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "동네 작은 가게에서 함께 일할 분을 찾습니다."
+    },
+    {
+     "text": "급여: 시급 만 이백 원, 주휴 수당은 따로 드립니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "급여: 시급 만 이백 원, 주휴 수당은 따로 드립니다."
+    },
+    {
+     "text": "성인은 누구나 지원할 수 있고, 학생도 환영합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "성인은 누구나 지원할 수 있고, 학생도 환영합니다."
+    },
+    {
+     "text": "가게로 이름과 가능한 시간을 적어서 보내 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "가게로 이름과 가능한 시간을 적어서 보내 주세요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/024_key_slow_ju-3il-jeonyeok-yeoseot-sibuteo.mp3",
+   "audio_bytes": 116108,
+   "audio_seconds": 28.92
+  },
+  {
+   "track_no": 25,
+   "id": "story-025",
+   "kind": "story",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story07",
+   "group_label": "Story 07 · 빌린 책, 반납일을 꼭 확인하세요 — 4 tracks",
+   "hangul": "빌린 책, 반납일을 꼭 확인하세요",
+   "romanization": "billin chaek, bannabireul kkok hwaginhaseyo",
+   "pronunciation": "빌린 책, 반나비를 꼭 화기나세요",
+   "pron_roman": "bil-lin chaek, ban-na-bi-reul kkok hwa-gi-na-se-yo",
+   "display": "billin chaek, bannabireul kkok hwaginhaseyo [bil-lin chaek, ban-na-bi-reul kkok hwa-gi-na-se-yo]",
+   "sound_changed": true,
+   "meaning_en": "Story 07 · Check the Due Date on Your Books — full text (natural speed)",
+   "detail_en": "full text · 72 words · natural +0%",
+   "segments": [
+    {
+     "text": "도서관 알림 회원님, 이번 달에 빌리신 책 세 권의 반납일이 다음 주 월요일까지입니다. 반납일 전에 한 번만 연장하면 다음 주 금요일까지 더 빌릴 수 있습니다. 연장은 도서관 앱이나 전화로 직접 하실 수 있습니다. 이미 두 번 연장한 책은 더 늘릴 수 없습니다. 반납일이 지나면 하루에 책 한 권당 백 원이 추가됩니다. 또한 연체 기간만큼 새 책을 빌릴 수 없습니다. 도서관은 월요일이 쉬는 날이므로, 월요일에 오시면 문이 닫혀 있습니다. 온라인으로 먼저 연장해 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "도서관 알림 회원님, 이번 달에 빌리신 책 세 권의 반납일이 다음 주 월요일까지입니다. 반납일 전에 한 번만 연장하면 다음 주 금요일까지 더 빌릴 수 있습니다. 연장은 도서관 앱이나 전화로 직접 하실 수 있습니다. 이미 두 번 연장한 책은 더 늘릴 수 없습니다. 반납일이 지나면 하루에 책 한 권당 백 원이 추가됩니다. 또한 연체 기간만큼 새 책을 빌릴 수 없습니다. 도서관은 월요일이 쉬는 날이므로, 월요일에 오시면 문이 닫혀 있습니다. 온라인으로 먼저 연장해 주세요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/025_story_billin-chaek-bannabireul-kkok-hwaginhase.mp3",
+   "audio_bytes": 232848,
+   "audio_seconds": 38.81
+  },
+  {
+   "track_no": 26,
+   "id": "story_slow-026",
+   "kind": "story_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story07",
+   "group_label": "Story 07 · 빌린 책, 반납일을 꼭 확인하세요 — 4 tracks",
+   "hangul": "빌린 책, 반납일을 꼭 확인하세요",
+   "romanization": "billin chaek, bannabireul kkok hwaginhaseyo",
+   "pronunciation": "빌린 책, 반나비를 꼭 화기나세요",
+   "pron_roman": "bil-lin chaek, ban-na-bi-reul kkok hwa-gi-na-se-yo",
+   "display": "billin chaek, bannabireul kkok hwaginhaseyo [bil-lin chaek, ban-na-bi-reul kkok hwa-gi-na-se-yo]",
+   "sound_changed": true,
+   "meaning_en": "Story 07 · Check the Due Date on Your Books — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "도서관 알림 회원님, 이번 달에 빌리신 책 세 권의 반납일이 다음 주 월요일까지입니다. 반납일 전에 한 번만 연장하면 다음 주 금요일까지 더 빌릴 수 있습니다. 연장은 도서관 앱이나 전화로 직접 하실 수 있습니다. 이미 두 번 연장한 책은 더 늘릴 수 없습니다. 반납일이 지나면 하루에 책 한 권당 백 원이 추가됩니다. 또한 연체 기간만큼 새 책을 빌릴 수 없습니다. 도서관은 월요일이 쉬는 날이므로, 월요일에 오시면 문이 닫혀 있습니다. 온라인으로 먼저 연장해 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "도서관 알림 회원님, 이번 달에 빌리신 책 세 권의 반납일이 다음 주 월요일까지입니다. 반납일 전에 한 번만 연장하면 다음 주 금요일까지 더 빌릴 수 있습니다. 연장은 도서관 앱이나 전화로 직접 하실 수 있습니다. 이미 두 번 연장한 책은 더 늘릴 수 없습니다. 반납일이 지나면 하루에 책 한 권당 백 원이 추가됩니다. 또한 연체 기간만큼 새 책을 빌릴 수 없습니다. 도서관은 월요일이 쉬는 날이므로, 월요일에 오시면 문이 닫혀 있습니다. 온라인으로 먼저 연장해 주세요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/026_story_slow_billin-chaek-bannabireul-kkok-hwaginhase.mp3",
+   "audio_bytes": 323424,
+   "audio_seconds": 53.9
+  },
+  {
+   "track_no": 27,
+   "id": "key-027",
+   "kind": "key",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story07",
+   "group_label": "Story 07 · 빌린 책, 반납일을 꼭 확인하세요 — 4 tracks",
+   "hangul": "빌린 책, 반납일을 꼭 확인하세요",
+   "romanization": "billin chaek, bannabireul kkok hwaginhaseyo",
+   "pronunciation": "빌린 책, 반나비를 꼭 화기나세요",
+   "pron_roman": "bil-lin chaek, ban-na-bi-reul kkok hwa-gi-na-se-yo",
+   "display": "billin chaek, bannabireul kkok hwaginhaseyo [bil-lin chaek, ban-na-bi-reul kkok hwa-gi-na-se-yo]",
+   "sound_changed": true,
+   "meaning_en": "Story 07 · Check the Due Date on Your Books — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "이번 달에 빌리신 책 세 권의 반납일이 다음 주 월요일까지입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "이번 달에 빌리신 책 세 권의 반납일이 다음 주 월요일까지입니다."
+    },
+    {
+     "text": "반납일 전에 한 번만 연장하면 다음 주 금요일까지 더 빌릴 수 있습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "반납일 전에 한 번만 연장하면 다음 주 금요일까지 더 빌릴 수 있습니다."
+    },
+    {
+     "text": "반납일이 지나면 하루에 책 한 권당 백 원이 추가됩니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "반납일이 지나면 하루에 책 한 권당 백 원이 추가됩니다."
+    },
+    {
+     "text": "도서관은 월요일이 쉬는 날이므로, 월요일에 오시면 문이 닫혀 있습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "도서관은 월요일이 쉬는 날이므로, 월요일에 오시면 문이 닫혀 있습니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/027_key_billin-chaek-bannabireul-kkok-hwaginhase.mp3",
+   "audio_bytes": 99308,
+   "audio_seconds": 24.72
+  },
+  {
+   "track_no": 28,
+   "id": "key_slow-028",
+   "kind": "key_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story07",
+   "group_label": "Story 07 · 빌린 책, 반납일을 꼭 확인하세요 — 4 tracks",
+   "hangul": "빌린 책, 반납일을 꼭 확인하세요",
+   "romanization": "billin chaek, bannabireul kkok hwaginhaseyo",
+   "pronunciation": "빌린 책, 반나비를 꼭 화기나세요",
+   "pron_roman": "bil-lin chaek, ban-na-bi-reul kkok hwa-gi-na-se-yo",
+   "display": "billin chaek, bannabireul kkok hwaginhaseyo [bil-lin chaek, ban-na-bi-reul kkok hwa-gi-na-se-yo]",
+   "sound_changed": true,
+   "meaning_en": "Story 07 · Check the Due Date on Your Books — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "이번 달에 빌리신 책 세 권의 반납일이 다음 주 월요일까지입니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "이번 달에 빌리신 책 세 권의 반납일이 다음 주 월요일까지입니다."
+    },
+    {
+     "text": "반납일 전에 한 번만 연장하면 다음 주 금요일까지 더 빌릴 수 있습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "반납일 전에 한 번만 연장하면 다음 주 금요일까지 더 빌릴 수 있습니다."
+    },
+    {
+     "text": "반납일이 지나면 하루에 책 한 권당 백 원이 추가됩니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "반납일이 지나면 하루에 책 한 권당 백 원이 추가됩니다."
+    },
+    {
+     "text": "도서관은 월요일이 쉬는 날이므로, 월요일에 오시면 문이 닫혀 있습니다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "도서관은 월요일이 쉬는 날이므로, 월요일에 오시면 문이 닫혀 있습니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/028_key_slow_billin-chaek-bannabireul-kkok-hwaginhase.mp3",
+   "audio_bytes": 133580,
+   "audio_seconds": 33.29
+  },
+  {
+   "track_no": 29,
+   "id": "story-029",
+   "kind": "story",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story08",
+   "group_label": "Story 08 · 예약 확인 안내 — 4 tracks",
+   "hangul": "예약 확인 안내",
+   "romanization": "yeyak hwagin annae",
+   "pronunciation": "예약 화긴 안내",
+   "pron_roman": "ye-yak hwa-gin an-nae",
+   "display": "yeyak hwagin annae [ye-yak hwa-gin an-nae]",
+   "sound_changed": true,
+   "meaning_en": "Story 08 · Appointment Confirmation — full text (natural speed)",
+   "detail_en": "full text · 63 words · natural +0%",
+   "segments": [
+    {
+     "text": "[우리 가족의원] 예약 확인 안내 안녕하세요. 오늘 오후 세 시 반 예약이 확인되었습니다. 오시기 전에 신분증을 꼭 가져와 주세요. 예약 시간보다 십 분 먼저 오시면 접수를 더 빨리 하실 수 있습니다. 감기 기운이 있으시면 접수할 때 미리 말씀해 주세요. 대기실이 붐빌 수 있어서 따로 안내해 드립니다. 예약을 바꾸거나 취소하시려면 두 시간 전까지 전화로 알려 주세요. 미리 연락하지 않으시면 다음 예약이 어려울 수 있습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "[우리 가족의원] 예약 확인 안내 안녕하세요. 오늘 오후 세 시 반 예약이 확인되었습니다. 오시기 전에 신분증을 꼭 가져와 주세요. 예약 시간보다 십 분 먼저 오시면 접수를 더 빨리 하실 수 있습니다. 감기 기운이 있으시면 접수할 때 미리 말씀해 주세요. 대기실이 붐빌 수 있어서 따로 안내해 드립니다. 예약을 바꾸거나 취소하시려면 두 시간 전까지 전화로 알려 주세요. 미리 연락하지 않으시면 다음 예약이 어려울 수 있습니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/029_story_yeyak-hwagin-annae.mp3",
+   "audio_bytes": 209952,
+   "audio_seconds": 34.99
+  },
+  {
+   "track_no": 30,
+   "id": "story_slow-030",
+   "kind": "story_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story08",
+   "group_label": "Story 08 · 예약 확인 안내 — 4 tracks",
+   "hangul": "예약 확인 안내",
+   "romanization": "yeyak hwagin annae",
+   "pronunciation": "예약 화긴 안내",
+   "pron_roman": "ye-yak hwa-gin an-nae",
+   "display": "yeyak hwagin annae [ye-yak hwa-gin an-nae]",
+   "sound_changed": true,
+   "meaning_en": "Story 08 · Appointment Confirmation — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "[우리 가족의원] 예약 확인 안내 안녕하세요. 오늘 오후 세 시 반 예약이 확인되었습니다. 오시기 전에 신분증을 꼭 가져와 주세요. 예약 시간보다 십 분 먼저 오시면 접수를 더 빨리 하실 수 있습니다. 감기 기운이 있으시면 접수할 때 미리 말씀해 주세요. 대기실이 붐빌 수 있어서 따로 안내해 드립니다. 예약을 바꾸거나 취소하시려면 두 시간 전까지 전화로 알려 주세요. 미리 연락하지 않으시면 다음 예약이 어려울 수 있습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "[우리 가족의원] 예약 확인 안내 안녕하세요. 오늘 오후 세 시 반 예약이 확인되었습니다. 오시기 전에 신분증을 꼭 가져와 주세요. 예약 시간보다 십 분 먼저 오시면 접수를 더 빨리 하실 수 있습니다. 감기 기운이 있으시면 접수할 때 미리 말씀해 주세요. 대기실이 붐빌 수 있어서 따로 안내해 드립니다. 예약을 바꾸거나 취소하시려면 두 시간 전까지 전화로 알려 주세요. 미리 연락하지 않으시면 다음 예약이 어려울 수 있습니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/030_story_slow_yeyak-hwagin-annae.mp3",
+   "audio_bytes": 291600,
+   "audio_seconds": 48.6
+  },
+  {
+   "track_no": 31,
+   "id": "key-031",
+   "kind": "key",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story08",
+   "group_label": "Story 08 · 예약 확인 안내 — 4 tracks",
+   "hangul": "예약 확인 안내",
+   "romanization": "yeyak hwagin annae",
+   "pronunciation": "예약 화긴 안내",
+   "pron_roman": "ye-yak hwa-gin an-nae",
+   "display": "yeyak hwagin annae [ye-yak hwa-gin an-nae]",
+   "sound_changed": true,
+   "meaning_en": "Story 08 · Appointment Confirmation — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "오늘 오후 세 시 반 예약이 확인되었습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "오늘 오후 세 시 반 예약이 확인되었습니다."
+    },
+    {
+     "text": "오시기 전에 신분증을 꼭 가져와 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "오시기 전에 신분증을 꼭 가져와 주세요."
+    },
+    {
+     "text": "감기 기운이 있으시면 접수할 때 미리 말씀해 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "감기 기운이 있으시면 접수할 때 미리 말씀해 주세요."
+    },
+    {
+     "text": "예약을 바꾸거나 취소하시려면 두 시간 전까지 전화로 알려 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "예약을 바꾸거나 취소하시려면 두 시간 전까지 전화로 알려 주세요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/031_key_yeyak-hwagin-annae.mp3",
+   "audio_bytes": 84620,
+   "audio_seconds": 21.05
+  },
+  {
+   "track_no": 32,
+   "id": "key_slow-032",
+   "kind": "key_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story08",
+   "group_label": "Story 08 · 예약 확인 안내 — 4 tracks",
+   "hangul": "예약 확인 안내",
+   "romanization": "yeyak hwagin annae",
+   "pronunciation": "예약 화긴 안내",
+   "pron_roman": "ye-yak hwa-gin an-nae",
+   "display": "yeyak hwagin annae [ye-yak hwa-gin an-nae]",
+   "sound_changed": true,
+   "meaning_en": "Story 08 · Appointment Confirmation — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "오늘 오후 세 시 반 예약이 확인되었습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "오늘 오후 세 시 반 예약이 확인되었습니다."
+    },
+    {
+     "text": "오시기 전에 신분증을 꼭 가져와 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "오시기 전에 신분증을 꼭 가져와 주세요."
+    },
+    {
+     "text": "감기 기운이 있으시면 접수할 때 미리 말씀해 주세요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "감기 기운이 있으시면 접수할 때 미리 말씀해 주세요."
+    },
+    {
+     "text": "예약을 바꾸거나 취소하시려면 두 시간 전까지 전화로 알려 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "예약을 바꾸거나 취소하시려면 두 시간 전까지 전화로 알려 주세요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/032_key_slow_yeyak-hwagin-annae.mp3",
+   "audio_bytes": 113228,
+   "audio_seconds": 28.2
+  },
+  {
+   "track_no": 33,
+   "id": "story-033",
+   "kind": "story",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story09",
+   "group_label": "Story 09 · 감자 나눔합니다 — 4 tracks",
+   "hangul": "감자 나눔합니다",
+   "romanization": "gamja nanumhamnida",
+   "pronunciation": "감자 나눔함니다",
+   "pron_roman": "gam-ja na-num-ham-ni-da",
+   "display": "gamja nanumhamnida [gam-ja na-num-ham-ni-da]",
+   "sound_changed": true,
+   "meaning_en": "Story 09 · Sharing Potatoes — full text (natural speed)",
+   "detail_en": "full text · 49 words · natural +0%",
+   "segments": [
+    {
+     "text": "나눔합니다 집에서 농사짓는 부모님께 감자를 많이 받아서 이웃과 나누려고 합니다. 올해 감자가 잘 돼서 냉장고에 넣어도 다 못 먹겠더라고요. 양은 한 집당 두 봉지 정도이고, 주말에 직접 가져가셔야 합니다. 오시면 깨끗한 것부터 드릴게요. 연락처는 댓글로 남겨 주세요. 너무 많으면 다음에 또 올리겠습니다. 작은 정성이지만, 감자전 해 드시면 맛있을 거예요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "나눔합니다 집에서 농사짓는 부모님께 감자를 많이 받아서 이웃과 나누려고 합니다. 올해 감자가 잘 돼서 냉장고에 넣어도 다 못 먹겠더라고요. 양은 한 집당 두 봉지 정도이고, 주말에 직접 가져가셔야 합니다. 오시면 깨끗한 것부터 드릴게요. 연락처는 댓글로 남겨 주세요. 너무 많으면 다음에 또 올리겠습니다. 작은 정성이지만, 감자전 해 드시면 맛있을 거예요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/033_story_gamja-nanumhamnida.mp3",
+   "audio_bytes": 186480,
+   "audio_seconds": 31.08
+  },
+  {
+   "track_no": 34,
+   "id": "story_slow-034",
+   "kind": "story_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story09",
+   "group_label": "Story 09 · 감자 나눔합니다 — 4 tracks",
+   "hangul": "감자 나눔합니다",
+   "romanization": "gamja nanumhamnida",
+   "pronunciation": "감자 나눔함니다",
+   "pron_roman": "gam-ja na-num-ham-ni-da",
+   "display": "gamja nanumhamnida [gam-ja na-num-ham-ni-da]",
+   "sound_changed": true,
+   "meaning_en": "Story 09 · Sharing Potatoes — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "나눔합니다 집에서 농사짓는 부모님께 감자를 많이 받아서 이웃과 나누려고 합니다. 올해 감자가 잘 돼서 냉장고에 넣어도 다 못 먹겠더라고요. 양은 한 집당 두 봉지 정도이고, 주말에 직접 가져가셔야 합니다. 오시면 깨끗한 것부터 드릴게요. 연락처는 댓글로 남겨 주세요. 너무 많으면 다음에 또 올리겠습니다. 작은 정성이지만, 감자전 해 드시면 맛있을 거예요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "나눔합니다 집에서 농사짓는 부모님께 감자를 많이 받아서 이웃과 나누려고 합니다. 올해 감자가 잘 돼서 냉장고에 넣어도 다 못 먹겠더라고요. 양은 한 집당 두 봉지 정도이고, 주말에 직접 가져가셔야 합니다. 오시면 깨끗한 것부터 드릴게요. 연락처는 댓글로 남겨 주세요. 너무 많으면 다음에 또 올리겠습니다. 작은 정성이지만, 감자전 해 드시면 맛있을 거예요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/034_story_slow_gamja-nanumhamnida.mp3",
+   "audio_bytes": 258912,
+   "audio_seconds": 43.15
+  },
+  {
+   "track_no": 35,
+   "id": "key-035",
+   "kind": "key",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story09",
+   "group_label": "Story 09 · 감자 나눔합니다 — 4 tracks",
+   "hangul": "감자 나눔합니다",
+   "romanization": "gamja nanumhamnida",
+   "pronunciation": "감자 나눔함니다",
+   "pron_roman": "gam-ja na-num-ham-ni-da",
+   "display": "gamja nanumhamnida [gam-ja na-num-ham-ni-da]",
+   "sound_changed": true,
+   "meaning_en": "Story 09 · Sharing Potatoes — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "집에서 농사짓는 부모님께 감자를 많이 받아서 이웃과 나누려고 합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "집에서 농사짓는 부모님께 감자를 많이 받아서 이웃과 나누려고 합니다."
+    },
+    {
+     "text": "올해 감자가 잘 돼서 냉장고에 넣어도 다 못 먹겠더라고요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "올해 감자가 잘 돼서 냉장고에 넣어도 다 못 먹겠더라고요."
+    },
+    {
+     "text": "양은 한 집당 두 봉지 정도이고, 주말에 직접 가져가셔야 합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "양은 한 집당 두 봉지 정도이고, 주말에 직접 가져가셔야 합니다."
+    },
+    {
+     "text": "연락처는 댓글로 남겨 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "연락처는 댓글로 남겨 주세요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/035_key_gamja-nanumhamnida.mp3",
+   "audio_bytes": 90092,
+   "audio_seconds": 22.42
+  },
+  {
+   "track_no": 36,
+   "id": "key_slow-036",
+   "kind": "key_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story09",
+   "group_label": "Story 09 · 감자 나눔합니다 — 4 tracks",
+   "hangul": "감자 나눔합니다",
+   "romanization": "gamja nanumhamnida",
+   "pronunciation": "감자 나눔함니다",
+   "pron_roman": "gam-ja na-num-ham-ni-da",
+   "display": "gamja nanumhamnida [gam-ja na-num-ham-ni-da]",
+   "sound_changed": true,
+   "meaning_en": "Story 09 · Sharing Potatoes — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "집에서 농사짓는 부모님께 감자를 많이 받아서 이웃과 나누려고 합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "집에서 농사짓는 부모님께 감자를 많이 받아서 이웃과 나누려고 합니다."
+    },
+    {
+     "text": "올해 감자가 잘 돼서 냉장고에 넣어도 다 못 먹겠더라고요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "올해 감자가 잘 돼서 냉장고에 넣어도 다 못 먹겠더라고요."
+    },
+    {
+     "text": "양은 한 집당 두 봉지 정도이고, 주말에 직접 가져가셔야 합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "양은 한 집당 두 봉지 정도이고, 주말에 직접 가져가셔야 합니다."
+    },
+    {
+     "text": "연락처는 댓글로 남겨 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "연락처는 댓글로 남겨 주세요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/036_key_slow_gamja-nanumhamnida.mp3",
+   "audio_bytes": 120908,
+   "audio_seconds": 30.12
+  },
+  {
+   "track_no": 37,
+   "id": "story-037",
+   "kind": "story",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story10",
+   "group_label": "Story 10 · 금요일 저녁, 팀 회식 — 4 tracks",
+   "hangul": "금요일 저녁, 팀 회식",
+   "romanization": "geumyoil jeonyeok, tim hoesik",
+   "pronunciation": "그묘일 저녁, 팀 회식",
+   "pron_roman": "geu-myo-il jeo-nyeok, tim hoe-sik",
+   "display": "geumyoil jeonyeok, tim hoesik [geu-myo-il jeo-nyeok, tim hoe-sik]",
+   "sound_changed": true,
+   "meaning_en": "Story 10 · Team Dinner, Friday Evening — full text (natural speed)",
+   "detail_en": "full text · 63 words · natural +0%",
+   "segments": [
+    {
+     "text": "팀 회식 공지 이번 주 금요일 저녁 일곱 시에 팀 회식을 합니다. 장소는 회사 근처 고깃집이고, 가게 이름은 지도에 따로 올리겠습니다. 못 오시는 분은 목요일까지 저에게 알려 주세요. 인원을 미리 예약해야 해서요. 회사에서 출발하는 분들은 여섯 시 마흔 분까지 로비에서 만납니다. 술은 많이 마시지 말고, 다음 날 오전에 중요한 회의가 있으니 적당히 마셔 주세요. 참석이 어려우신 분도 꼭 한 잔만 들렀다 가시면 좋겠습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "팀 회식 공지 이번 주 금요일 저녁 일곱 시에 팀 회식을 합니다. 장소는 회사 근처 고깃집이고, 가게 이름은 지도에 따로 올리겠습니다. 못 오시는 분은 목요일까지 저에게 알려 주세요. 인원을 미리 예약해야 해서요. 회사에서 출발하는 분들은 여섯 시 마흔 분까지 로비에서 만납니다. 술은 많이 마시지 말고, 다음 날 오전에 중요한 회의가 있으니 적당히 마셔 주세요. 참석이 어려우신 분도 꼭 한 잔만 들렀다 가시면 좋겠습니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/037_story_geumyoil-jeonyeok-tim-hoesik.mp3",
+   "audio_bytes": 206352,
+   "audio_seconds": 34.39
+  },
+  {
+   "track_no": 38,
+   "id": "story_slow-038",
+   "kind": "story_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story10",
+   "group_label": "Story 10 · 금요일 저녁, 팀 회식 — 4 tracks",
+   "hangul": "금요일 저녁, 팀 회식",
+   "romanization": "geumyoil jeonyeok, tim hoesik",
+   "pronunciation": "그묘일 저녁, 팀 회식",
+   "pron_roman": "geu-myo-il jeo-nyeok, tim hoe-sik",
+   "display": "geumyoil jeonyeok, tim hoesik [geu-myo-il jeo-nyeok, tim hoe-sik]",
+   "sound_changed": true,
+   "meaning_en": "Story 10 · Team Dinner, Friday Evening — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "팀 회식 공지 이번 주 금요일 저녁 일곱 시에 팀 회식을 합니다. 장소는 회사 근처 고깃집이고, 가게 이름은 지도에 따로 올리겠습니다. 못 오시는 분은 목요일까지 저에게 알려 주세요. 인원을 미리 예약해야 해서요. 회사에서 출발하는 분들은 여섯 시 마흔 분까지 로비에서 만납니다. 술은 많이 마시지 말고, 다음 날 오전에 중요한 회의가 있으니 적당히 마셔 주세요. 참석이 어려우신 분도 꼭 한 잔만 들렀다 가시면 좋겠습니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "팀 회식 공지 이번 주 금요일 저녁 일곱 시에 팀 회식을 합니다. 장소는 회사 근처 고깃집이고, 가게 이름은 지도에 따로 올리겠습니다. 못 오시는 분은 목요일까지 저에게 알려 주세요. 인원을 미리 예약해야 해서요. 회사에서 출발하는 분들은 여섯 시 마흔 분까지 로비에서 만납니다. 술은 많이 마시지 말고, 다음 날 오전에 중요한 회의가 있으니 적당히 마셔 주세요. 참석이 어려우신 분도 꼭 한 잔만 들렀다 가시면 좋겠습니다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/038_story_slow_geumyoil-jeonyeok-tim-hoesik.mp3",
+   "audio_bytes": 286704,
+   "audio_seconds": 47.78
+  },
+  {
+   "track_no": 39,
+   "id": "key-039",
+   "kind": "key",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story10",
+   "group_label": "Story 10 · 금요일 저녁, 팀 회식 — 4 tracks",
+   "hangul": "금요일 저녁, 팀 회식",
+   "romanization": "geumyoil jeonyeok, tim hoesik",
+   "pronunciation": "그묘일 저녁, 팀 회식",
+   "pron_roman": "geu-myo-il jeo-nyeok, tim hoe-sik",
+   "display": "geumyoil jeonyeok, tim hoesik [geu-myo-il jeo-nyeok, tim hoe-sik]",
+   "sound_changed": true,
+   "meaning_en": "Story 10 · Team Dinner, Friday Evening — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "이번 주 금요일 저녁 일곱 시에 팀 회식을 합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "이번 주 금요일 저녁 일곱 시에 팀 회식을 합니다."
+    },
+    {
+     "text": "못 오시는 분은 목요일까지 저에게 알려 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "못 오시는 분은 목요일까지 저에게 알려 주세요."
+    },
+    {
+     "text": "회사에서 출발하는 분들은 여섯 시 마흔 분까지 로비에서 만납니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "회사에서 출발하는 분들은 여섯 시 마흔 분까지 로비에서 만납니다."
+    },
+    {
+     "text": "다음 날 오전에 중요한 회의가 있으니 적당히 마셔 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "다음 날 오전에 중요한 회의가 있으니 적당히 마셔 주세요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/039_key_geumyoil-jeonyeok-tim-hoesik.mp3",
+   "audio_bytes": 88172,
+   "audio_seconds": 21.94
+  },
+  {
+   "track_no": 40,
+   "id": "key_slow-040",
+   "kind": "key_slow",
+   "category": "01_part1",
+   "category_label": "Part 1 · Short Daily Texts",
+   "group": "story10",
+   "group_label": "Story 10 · 금요일 저녁, 팀 회식 — 4 tracks",
+   "hangul": "금요일 저녁, 팀 회식",
+   "romanization": "geumyoil jeonyeok, tim hoesik",
+   "pronunciation": "그묘일 저녁, 팀 회식",
+   "pron_roman": "geu-myo-il jeo-nyeok, tim hoe-sik",
+   "display": "geumyoil jeonyeok, tim hoesik [geu-myo-il jeo-nyeok, tim hoe-sik]",
+   "sound_changed": true,
+   "meaning_en": "Story 10 · Team Dinner, Friday Evening — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "이번 주 금요일 저녁 일곱 시에 팀 회식을 합니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "이번 주 금요일 저녁 일곱 시에 팀 회식을 합니다."
+    },
+    {
+     "text": "못 오시는 분은 목요일까지 저에게 알려 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "못 오시는 분은 목요일까지 저에게 알려 주세요."
+    },
+    {
+     "text": "회사에서 출발하는 분들은 여섯 시 마흔 분까지 로비에서 만납니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "회사에서 출발하는 분들은 여섯 시 마흔 분까지 로비에서 만납니다."
+    },
+    {
+     "text": "다음 날 오전에 중요한 회의가 있으니 적당히 마셔 주세요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "다음 날 오전에 중요한 회의가 있으니 적당히 마셔 주세요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/040_key_slow_geumyoil-jeonyeok-tim-hoesik.mp3",
+   "audio_bytes": 118316,
+   "audio_seconds": 29.47
+  },
+  {
+   "track_no": 41,
+   "id": "story-041",
+   "kind": "story",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story11",
+   "group_label": "Story 11 · 버스 창에 걸린 노을 — 4 tracks",
+   "hangul": "버스 창에 걸린 노을",
+   "romanization": "beoseu change geollin noeul",
+   "pronunciation": "버스 창에 걸린 노을",
+   "pron_roman": "beo-seu chang-e geol-lin no-eul",
+   "display": "beoseu change geollin noeul",
+   "sound_changed": false,
+   "meaning_en": "Story 11 · Sunset in the Bus Window — full text (natural speed)",
+   "detail_en": "full text · 95 words · natural +0%",
+   "segments": [
+    {
+     "text": "퇴근 시간이 되면 나는 늘 같은 버스를 탄다. 앉을 자리가 없어서 서서 가는 날이 많지만, 창가 쪽에 서면 오늘 하루가 조금씩 정리되는 기분이 든다. 어제는 버스가 큰 길에 들어서는 순간, 하늘이 온통 붉게 물들어 있었다. 오늘 하루도 이렇게 끝나는구나 하는 생각이 들었다. 아무것도 못 한 날 같았는데, 창밖을 보고 있으니 이상하게 마음이 가벼워졌다. 옆에 서 있던 학생도, 앞자리의 어르신도 모두 같은 곳을 보고 있었다. 말 한마디 없이도 같은 것을 바라보는 사람들 사이에 잠깐의 고요가 생겼다. 내릴 곳이 가까워지자 버스는 다시 사람들로 붐비기 시작했다. 나는 벨을 누르고 내렸다. 노을은 내가 내린 뒤에도 한참 동안 남아 있었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "퇴근 시간이 되면 나는 늘 같은 버스를 탄다. 앉을 자리가 없어서 서서 가는 날이 많지만, 창가 쪽에 서면 오늘 하루가 조금씩 정리되는 기분이 든다. 어제는 버스가 큰 길에 들어서는 순간, 하늘이 온통 붉게 물들어 있었다. 오늘 하루도 이렇게 끝나는구나 하는 생각이 들었다. 아무것도 못 한 날 같았는데, 창밖을 보고 있으니 이상하게 마음이 가벼워졌다. 옆에 서 있던 학생도, 앞자리의 어르신도 모두 같은 곳을 보고 있었다. 말 한마디 없이도 같은 것을 바라보는 사람들 사이에 잠깐의 고요가 생겼다. 내릴 곳이 가까워지자 버스는 다시 사람들로 붐비기 시작했다. 나는 벨을 누르고 내렸다. 노을은 내가 내린 뒤에도 한참 동안 남아 있었다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/041_story_beoseu-change-geollin-noeul.mp3",
+   "audio_bytes": 317664,
+   "audio_seconds": 52.94
+  },
+  {
+   "track_no": 42,
+   "id": "story_slow-042",
+   "kind": "story_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story11",
+   "group_label": "Story 11 · 버스 창에 걸린 노을 — 4 tracks",
+   "hangul": "버스 창에 걸린 노을",
+   "romanization": "beoseu change geollin noeul",
+   "pronunciation": "버스 창에 걸린 노을",
+   "pron_roman": "beo-seu chang-e geol-lin no-eul",
+   "display": "beoseu change geollin noeul",
+   "sound_changed": false,
+   "meaning_en": "Story 11 · Sunset in the Bus Window — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "퇴근 시간이 되면 나는 늘 같은 버스를 탄다. 앉을 자리가 없어서 서서 가는 날이 많지만, 창가 쪽에 서면 오늘 하루가 조금씩 정리되는 기분이 든다. 어제는 버스가 큰 길에 들어서는 순간, 하늘이 온통 붉게 물들어 있었다. 오늘 하루도 이렇게 끝나는구나 하는 생각이 들었다. 아무것도 못 한 날 같았는데, 창밖을 보고 있으니 이상하게 마음이 가벼워졌다. 옆에 서 있던 학생도, 앞자리의 어르신도 모두 같은 곳을 보고 있었다. 말 한마디 없이도 같은 것을 바라보는 사람들 사이에 잠깐의 고요가 생겼다. 내릴 곳이 가까워지자 버스는 다시 사람들로 붐비기 시작했다. 나는 벨을 누르고 내렸다. 노을은 내가 내린 뒤에도 한참 동안 남아 있었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "퇴근 시간이 되면 나는 늘 같은 버스를 탄다. 앉을 자리가 없어서 서서 가는 날이 많지만, 창가 쪽에 서면 오늘 하루가 조금씩 정리되는 기분이 든다. 어제는 버스가 큰 길에 들어서는 순간, 하늘이 온통 붉게 물들어 있었다. 오늘 하루도 이렇게 끝나는구나 하는 생각이 들었다. 아무것도 못 한 날 같았는데, 창밖을 보고 있으니 이상하게 마음이 가벼워졌다. 옆에 서 있던 학생도, 앞자리의 어르신도 모두 같은 곳을 보고 있었다. 말 한마디 없이도 같은 것을 바라보는 사람들 사이에 잠깐의 고요가 생겼다. 내릴 곳이 가까워지자 버스는 다시 사람들로 붐비기 시작했다. 나는 벨을 누르고 내렸다. 노을은 내가 내린 뒤에도 한참 동안 남아 있었다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/042_story_slow_beoseu-change-geollin-noeul.mp3",
+   "audio_bytes": 441216,
+   "audio_seconds": 73.54
+  },
+  {
+   "track_no": 43,
+   "id": "key-043",
+   "kind": "key",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story11",
+   "group_label": "Story 11 · 버스 창에 걸린 노을 — 4 tracks",
+   "hangul": "버스 창에 걸린 노을",
+   "romanization": "beoseu change geollin noeul",
+   "pronunciation": "버스 창에 걸린 노을",
+   "pron_roman": "beo-seu chang-e geol-lin no-eul",
+   "display": "beoseu change geollin noeul",
+   "sound_changed": false,
+   "meaning_en": "Story 11 · Sunset in the Bus Window — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "퇴근 시간이 되면 나는 늘 같은 버스를 탄다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "퇴근 시간이 되면 나는 늘 같은 버스를 탄다."
+    },
+    {
+     "text": "아무것도 못 한 날 같았는데, 창밖을 보고 있으니 이상하게 마음이 가벼워졌다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "아무것도 못 한 날 같았는데, 창밖을 보고 있으니 이상하게 마음이 가벼워졌다."
+    },
+    {
+     "text": "말 한마디 없이도 같은 것을 바라보는 사람들 사이에 잠깐의 고요가 생겼다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "말 한마디 없이도 같은 것을 바라보는 사람들 사이에 잠깐의 고요가 생겼다."
+    },
+    {
+     "text": "노을은 내가 내린 뒤에도 한참 동안 남아 있었다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "노을은 내가 내린 뒤에도 한참 동안 남아 있었다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/043_key_beoseu-change-geollin-noeul.mp3",
+   "audio_bytes": 97484,
+   "audio_seconds": 24.26
+  },
+  {
+   "track_no": 44,
+   "id": "key_slow-044",
+   "kind": "key_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story11",
+   "group_label": "Story 11 · 버스 창에 걸린 노을 — 4 tracks",
+   "hangul": "버스 창에 걸린 노을",
+   "romanization": "beoseu change geollin noeul",
+   "pronunciation": "버스 창에 걸린 노을",
+   "pron_roman": "beo-seu chang-e geol-lin no-eul",
+   "display": "beoseu change geollin noeul",
+   "sound_changed": false,
+   "meaning_en": "Story 11 · Sunset in the Bus Window — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "퇴근 시간이 되면 나는 늘 같은 버스를 탄다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "퇴근 시간이 되면 나는 늘 같은 버스를 탄다."
+    },
+    {
+     "text": "아무것도 못 한 날 같았는데, 창밖을 보고 있으니 이상하게 마음이 가벼워졌다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "아무것도 못 한 날 같았는데, 창밖을 보고 있으니 이상하게 마음이 가벼워졌다."
+    },
+    {
+     "text": "말 한마디 없이도 같은 것을 바라보는 사람들 사이에 잠깐의 고요가 생겼다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "말 한마디 없이도 같은 것을 바라보는 사람들 사이에 잠깐의 고요가 생겼다."
+    },
+    {
+     "text": "노을은 내가 내린 뒤에도 한참 동안 남아 있었다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "노을은 내가 내린 뒤에도 한참 동안 남아 있었다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/044_key_slow_beoseu-change-geollin-noeul.mp3",
+   "audio_bytes": 131276,
+   "audio_seconds": 32.71
+  },
+  {
+   "track_no": 45,
+   "id": "story-045",
+   "kind": "story",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story12",
+   "group_label": "Story 12 · 산책을 시작한 지 세 달 — 4 tracks",
+   "hangul": "산책을 시작한 지 세 달",
+   "romanization": "sanchaegeul sijakan ji se dal",
+   "pronunciation": "산채글 시자칸 지 세 달",
+   "pron_roman": "san-chae-geul si-ja-kan ji se dal",
+   "display": "sanchaegeul sijakan ji se dal [san-chae-geul si-ja-kan ji se dal]",
+   "sound_changed": true,
+   "meaning_en": "Story 12 · Three Months Since I Started Walking — full text (natural speed)",
+   "detail_en": "full text · 104 words · natural +0%",
+   "segments": [
+    {
+     "text": "산책을 시작한 건 세 달 전이다. 처음에는 억지로 나가는 것 같아서 이틀에 한 번도 겨우 나갔다. 지금은 저녁을 먹으면 몸이 먼저 문 쪽으로 움직인다. 처음에는 같은 길을 걷는 것이 지루할 것 같았다. 그런데 매일 걷다 보니 길이 조금씩 다르게 보였다. 어느 집 담벼락에 핀 꽃이 지고, 새로운 가게가 문을 열고, 아이가 크는 모습이 눈에 들어왔다. 산책을 하면서 가장 달라진 것은 잠이다. 예전에는 누워서도 한 시간 넘게 뒤척였는데, 요즘은 베개에 머리를 대면 금방 잠이 든다. 낮에 걸은 만큼 밤이 편안해지는 것 같다. 누군가에게는 운동이 헛일처럼 보일 수도 있다. 하지만 나에게 산책은 머리를 비우는 시간이다. 특별한 계획 없이 그냥 걷는 것이 나에게는 제일 좋은 쉼이 되었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "산책을 시작한 건 세 달 전이다. 처음에는 억지로 나가는 것 같아서 이틀에 한 번도 겨우 나갔다. 지금은 저녁을 먹으면 몸이 먼저 문 쪽으로 움직인다. 처음에는 같은 길을 걷는 것이 지루할 것 같았다. 그런데 매일 걷다 보니 길이 조금씩 다르게 보였다. 어느 집 담벼락에 핀 꽃이 지고, 새로운 가게가 문을 열고, 아이가 크는 모습이 눈에 들어왔다. 산책을 하면서 가장 달라진 것은 잠이다. 예전에는 누워서도 한 시간 넘게 뒤척였는데, 요즘은 베개에 머리를 대면 금방 잠이 든다. 낮에 걸은 만큼 밤이 편안해지는 것 같다. 누군가에게는 운동이 헛일처럼 보일 수도 있다. 하지만 나에게 산책은 머리를 비우는 시간이다. 특별한 계획 없이 그냥 걷는 것이 나에게는 제일 좋은 쉼이 되었다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/045_story_sanchaegeul-sijakan-ji-se-dal.mp3",
+   "audio_bytes": 350784,
+   "audio_seconds": 58.46
+  },
+  {
+   "track_no": 46,
+   "id": "story_slow-046",
+   "kind": "story_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story12",
+   "group_label": "Story 12 · 산책을 시작한 지 세 달 — 4 tracks",
+   "hangul": "산책을 시작한 지 세 달",
+   "romanization": "sanchaegeul sijakan ji se dal",
+   "pronunciation": "산채글 시자칸 지 세 달",
+   "pron_roman": "san-chae-geul si-ja-kan ji se dal",
+   "display": "sanchaegeul sijakan ji se dal [san-chae-geul si-ja-kan ji se dal]",
+   "sound_changed": true,
+   "meaning_en": "Story 12 · Three Months Since I Started Walking — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "산책을 시작한 건 세 달 전이다. 처음에는 억지로 나가는 것 같아서 이틀에 한 번도 겨우 나갔다. 지금은 저녁을 먹으면 몸이 먼저 문 쪽으로 움직인다. 처음에는 같은 길을 걷는 것이 지루할 것 같았다. 그런데 매일 걷다 보니 길이 조금씩 다르게 보였다. 어느 집 담벼락에 핀 꽃이 지고, 새로운 가게가 문을 열고, 아이가 크는 모습이 눈에 들어왔다. 산책을 하면서 가장 달라진 것은 잠이다. 예전에는 누워서도 한 시간 넘게 뒤척였는데, 요즘은 베개에 머리를 대면 금방 잠이 든다. 낮에 걸은 만큼 밤이 편안해지는 것 같다. 누군가에게는 운동이 헛일처럼 보일 수도 있다. 하지만 나에게 산책은 머리를 비우는 시간이다. 특별한 계획 없이 그냥 걷는 것이 나에게는 제일 좋은 쉼이 되었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "산책을 시작한 건 세 달 전이다. 처음에는 억지로 나가는 것 같아서 이틀에 한 번도 겨우 나갔다. 지금은 저녁을 먹으면 몸이 먼저 문 쪽으로 움직인다. 처음에는 같은 길을 걷는 것이 지루할 것 같았다. 그런데 매일 걷다 보니 길이 조금씩 다르게 보였다. 어느 집 담벼락에 핀 꽃이 지고, 새로운 가게가 문을 열고, 아이가 크는 모습이 눈에 들어왔다. 산책을 하면서 가장 달라진 것은 잠이다. 예전에는 누워서도 한 시간 넘게 뒤척였는데, 요즘은 베개에 머리를 대면 금방 잠이 든다. 낮에 걸은 만큼 밤이 편안해지는 것 같다. 누군가에게는 운동이 헛일처럼 보일 수도 있다. 하지만 나에게 산책은 머리를 비우는 시간이다. 특별한 계획 없이 그냥 걷는 것이 나에게는 제일 좋은 쉼이 되었다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/046_story_slow_sanchaegeul-sijakan-ji-se-dal.mp3",
+   "audio_bytes": 487440,
+   "audio_seconds": 81.24
+  },
+  {
+   "track_no": 47,
+   "id": "key-047",
+   "kind": "key",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story12",
+   "group_label": "Story 12 · 산책을 시작한 지 세 달 — 4 tracks",
+   "hangul": "산책을 시작한 지 세 달",
+   "romanization": "sanchaegeul sijakan ji se dal",
+   "pronunciation": "산채글 시자칸 지 세 달",
+   "pron_roman": "san-chae-geul si-ja-kan ji se dal",
+   "display": "sanchaegeul sijakan ji se dal [san-chae-geul si-ja-kan ji se dal]",
+   "sound_changed": true,
+   "meaning_en": "Story 12 · Three Months Since I Started Walking — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "산책을 시작한 건 세 달 전이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "산책을 시작한 건 세 달 전이다."
+    },
+    {
+     "text": "매일 걷다 보니 길이 조금씩 다르게 보였다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "매일 걷다 보니 길이 조금씩 다르게 보였다."
+    },
+    {
+     "text": "산책을 하면서 가장 달라진 것은 잠이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "산책을 하면서 가장 달라진 것은 잠이다."
+    },
+    {
+     "text": "나에게 산책은 머리를 비우는 시간이다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "나에게 산책은 머리를 비우는 시간이다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/047_key_sanchaegeul-sijakan-ji-se-dal.mp3",
+   "audio_bytes": 71564,
+   "audio_seconds": 17.78
+  },
+  {
+   "track_no": 48,
+   "id": "key_slow-048",
+   "kind": "key_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story12",
+   "group_label": "Story 12 · 산책을 시작한 지 세 달 — 4 tracks",
+   "hangul": "산책을 시작한 지 세 달",
+   "romanization": "sanchaegeul sijakan ji se dal",
+   "pronunciation": "산채글 시자칸 지 세 달",
+   "pron_roman": "san-chae-geul si-ja-kan ji se dal",
+   "display": "sanchaegeul sijakan ji se dal [san-chae-geul si-ja-kan ji se dal]",
+   "sound_changed": true,
+   "meaning_en": "Story 12 · Three Months Since I Started Walking — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "산책을 시작한 건 세 달 전이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "산책을 시작한 건 세 달 전이다."
+    },
+    {
+     "text": "매일 걷다 보니 길이 조금씩 다르게 보였다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "매일 걷다 보니 길이 조금씩 다르게 보였다."
+    },
+    {
+     "text": "산책을 하면서 가장 달라진 것은 잠이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "산책을 하면서 가장 달라진 것은 잠이다."
+    },
+    {
+     "text": "나에게 산책은 머리를 비우는 시간이다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "나에게 산책은 머리를 비우는 시간이다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/048_key_slow_sanchaegeul-sijakan-ji-se-dal.mp3",
+   "audio_bytes": 95276,
+   "audio_seconds": 23.71
+  },
+  {
+   "track_no": 49,
+   "id": "story-049",
+   "kind": "story",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story13",
+   "group_label": "Story 13 · 설날 전날, 어머니의 부엌 — 4 tracks",
+   "hangul": "설날 전날, 어머니의 부엌",
+   "romanization": "seollal jeonnal, eomeoniui bueok",
+   "pronunciation": "설랄 전날, 어머니의 부억",
+   "pron_roman": "seol-lal jeon-nal, eo-meo-ni-ui bu-eok",
+   "display": "seollal jeonnal, eomeoniui bueok [seol-lal jeon-nal, eo-meo-ni-ui bu-eok]",
+   "sound_changed": true,
+   "meaning_en": "Story 13 · The Day Before the New Year, My Mother's Kitchen — full text (natural speed)",
+   "detail_en": "full text · 94 words · natural +0%",
+   "segments": [
+    {
+     "text": "명절이 다가오면 나는 늘 어머니의 부엌이 생각난다. 어릴 때 설날 전날이면 온 집안이 들떠 있었다. 어머니는 새벽부터 일어나 전을 부치셨고, 나는 옆에 앉아 나오는 대로 먹었다. 어머니는 늘 같은 말을 하셨다. \"너는 나처럼 이렇게 만들지 않아도 돼. 배우고 싶으면 배우고, 하기 싫으면 하지 마.\" 그 말을 그때는 무슨 뜻인지 몰랐다. 지금 생각해 보면 그 말은 명절의 무거운 짐을 내려 주는 말이었던 것 같다. 음식을 만드는 일은 누가 해도 되지만, 추억은 함께 나누는 과정에서 남는다. 올해는 내가 먼저 부엌에 들어갔다. 어머니는 놀란 얼굴로 웃으시더니, 내 손끝을 보며 조용히 말씀하셨다. \"그래, 이제 내가 옆에서 쉬어도 되겠다.\"",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "명절이 다가오면 나는 늘 어머니의 부엌이 생각난다. 어릴 때 설날 전날이면 온 집안이 들떠 있었다. 어머니는 새벽부터 일어나 전을 부치셨고, 나는 옆에 앉아 나오는 대로 먹었다. 어머니는 늘 같은 말을 하셨다. \"너는 나처럼 이렇게 만들지 않아도 돼. 배우고 싶으면 배우고, 하기 싫으면 하지 마.\" 그 말을 그때는 무슨 뜻인지 몰랐다. 지금 생각해 보면 그 말은 명절의 무거운 짐을 내려 주는 말이었던 것 같다. 음식을 만드는 일은 누가 해도 되지만, 추억은 함께 나누는 과정에서 남는다. 올해는 내가 먼저 부엌에 들어갔다. 어머니는 놀란 얼굴로 웃으시더니, 내 손끝을 보며 조용히 말씀하셨다. \"그래, 이제 내가 옆에서 쉬어도 되겠다.\""
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/049_story_seollal-jeonnal-eomeoniui-bueok.mp3",
+   "audio_bytes": 315360,
+   "audio_seconds": 52.56
+  },
+  {
+   "track_no": 50,
+   "id": "story_slow-050",
+   "kind": "story_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story13",
+   "group_label": "Story 13 · 설날 전날, 어머니의 부엌 — 4 tracks",
+   "hangul": "설날 전날, 어머니의 부엌",
+   "romanization": "seollal jeonnal, eomeoniui bueok",
+   "pronunciation": "설랄 전날, 어머니의 부억",
+   "pron_roman": "seol-lal jeon-nal, eo-meo-ni-ui bu-eok",
+   "display": "seollal jeonnal, eomeoniui bueok [seol-lal jeon-nal, eo-meo-ni-ui bu-eok]",
+   "sound_changed": true,
+   "meaning_en": "Story 13 · The Day Before the New Year, My Mother's Kitchen — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "명절이 다가오면 나는 늘 어머니의 부엌이 생각난다. 어릴 때 설날 전날이면 온 집안이 들떠 있었다. 어머니는 새벽부터 일어나 전을 부치셨고, 나는 옆에 앉아 나오는 대로 먹었다. 어머니는 늘 같은 말을 하셨다. \"너는 나처럼 이렇게 만들지 않아도 돼. 배우고 싶으면 배우고, 하기 싫으면 하지 마.\" 그 말을 그때는 무슨 뜻인지 몰랐다. 지금 생각해 보면 그 말은 명절의 무거운 짐을 내려 주는 말이었던 것 같다. 음식을 만드는 일은 누가 해도 되지만, 추억은 함께 나누는 과정에서 남는다. 올해는 내가 먼저 부엌에 들어갔다. 어머니는 놀란 얼굴로 웃으시더니, 내 손끝을 보며 조용히 말씀하셨다. \"그래, 이제 내가 옆에서 쉬어도 되겠다.\"",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "명절이 다가오면 나는 늘 어머니의 부엌이 생각난다. 어릴 때 설날 전날이면 온 집안이 들떠 있었다. 어머니는 새벽부터 일어나 전을 부치셨고, 나는 옆에 앉아 나오는 대로 먹었다. 어머니는 늘 같은 말을 하셨다. \"너는 나처럼 이렇게 만들지 않아도 돼. 배우고 싶으면 배우고, 하기 싫으면 하지 마.\" 그 말을 그때는 무슨 뜻인지 몰랐다. 지금 생각해 보면 그 말은 명절의 무거운 짐을 내려 주는 말이었던 것 같다. 음식을 만드는 일은 누가 해도 되지만, 추억은 함께 나누는 과정에서 남는다. 올해는 내가 먼저 부엌에 들어갔다. 어머니는 놀란 얼굴로 웃으시더니, 내 손끝을 보며 조용히 말씀하셨다. \"그래, 이제 내가 옆에서 쉬어도 되겠다.\""
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/050_story_slow_seollal-jeonnal-eomeoniui-bueok.mp3",
+   "audio_bytes": 438048,
+   "audio_seconds": 73.01
+  },
+  {
+   "track_no": 51,
+   "id": "key-051",
+   "kind": "key",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story13",
+   "group_label": "Story 13 · 설날 전날, 어머니의 부엌 — 4 tracks",
+   "hangul": "설날 전날, 어머니의 부엌",
+   "romanization": "seollal jeonnal, eomeoniui bueok",
+   "pronunciation": "설랄 전날, 어머니의 부억",
+   "pron_roman": "seol-lal jeon-nal, eo-meo-ni-ui bu-eok",
+   "display": "seollal jeonnal, eomeoniui bueok [seol-lal jeon-nal, eo-meo-ni-ui bu-eok]",
+   "sound_changed": true,
+   "meaning_en": "Story 13 · The Day Before the New Year, My Mother's Kitchen — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "명절이 다가오면 나는 늘 어머니의 부엌이 생각난다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "명절이 다가오면 나는 늘 어머니의 부엌이 생각난다."
+    },
+    {
+     "text": "어머니는 늘 같은 말을 하셨다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "어머니는 늘 같은 말을 하셨다."
+    },
+    {
+     "text": "지금 생각해 보면 그 말은 명절의 무거운 짐을 내려 주는 말이었던 것 같다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "지금 생각해 보면 그 말은 명절의 무거운 짐을 내려 주는 말이었던 것 같다."
+    },
+    {
+     "text": "그래, 이제 내가 옆에서 쉬어도 되겠다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "그래, 이제 내가 옆에서 쉬어도 되겠다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/051_key_seollal-jeonnal-eomeoniui-bueok.mp3",
+   "audio_bytes": 83756,
+   "audio_seconds": 20.83
+  },
+  {
+   "track_no": 52,
+   "id": "key_slow-052",
+   "kind": "key_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story13",
+   "group_label": "Story 13 · 설날 전날, 어머니의 부엌 — 4 tracks",
+   "hangul": "설날 전날, 어머니의 부엌",
+   "romanization": "seollal jeonnal, eomeoniui bueok",
+   "pronunciation": "설랄 전날, 어머니의 부억",
+   "pron_roman": "seol-lal jeon-nal, eo-meo-ni-ui bu-eok",
+   "display": "seollal jeonnal, eomeoniui bueok [seol-lal jeon-nal, eo-meo-ni-ui bu-eok]",
+   "sound_changed": true,
+   "meaning_en": "Story 13 · The Day Before the New Year, My Mother's Kitchen — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "명절이 다가오면 나는 늘 어머니의 부엌이 생각난다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "명절이 다가오면 나는 늘 어머니의 부엌이 생각난다."
+    },
+    {
+     "text": "어머니는 늘 같은 말을 하셨다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "어머니는 늘 같은 말을 하셨다."
+    },
+    {
+     "text": "지금 생각해 보면 그 말은 명절의 무거운 짐을 내려 주는 말이었던 것 같다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "지금 생각해 보면 그 말은 명절의 무거운 짐을 내려 주는 말이었던 것 같다."
+    },
+    {
+     "text": "그래, 이제 내가 옆에서 쉬어도 되겠다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "그래, 이제 내가 옆에서 쉬어도 되겠다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/052_key_slow_seollal-jeonnal-eomeoniui-bueok.mp3",
+   "audio_bytes": 112076,
+   "audio_seconds": 27.91
+  },
+  {
+   "track_no": 53,
+   "id": "story-053",
+   "kind": "story",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story14",
+   "group_label": "Story 14 · 말 한마디 — 4 tracks",
+   "hangul": "말 한마디",
+   "romanization": "mal hanmadi",
+   "pronunciation": "말 한마디",
+   "pron_roman": "mal han-ma-di",
+   "display": "mal hanmadi",
+   "sound_changed": false,
+   "meaning_en": "Story 14 · One Sentence — full text (natural speed)",
+   "detail_en": "full text · 91 words · natural +0%",
+   "segments": [
+    {
+     "text": "친구와 크게 다툰 것은 아주 사소한 일 때문이었다. 약속 시간에 늦게 도착한 친구를 보고, 나는 기다린 시간만큼 화가 나서 짜증을 냈다. 친구는 미안하다고 한 번 말했지만, 나는 끝까지 들으려고 하지 않았다. 그날 이후로 일주일 동안 연락하지 않았다. 먼저 연락하기가 겁이 났다. 내가 너무 심하게 말한 것 같아서였기도 하고, 괜히 무안해질까 봐서였기도 했다. 결국 내가 먼저 문자를 보냈다. \"그날 내가 말을 세게 한 것 같아. 미안해.\" 답장은 오 분 만에 왔다. \"나도 미안해. 다음에는 내가 먼저 연락할게.\" 그 짧은 문장을 보고 나서야 알았다. 사과는 거창한 말이 아니었다. 먼저 다가가는 한 마디면 충분했다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "친구와 크게 다툰 것은 아주 사소한 일 때문이었다. 약속 시간에 늦게 도착한 친구를 보고, 나는 기다린 시간만큼 화가 나서 짜증을 냈다. 친구는 미안하다고 한 번 말했지만, 나는 끝까지 들으려고 하지 않았다. 그날 이후로 일주일 동안 연락하지 않았다. 먼저 연락하기가 겁이 났다. 내가 너무 심하게 말한 것 같아서였기도 하고, 괜히 무안해질까 봐서였기도 했다. 결국 내가 먼저 문자를 보냈다. \"그날 내가 말을 세게 한 것 같아. 미안해.\" 답장은 오 분 만에 왔다. \"나도 미안해. 다음에는 내가 먼저 연락할게.\" 그 짧은 문장을 보고 나서야 알았다. 사과는 거창한 말이 아니었다. 먼저 다가가는 한 마디면 충분했다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/053_story_mal-hanmadi.mp3",
+   "audio_bytes": 324000,
+   "audio_seconds": 54.0
+  },
+  {
+   "track_no": 54,
+   "id": "story_slow-054",
+   "kind": "story_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story14",
+   "group_label": "Story 14 · 말 한마디 — 4 tracks",
+   "hangul": "말 한마디",
+   "romanization": "mal hanmadi",
+   "pronunciation": "말 한마디",
+   "pron_roman": "mal han-ma-di",
+   "display": "mal hanmadi",
+   "sound_changed": false,
+   "meaning_en": "Story 14 · One Sentence — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "친구와 크게 다툰 것은 아주 사소한 일 때문이었다. 약속 시간에 늦게 도착한 친구를 보고, 나는 기다린 시간만큼 화가 나서 짜증을 냈다. 친구는 미안하다고 한 번 말했지만, 나는 끝까지 들으려고 하지 않았다. 그날 이후로 일주일 동안 연락하지 않았다. 먼저 연락하기가 겁이 났다. 내가 너무 심하게 말한 것 같아서였기도 하고, 괜히 무안해질까 봐서였기도 했다. 결국 내가 먼저 문자를 보냈다. \"그날 내가 말을 세게 한 것 같아. 미안해.\" 답장은 오 분 만에 왔다. \"나도 미안해. 다음에는 내가 먼저 연락할게.\" 그 짧은 문장을 보고 나서야 알았다. 사과는 거창한 말이 아니었다. 먼저 다가가는 한 마디면 충분했다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "친구와 크게 다툰 것은 아주 사소한 일 때문이었다. 약속 시간에 늦게 도착한 친구를 보고, 나는 기다린 시간만큼 화가 나서 짜증을 냈다. 친구는 미안하다고 한 번 말했지만, 나는 끝까지 들으려고 하지 않았다. 그날 이후로 일주일 동안 연락하지 않았다. 먼저 연락하기가 겁이 났다. 내가 너무 심하게 말한 것 같아서였기도 하고, 괜히 무안해질까 봐서였기도 했다. 결국 내가 먼저 문자를 보냈다. \"그날 내가 말을 세게 한 것 같아. 미안해.\" 답장은 오 분 만에 왔다. \"나도 미안해. 다음에는 내가 먼저 연락할게.\" 그 짧은 문장을 보고 나서야 알았다. 사과는 거창한 말이 아니었다. 먼저 다가가는 한 마디면 충분했다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/054_story_slow_mal-hanmadi.mp3",
+   "audio_bytes": 450144,
+   "audio_seconds": 75.02
+  },
+  {
+   "track_no": 55,
+   "id": "key-055",
+   "kind": "key",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story14",
+   "group_label": "Story 14 · 말 한마디 — 4 tracks",
+   "hangul": "말 한마디",
+   "romanization": "mal hanmadi",
+   "pronunciation": "말 한마디",
+   "pron_roman": "mal han-ma-di",
+   "display": "mal hanmadi",
+   "sound_changed": false,
+   "meaning_en": "Story 14 · One Sentence — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "약속 시간에 늦게 도착한 친구를 보고, 나는 기다린 시간만큼 화가 나서 짜증을 냈다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "약속 시간에 늦게 도착한 친구를 보고, 나는 기다린 시간만큼 화가 나서 짜증을 냈다."
+    },
+    {
+     "text": "먼저 연락하기가 겁이 났다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "먼저 연락하기가 겁이 났다."
+    },
+    {
+     "text": "그 짧은 문장을 보고 나서야 알았다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "그 짧은 문장을 보고 나서야 알았다."
+    },
+    {
+     "text": "사과는 거창한 말이 아니었다. 먼저 다가가는 한 마디면 충분했다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "사과는 거창한 말이 아니었다. 먼저 다가가는 한 마디면 충분했다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/055_key_mal-hanmadi.mp3",
+   "audio_bytes": 93068,
+   "audio_seconds": 23.16
+  },
+  {
+   "track_no": 56,
+   "id": "key_slow-056",
+   "kind": "key_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story14",
+   "group_label": "Story 14 · 말 한마디 — 4 tracks",
+   "hangul": "말 한마디",
+   "romanization": "mal hanmadi",
+   "pronunciation": "말 한마디",
+   "pron_roman": "mal han-ma-di",
+   "display": "mal hanmadi",
+   "sound_changed": false,
+   "meaning_en": "Story 14 · One Sentence — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "약속 시간에 늦게 도착한 친구를 보고, 나는 기다린 시간만큼 화가 나서 짜증을 냈다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "약속 시간에 늦게 도착한 친구를 보고, 나는 기다린 시간만큼 화가 나서 짜증을 냈다."
+    },
+    {
+     "text": "먼저 연락하기가 겁이 났다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "먼저 연락하기가 겁이 났다."
+    },
+    {
+     "text": "그 짧은 문장을 보고 나서야 알았다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "그 짧은 문장을 보고 나서야 알았다."
+    },
+    {
+     "text": "사과는 거창한 말이 아니었다. 먼저 다가가는 한 마디면 충분했다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "사과는 거창한 말이 아니었다. 먼저 다가가는 한 마디면 충분했다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/056_key_slow_mal-hanmadi.mp3",
+   "audio_bytes": 124844,
+   "audio_seconds": 31.1
+  },
+  {
+   "track_no": 57,
+   "id": "story-057",
+   "kind": "story",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story15",
+   "group_label": "Story 15 · 혼자 보내는 주말 — 4 tracks",
+   "hangul": "혼자 보내는 주말",
+   "romanization": "honja bonaeneun jumal",
+   "pronunciation": "혼자 보내는 주말",
+   "pron_roman": "hon-ja bo-nae-neun ju-mal",
+   "display": "honja bonaeneun jumal",
+   "sound_changed": false,
+   "meaning_en": "Story 15 · A Weekend Alone — full text (natural speed)",
+   "detail_en": "full text · 109 words · natural +0%",
+   "segments": [
+    {
+     "text": "주말에 약속이 없는 날이면, 나는 일부러 아무것도 정하지 않는다. 정해 둔 일이 없어야 쉬는 것 같아서다. 아침에 늦게 일어나 커피를 천천히 마시고, 창문을 열어 두고 바람을 맞는다. 혼자 보내는 주말이 처음에는 외로웠다. 밖에 나가면 사람들이 짝을 지어 걷는 것 같아서 괜히 기분이 가라앉기도 했다. 그런데 몇 번 지나고 나니 혼자인 시간이 아깝지 않게 되었다. 혼자서도 할 수 있는 일이 늘었다. 도서관에 가서 책을 한 권 빌리고, 집에 와서 저녁을 천천히 해 먹는다. 오후에는 동네를 한 바퀴 걷고, 돌아와서 낮잠을 잔다. 아무도 눈치를 보지 않아도 되는 하루는 생각보다 넉넉했다. 물론 사람을 만나는 주말도 좋다. 하지만 나는 이제 안다. 혼자 잘 쉬는 사람이 다른 사람과 있을 때도 더 잘 웃는다는 것을.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "주말에 약속이 없는 날이면, 나는 일부러 아무것도 정하지 않는다. 정해 둔 일이 없어야 쉬는 것 같아서다. 아침에 늦게 일어나 커피를 천천히 마시고, 창문을 열어 두고 바람을 맞는다. 혼자 보내는 주말이 처음에는 외로웠다. 밖에 나가면 사람들이 짝을 지어 걷는 것 같아서 괜히 기분이 가라앉기도 했다. 그런데 몇 번 지나고 나니 혼자인 시간이 아깝지 않게 되었다. 혼자서도 할 수 있는 일이 늘었다. 도서관에 가서 책을 한 권 빌리고, 집에 와서 저녁을 천천히 해 먹는다. 오후에는 동네를 한 바퀴 걷고, 돌아와서 낮잠을 잔다. 아무도 눈치를 보지 않아도 되는 하루는 생각보다 넉넉했다. 물론 사람을 만나는 주말도 좋다. 하지만 나는 이제 안다. 혼자 잘 쉬는 사람이 다른 사람과 있을 때도 더 잘 웃는다는 것을."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/057_story_honja-bonaeneun-jumal.mp3",
+   "audio_bytes": 359280,
+   "audio_seconds": 59.88
+  },
+  {
+   "track_no": 58,
+   "id": "story_slow-058",
+   "kind": "story_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story15",
+   "group_label": "Story 15 · 혼자 보내는 주말 — 4 tracks",
+   "hangul": "혼자 보내는 주말",
+   "romanization": "honja bonaeneun jumal",
+   "pronunciation": "혼자 보내는 주말",
+   "pron_roman": "hon-ja bo-nae-neun ju-mal",
+   "display": "honja bonaeneun jumal",
+   "sound_changed": false,
+   "meaning_en": "Story 15 · A Weekend Alone — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "주말에 약속이 없는 날이면, 나는 일부러 아무것도 정하지 않는다. 정해 둔 일이 없어야 쉬는 것 같아서다. 아침에 늦게 일어나 커피를 천천히 마시고, 창문을 열어 두고 바람을 맞는다. 혼자 보내는 주말이 처음에는 외로웠다. 밖에 나가면 사람들이 짝을 지어 걷는 것 같아서 괜히 기분이 가라앉기도 했다. 그런데 몇 번 지나고 나니 혼자인 시간이 아깝지 않게 되었다. 혼자서도 할 수 있는 일이 늘었다. 도서관에 가서 책을 한 권 빌리고, 집에 와서 저녁을 천천히 해 먹는다. 오후에는 동네를 한 바퀴 걷고, 돌아와서 낮잠을 잔다. 아무도 눈치를 보지 않아도 되는 하루는 생각보다 넉넉했다. 물론 사람을 만나는 주말도 좋다. 하지만 나는 이제 안다. 혼자 잘 쉬는 사람이 다른 사람과 있을 때도 더 잘 웃는다는 것을.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "주말에 약속이 없는 날이면, 나는 일부러 아무것도 정하지 않는다. 정해 둔 일이 없어야 쉬는 것 같아서다. 아침에 늦게 일어나 커피를 천천히 마시고, 창문을 열어 두고 바람을 맞는다. 혼자 보내는 주말이 처음에는 외로웠다. 밖에 나가면 사람들이 짝을 지어 걷는 것 같아서 괜히 기분이 가라앉기도 했다. 그런데 몇 번 지나고 나니 혼자인 시간이 아깝지 않게 되었다. 혼자서도 할 수 있는 일이 늘었다. 도서관에 가서 책을 한 권 빌리고, 집에 와서 저녁을 천천히 해 먹는다. 오후에는 동네를 한 바퀴 걷고, 돌아와서 낮잠을 잔다. 아무도 눈치를 보지 않아도 되는 하루는 생각보다 넉넉했다. 물론 사람을 만나는 주말도 좋다. 하지만 나는 이제 안다. 혼자 잘 쉬는 사람이 다른 사람과 있을 때도 더 잘 웃는다는 것을."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/058_story_slow_honja-bonaeneun-jumal.mp3",
+   "audio_bytes": 499248,
+   "audio_seconds": 83.21
+  },
+  {
+   "track_no": 59,
+   "id": "key-059",
+   "kind": "key",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story15",
+   "group_label": "Story 15 · 혼자 보내는 주말 — 4 tracks",
+   "hangul": "혼자 보내는 주말",
+   "romanization": "honja bonaeneun jumal",
+   "pronunciation": "혼자 보내는 주말",
+   "pron_roman": "hon-ja bo-nae-neun ju-mal",
+   "display": "honja bonaeneun jumal",
+   "sound_changed": false,
+   "meaning_en": "Story 15 · A Weekend Alone — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "주말에 약속이 없는 날이면, 나는 일부러 아무것도 정하지 않는다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "주말에 약속이 없는 날이면, 나는 일부러 아무것도 정하지 않는다."
+    },
+    {
+     "text": "혼자 보내는 주말이 처음에는 외로웠다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "혼자 보내는 주말이 처음에는 외로웠다."
+    },
+    {
+     "text": "몇 번 지나고 나니 혼자인 시간이 아깝지 않게 되었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "몇 번 지나고 나니 혼자인 시간이 아깝지 않게 되었다."
+    },
+    {
+     "text": "혼자 잘 쉬는 사람이 다른 사람과 있을 때도 더 잘 웃는다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "혼자 잘 쉬는 사람이 다른 사람과 있을 때도 더 잘 웃는다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/059_key_honja-bonaeneun-jumal.mp3",
+   "audio_bytes": 88844,
+   "audio_seconds": 22.1
+  },
+  {
+   "track_no": 60,
+   "id": "key_slow-060",
+   "kind": "key_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story15",
+   "group_label": "Story 15 · 혼자 보내는 주말 — 4 tracks",
+   "hangul": "혼자 보내는 주말",
+   "romanization": "honja bonaeneun jumal",
+   "pronunciation": "혼자 보내는 주말",
+   "pron_roman": "hon-ja bo-nae-neun ju-mal",
+   "display": "honja bonaeneun jumal",
+   "sound_changed": false,
+   "meaning_en": "Story 15 · A Weekend Alone — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "주말에 약속이 없는 날이면, 나는 일부러 아무것도 정하지 않는다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "주말에 약속이 없는 날이면, 나는 일부러 아무것도 정하지 않는다."
+    },
+    {
+     "text": "혼자 보내는 주말이 처음에는 외로웠다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "혼자 보내는 주말이 처음에는 외로웠다."
+    },
+    {
+     "text": "몇 번 지나고 나니 혼자인 시간이 아깝지 않게 되었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "몇 번 지나고 나니 혼자인 시간이 아깝지 않게 되었다."
+    },
+    {
+     "text": "혼자 잘 쉬는 사람이 다른 사람과 있을 때도 더 잘 웃는다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "혼자 잘 쉬는 사람이 다른 사람과 있을 때도 더 잘 웃는다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/060_key_slow_honja-bonaeneun-jumal.mp3",
+   "audio_bytes": 119276,
+   "audio_seconds": 29.71
+  },
+  {
+   "track_no": 61,
+   "id": "story-061",
+   "kind": "story",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story16",
+   "group_label": "Story 16 · 십 년 쓴 전기밥솥 — 4 tracks",
+   "hangul": "십 년 쓴 전기밥솥",
+   "romanization": "sip nyeon sseun jeongibapsot",
+   "pronunciation": "십 년 쓴 전기밥쏟",
+   "pron_roman": "sip nyeon sseun jeon-gi-bap-ssot",
+   "display": "sip nyeon sseun jeongibapsot [sip nyeon sseun jeon-gi-bap-ssot]",
+   "sound_changed": true,
+   "meaning_en": "Story 16 · The Rice Cooker I've Used for Ten Years — full text (natural speed)",
+   "detail_en": "full text · 105 words · natural +0%",
+   "segments": [
+    {
+     "text": "집에 십 년 넘게 쓴 전기밥솥이 있다. 결혼할 때 산 것이라 이제 색도 변하고, 밥이 가끔 설익기도 한다. 아내는 새것을 사자고 하지만, 나는 아직 쓸 만하다며 미루고 있다. 사실 아끼는 이유는 따로 있다. 이 밥솥은 우리가 가장 힘들었던 시절을 함께 보냈다. 이사를 다섯 번 했고, 아이가 태어났을 때도, 내가 일을 그만두었을 때도 부엌 한쪽에 늘 있었다. 물건은 오래 쓰면 사람처럼 정이 든다. 작은 소리가 나도 그냥 넘어가고, 고장이 나면 고쳐서 다시 쓴다. 고칠 수 있는 동안은 고쳐 쓰자는 것이 내 생각이다. 그런데 어제, 밥솥이 또 설익은 밥을 지었다. 아내가 아무 말 없이 나를 보았다. 나는 한참 말이 없다가, 조용히 대답했다. \"이번 주말에 같이 사러 가자.\"",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "집에 십 년 넘게 쓴 전기밥솥이 있다. 결혼할 때 산 것이라 이제 색도 변하고, 밥이 가끔 설익기도 한다. 아내는 새것을 사자고 하지만, 나는 아직 쓸 만하다며 미루고 있다. 사실 아끼는 이유는 따로 있다. 이 밥솥은 우리가 가장 힘들었던 시절을 함께 보냈다. 이사를 다섯 번 했고, 아이가 태어났을 때도, 내가 일을 그만두었을 때도 부엌 한쪽에 늘 있었다. 물건은 오래 쓰면 사람처럼 정이 든다. 작은 소리가 나도 그냥 넘어가고, 고장이 나면 고쳐서 다시 쓴다. 고칠 수 있는 동안은 고쳐 쓰자는 것이 내 생각이다. 그런데 어제, 밥솥이 또 설익은 밥을 지었다. 아내가 아무 말 없이 나를 보았다. 나는 한참 말이 없다가, 조용히 대답했다. \"이번 주말에 같이 사러 가자.\""
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/061_story_sip-nyeon-sseun-jeongibapsot.mp3",
+   "audio_bytes": 350928,
+   "audio_seconds": 58.49
+  },
+  {
+   "track_no": 62,
+   "id": "story_slow-062",
+   "kind": "story_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story16",
+   "group_label": "Story 16 · 십 년 쓴 전기밥솥 — 4 tracks",
+   "hangul": "십 년 쓴 전기밥솥",
+   "romanization": "sip nyeon sseun jeongibapsot",
+   "pronunciation": "십 년 쓴 전기밥쏟",
+   "pron_roman": "sip nyeon sseun jeon-gi-bap-ssot",
+   "display": "sip nyeon sseun jeongibapsot [sip nyeon sseun jeon-gi-bap-ssot]",
+   "sound_changed": true,
+   "meaning_en": "Story 16 · The Rice Cooker I've Used for Ten Years — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "집에 십 년 넘게 쓴 전기밥솥이 있다. 결혼할 때 산 것이라 이제 색도 변하고, 밥이 가끔 설익기도 한다. 아내는 새것을 사자고 하지만, 나는 아직 쓸 만하다며 미루고 있다. 사실 아끼는 이유는 따로 있다. 이 밥솥은 우리가 가장 힘들었던 시절을 함께 보냈다. 이사를 다섯 번 했고, 아이가 태어났을 때도, 내가 일을 그만두었을 때도 부엌 한쪽에 늘 있었다. 물건은 오래 쓰면 사람처럼 정이 든다. 작은 소리가 나도 그냥 넘어가고, 고장이 나면 고쳐서 다시 쓴다. 고칠 수 있는 동안은 고쳐 쓰자는 것이 내 생각이다. 그런데 어제, 밥솥이 또 설익은 밥을 지었다. 아내가 아무 말 없이 나를 보았다. 나는 한참 말이 없다가, 조용히 대답했다. \"이번 주말에 같이 사러 가자.\"",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "집에 십 년 넘게 쓴 전기밥솥이 있다. 결혼할 때 산 것이라 이제 색도 변하고, 밥이 가끔 설익기도 한다. 아내는 새것을 사자고 하지만, 나는 아직 쓸 만하다며 미루고 있다. 사실 아끼는 이유는 따로 있다. 이 밥솥은 우리가 가장 힘들었던 시절을 함께 보냈다. 이사를 다섯 번 했고, 아이가 태어났을 때도, 내가 일을 그만두었을 때도 부엌 한쪽에 늘 있었다. 물건은 오래 쓰면 사람처럼 정이 든다. 작은 소리가 나도 그냥 넘어가고, 고장이 나면 고쳐서 다시 쓴다. 고칠 수 있는 동안은 고쳐 쓰자는 것이 내 생각이다. 그런데 어제, 밥솥이 또 설익은 밥을 지었다. 아내가 아무 말 없이 나를 보았다. 나는 한참 말이 없다가, 조용히 대답했다. \"이번 주말에 같이 사러 가자.\""
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/062_story_slow_sip-nyeon-sseun-jeongibapsot.mp3",
+   "audio_bytes": 487584,
+   "audio_seconds": 81.26
+  },
+  {
+   "track_no": 63,
+   "id": "key-063",
+   "kind": "key",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story16",
+   "group_label": "Story 16 · 십 년 쓴 전기밥솥 — 4 tracks",
+   "hangul": "십 년 쓴 전기밥솥",
+   "romanization": "sip nyeon sseun jeongibapsot",
+   "pronunciation": "십 년 쓴 전기밥쏟",
+   "pron_roman": "sip nyeon sseun jeon-gi-bap-ssot",
+   "display": "sip nyeon sseun jeongibapsot [sip nyeon sseun jeon-gi-bap-ssot]",
+   "sound_changed": true,
+   "meaning_en": "Story 16 · The Rice Cooker I've Used for Ten Years — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "집에 십 년 넘게 쓴 전기밥솥이 있다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "집에 십 년 넘게 쓴 전기밥솥이 있다."
+    },
+    {
+     "text": "이 밥솥은 우리가 가장 힘들었던 시절을 함께 보냈다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "이 밥솥은 우리가 가장 힘들었던 시절을 함께 보냈다."
+    },
+    {
+     "text": "고칠 수 있는 동안은 고쳐 쓰자는 것이 내 생각이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "고칠 수 있는 동안은 고쳐 쓰자는 것이 내 생각이다."
+    },
+    {
+     "text": "나는 한참 말이 없다가, 조용히 대답했다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "나는 한참 말이 없다가, 조용히 대답했다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/063_key_sip-nyeon-sseun-jeongibapsot.mp3",
+   "audio_bytes": 81548,
+   "audio_seconds": 20.28
+  },
+  {
+   "track_no": 64,
+   "id": "key_slow-064",
+   "kind": "key_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story16",
+   "group_label": "Story 16 · 십 년 쓴 전기밥솥 — 4 tracks",
+   "hangul": "십 년 쓴 전기밥솥",
+   "romanization": "sip nyeon sseun jeongibapsot",
+   "pronunciation": "십 년 쓴 전기밥쏟",
+   "pron_roman": "sip nyeon sseun jeon-gi-bap-ssot",
+   "display": "sip nyeon sseun jeongibapsot [sip nyeon sseun jeon-gi-bap-ssot]",
+   "sound_changed": true,
+   "meaning_en": "Story 16 · The Rice Cooker I've Used for Ten Years — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "집에 십 년 넘게 쓴 전기밥솥이 있다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "집에 십 년 넘게 쓴 전기밥솥이 있다."
+    },
+    {
+     "text": "이 밥솥은 우리가 가장 힘들었던 시절을 함께 보냈다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "이 밥솥은 우리가 가장 힘들었던 시절을 함께 보냈다."
+    },
+    {
+     "text": "고칠 수 있는 동안은 고쳐 쓰자는 것이 내 생각이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "고칠 수 있는 동안은 고쳐 쓰자는 것이 내 생각이다."
+    },
+    {
+     "text": "나는 한참 말이 없다가, 조용히 대답했다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "나는 한참 말이 없다가, 조용히 대답했다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/064_key_slow_sip-nyeon-sseun-jeongibapsot.mp3",
+   "audio_bytes": 108812,
+   "audio_seconds": 27.1
+  },
+  {
+   "track_no": 65,
+   "id": "story-065",
+   "kind": "story",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story17",
+   "group_label": "Story 17 · 비 오는 날의 버스 — 4 tracks",
+   "hangul": "비 오는 날의 버스",
+   "romanization": "bi oneun narui beoseu",
+   "pronunciation": "비 오는 나릐 버스",
+   "pron_roman": "bi o-neun na-rui beo-seu",
+   "display": "bi oneun narui beoseu [bi o-neun na-rui beo-seu]",
+   "sound_changed": true,
+   "meaning_en": "Story 17 · The Bus on a Rainy Day — full text (natural speed)",
+   "detail_en": "full text · 96 words · natural +0%",
+   "segments": [
+    {
+     "text": "비가 오는 날이면 나는 조금 일찍 집을 나선다. 평소에는 걷던 길도 비가 오면 버스를 타야 하는데, 비 오는 날의 버스는 유난히 붐빈다. 창문에는 빗방울이 계속 맺히고, 그 너머로 가게 불빛이 번져 보인다. 사람들은 젖은 우산을 발밑에 세워 두고, 아무도 말을 걸지 않는다. 그런데 그 고요가 이상하게 편안하다. 예전에 비 오는 날, 우산을 두고 나온 적이 있다. 버스에서 내리자마자 비를 맞아야 했는데, 뒤에 서 있던 아주머니가 우산을 절반만 내밀어 주셨다. \"한 정거장이면 같이 가요.\" 나는 그 말을 십 년이 지난 지금도 기억한다. 비는 사람들 사이의 거리를 좁히기도 한다. 같이 비를 피하는 동안 낯선 사람도 잠깐은 이웃이 된다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "비가 오는 날이면 나는 조금 일찍 집을 나선다. 평소에는 걷던 길도 비가 오면 버스를 타야 하는데, 비 오는 날의 버스는 유난히 붐빈다. 창문에는 빗방울이 계속 맺히고, 그 너머로 가게 불빛이 번져 보인다. 사람들은 젖은 우산을 발밑에 세워 두고, 아무도 말을 걸지 않는다. 그런데 그 고요가 이상하게 편안하다. 예전에 비 오는 날, 우산을 두고 나온 적이 있다. 버스에서 내리자마자 비를 맞아야 했는데, 뒤에 서 있던 아주머니가 우산을 절반만 내밀어 주셨다. \"한 정거장이면 같이 가요.\" 나는 그 말을 십 년이 지난 지금도 기억한다. 비는 사람들 사이의 거리를 좁히기도 한다. 같이 비를 피하는 동안 낯선 사람도 잠깐은 이웃이 된다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/065_story_bi-oneun-narui-beoseu.mp3",
+   "audio_bytes": 313488,
+   "audio_seconds": 52.25
+  },
+  {
+   "track_no": 66,
+   "id": "story_slow-066",
+   "kind": "story_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story17",
+   "group_label": "Story 17 · 비 오는 날의 버스 — 4 tracks",
+   "hangul": "비 오는 날의 버스",
+   "romanization": "bi oneun narui beoseu",
+   "pronunciation": "비 오는 나릐 버스",
+   "pron_roman": "bi o-neun na-rui beo-seu",
+   "display": "bi oneun narui beoseu [bi o-neun na-rui beo-seu]",
+   "sound_changed": true,
+   "meaning_en": "Story 17 · The Bus on a Rainy Day — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "비가 오는 날이면 나는 조금 일찍 집을 나선다. 평소에는 걷던 길도 비가 오면 버스를 타야 하는데, 비 오는 날의 버스는 유난히 붐빈다. 창문에는 빗방울이 계속 맺히고, 그 너머로 가게 불빛이 번져 보인다. 사람들은 젖은 우산을 발밑에 세워 두고, 아무도 말을 걸지 않는다. 그런데 그 고요가 이상하게 편안하다. 예전에 비 오는 날, 우산을 두고 나온 적이 있다. 버스에서 내리자마자 비를 맞아야 했는데, 뒤에 서 있던 아주머니가 우산을 절반만 내밀어 주셨다. \"한 정거장이면 같이 가요.\" 나는 그 말을 십 년이 지난 지금도 기억한다. 비는 사람들 사이의 거리를 좁히기도 한다. 같이 비를 피하는 동안 낯선 사람도 잠깐은 이웃이 된다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "비가 오는 날이면 나는 조금 일찍 집을 나선다. 평소에는 걷던 길도 비가 오면 버스를 타야 하는데, 비 오는 날의 버스는 유난히 붐빈다. 창문에는 빗방울이 계속 맺히고, 그 너머로 가게 불빛이 번져 보인다. 사람들은 젖은 우산을 발밑에 세워 두고, 아무도 말을 걸지 않는다. 그런데 그 고요가 이상하게 편안하다. 예전에 비 오는 날, 우산을 두고 나온 적이 있다. 버스에서 내리자마자 비를 맞아야 했는데, 뒤에 서 있던 아주머니가 우산을 절반만 내밀어 주셨다. \"한 정거장이면 같이 가요.\" 나는 그 말을 십 년이 지난 지금도 기억한다. 비는 사람들 사이의 거리를 좁히기도 한다. 같이 비를 피하는 동안 낯선 사람도 잠깐은 이웃이 된다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/066_story_slow_bi-oneun-narui-beoseu.mp3",
+   "audio_bytes": 435456,
+   "audio_seconds": 72.58
+  },
+  {
+   "track_no": 67,
+   "id": "key-067",
+   "kind": "key",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story17",
+   "group_label": "Story 17 · 비 오는 날의 버스 — 4 tracks",
+   "hangul": "비 오는 날의 버스",
+   "romanization": "bi oneun narui beoseu",
+   "pronunciation": "비 오는 나릐 버스",
+   "pron_roman": "bi o-neun na-rui beo-seu",
+   "display": "bi oneun narui beoseu [bi o-neun na-rui beo-seu]",
+   "sound_changed": true,
+   "meaning_en": "Story 17 · The Bus on a Rainy Day — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "비 오는 날의 버스는 유난히 붐빈다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "비 오는 날의 버스는 유난히 붐빈다."
+    },
+    {
+     "text": "사람들은 젖은 우산을 발밑에 세워 두고, 아무도 말을 걸지 않는다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "사람들은 젖은 우산을 발밑에 세워 두고, 아무도 말을 걸지 않는다."
+    },
+    {
+     "text": "뒤에 서 있던 아주머니가 우산을 절반만 내밀어 주셨다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "뒤에 서 있던 아주머니가 우산을 절반만 내밀어 주셨다."
+    },
+    {
+     "text": "같이 비를 피하는 동안 낯선 사람도 잠깐은 이웃이 된다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "같이 비를 피하는 동안 낯선 사람도 잠깐은 이웃이 된다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/067_key_bi-oneun-narui-beoseu.mp3",
+   "audio_bytes": 88172,
+   "audio_seconds": 21.94
+  },
+  {
+   "track_no": 68,
+   "id": "key_slow-068",
+   "kind": "key_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story17",
+   "group_label": "Story 17 · 비 오는 날의 버스 — 4 tracks",
+   "hangul": "비 오는 날의 버스",
+   "romanization": "bi oneun narui beoseu",
+   "pronunciation": "비 오는 나릐 버스",
+   "pron_roman": "bi o-neun na-rui beo-seu",
+   "display": "bi oneun narui beoseu [bi o-neun na-rui beo-seu]",
+   "sound_changed": true,
+   "meaning_en": "Story 17 · The Bus on a Rainy Day — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "비 오는 날의 버스는 유난히 붐빈다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "비 오는 날의 버스는 유난히 붐빈다."
+    },
+    {
+     "text": "사람들은 젖은 우산을 발밑에 세워 두고, 아무도 말을 걸지 않는다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "사람들은 젖은 우산을 발밑에 세워 두고, 아무도 말을 걸지 않는다."
+    },
+    {
+     "text": "뒤에 서 있던 아주머니가 우산을 절반만 내밀어 주셨다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "뒤에 서 있던 아주머니가 우산을 절반만 내밀어 주셨다."
+    },
+    {
+     "text": "같이 비를 피하는 동안 낯선 사람도 잠깐은 이웃이 된다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "같이 비를 피하는 동안 낯선 사람도 잠깐은 이웃이 된다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/068_key_slow_bi-oneun-narui-beoseu.mp3",
+   "audio_bytes": 118220,
+   "audio_seconds": 29.45
+  },
+  {
+   "track_no": 69,
+   "id": "story-069",
+   "kind": "story",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story18",
+   "group_label": "Story 18 · 인사팀에서 배운 것 — 4 tracks",
+   "hangul": "인사팀에서 배운 것",
+   "romanization": "insatimeseo baeun geot",
+   "pronunciation": "인사티메서 배운 걷",
+   "pron_roman": "in-sa-ti-me-seo bae-un geot",
+   "display": "insatimeseo baeun geot [in-sa-ti-me-seo bae-un geot]",
+   "sound_changed": true,
+   "meaning_en": "Story 18 · What I Learned in the HR Team — full text (natural speed)",
+   "detail_en": "full text · 103 words · natural +0%",
+   "segments": [
+    {
+     "text": "오래전에 인사팀에서 일한 적이 있다. 그때는 서류와 면담이 전부인 줄 알았다. 그런데 팀장님은 첫날부터 \"사람을 먼저 보라\"고 하셨다. 어느 날, 오랜 병치레 끝에 복직한 동료가 있었다. 서류상으로는 문제가 없었지만, 그는 사람들 앞에 서면 말을 잇지 못했다. 팀장님은 그를 바로 현장에 보내지 않고, 한 달 동안 다른 사람의 일을 옆에서 배우게 했다. 그 결정에 불만을 가진 사람도 있었다. \"일이 밀려 있는데 왜 저렇게 하느냐\"는 말이 나왔다. 팀장님은 조용히 한마디만 하셨다. \"급한 일은 우리가 할 수 있어요. 그 사람이 다시 서는 데는 시간이 걸려요.\" 그 뒤로 나는 서류를 보기 전에 사람의 사정을 먼저 생각하려고 노력한다. 그 한 달이 그 동료에게 어떤 시간이었는지, 지금도 가끔 생각한다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "오래전에 인사팀에서 일한 적이 있다. 그때는 서류와 면담이 전부인 줄 알았다. 그런데 팀장님은 첫날부터 \"사람을 먼저 보라\"고 하셨다. 어느 날, 오랜 병치레 끝에 복직한 동료가 있었다. 서류상으로는 문제가 없었지만, 그는 사람들 앞에 서면 말을 잇지 못했다. 팀장님은 그를 바로 현장에 보내지 않고, 한 달 동안 다른 사람의 일을 옆에서 배우게 했다. 그 결정에 불만을 가진 사람도 있었다. \"일이 밀려 있는데 왜 저렇게 하느냐\"는 말이 나왔다. 팀장님은 조용히 한마디만 하셨다. \"급한 일은 우리가 할 수 있어요. 그 사람이 다시 서는 데는 시간이 걸려요.\" 그 뒤로 나는 서류를 보기 전에 사람의 사정을 먼저 생각하려고 노력한다. 그 한 달이 그 동료에게 어떤 시간이었는지, 지금도 가끔 생각한다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/069_story_insatimeseo-baeun-geot.mp3",
+   "audio_bytes": 344160,
+   "audio_seconds": 57.36
+  },
+  {
+   "track_no": 70,
+   "id": "story_slow-070",
+   "kind": "story_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story18",
+   "group_label": "Story 18 · 인사팀에서 배운 것 — 4 tracks",
+   "hangul": "인사팀에서 배운 것",
+   "romanization": "insatimeseo baeun geot",
+   "pronunciation": "인사티메서 배운 걷",
+   "pron_roman": "in-sa-ti-me-seo bae-un geot",
+   "display": "insatimeseo baeun geot [in-sa-ti-me-seo bae-un geot]",
+   "sound_changed": true,
+   "meaning_en": "Story 18 · What I Learned in the HR Team — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "오래전에 인사팀에서 일한 적이 있다. 그때는 서류와 면담이 전부인 줄 알았다. 그런데 팀장님은 첫날부터 \"사람을 먼저 보라\"고 하셨다. 어느 날, 오랜 병치레 끝에 복직한 동료가 있었다. 서류상으로는 문제가 없었지만, 그는 사람들 앞에 서면 말을 잇지 못했다. 팀장님은 그를 바로 현장에 보내지 않고, 한 달 동안 다른 사람의 일을 옆에서 배우게 했다. 그 결정에 불만을 가진 사람도 있었다. \"일이 밀려 있는데 왜 저렇게 하느냐\"는 말이 나왔다. 팀장님은 조용히 한마디만 하셨다. \"급한 일은 우리가 할 수 있어요. 그 사람이 다시 서는 데는 시간이 걸려요.\" 그 뒤로 나는 서류를 보기 전에 사람의 사정을 먼저 생각하려고 노력한다. 그 한 달이 그 동료에게 어떤 시간이었는지, 지금도 가끔 생각한다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "오래전에 인사팀에서 일한 적이 있다. 그때는 서류와 면담이 전부인 줄 알았다. 그런데 팀장님은 첫날부터 \"사람을 먼저 보라\"고 하셨다. 어느 날, 오랜 병치레 끝에 복직한 동료가 있었다. 서류상으로는 문제가 없었지만, 그는 사람들 앞에 서면 말을 잇지 못했다. 팀장님은 그를 바로 현장에 보내지 않고, 한 달 동안 다른 사람의 일을 옆에서 배우게 했다. 그 결정에 불만을 가진 사람도 있었다. \"일이 밀려 있는데 왜 저렇게 하느냐\"는 말이 나왔다. 팀장님은 조용히 한마디만 하셨다. \"급한 일은 우리가 할 수 있어요. 그 사람이 다시 서는 데는 시간이 걸려요.\" 그 뒤로 나는 서류를 보기 전에 사람의 사정을 먼저 생각하려고 노력한다. 그 한 달이 그 동료에게 어떤 시간이었는지, 지금도 가끔 생각한다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/070_story_slow_insatimeseo-baeun-geot.mp3",
+   "audio_bytes": 478080,
+   "audio_seconds": 79.68
+  },
+  {
+   "track_no": 71,
+   "id": "key-071",
+   "kind": "key",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story18",
+   "group_label": "Story 18 · 인사팀에서 배운 것 — 4 tracks",
+   "hangul": "인사팀에서 배운 것",
+   "romanization": "insatimeseo baeun geot",
+   "pronunciation": "인사티메서 배운 걷",
+   "pron_roman": "in-sa-ti-me-seo bae-un geot",
+   "display": "insatimeseo baeun geot [in-sa-ti-me-seo bae-un geot]",
+   "sound_changed": true,
+   "meaning_en": "Story 18 · What I Learned in the HR Team — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "팀장님은 첫날부터 '사람을 먼저 보라'고 하셨다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "팀장님은 첫날부터 '사람을 먼저 보라'고 하셨다."
+    },
+    {
+     "text": "그는 사람들 앞에 서면 말을 잇지 못했다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "그는 사람들 앞에 서면 말을 잇지 못했다."
+    },
+    {
+     "text": "급한 일은 우리가 할 수 있어요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "급한 일은 우리가 할 수 있어요."
+    },
+    {
+     "text": "그 사람이 다시 서는 데는 시간이 걸려요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "그 사람이 다시 서는 데는 시간이 걸려요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/071_key_insatimeseo-baeun-geot.mp3",
+   "audio_bytes": 71948,
+   "audio_seconds": 17.88
+  },
+  {
+   "track_no": 72,
+   "id": "key_slow-072",
+   "kind": "key_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story18",
+   "group_label": "Story 18 · 인사팀에서 배운 것 — 4 tracks",
+   "hangul": "인사팀에서 배운 것",
+   "romanization": "insatimeseo baeun geot",
+   "pronunciation": "인사티메서 배운 걷",
+   "pron_roman": "in-sa-ti-me-seo bae-un geot",
+   "display": "insatimeseo baeun geot [in-sa-ti-me-seo bae-un geot]",
+   "sound_changed": true,
+   "meaning_en": "Story 18 · What I Learned in the HR Team — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "팀장님은 첫날부터 '사람을 먼저 보라'고 하셨다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "팀장님은 첫날부터 '사람을 먼저 보라'고 하셨다."
+    },
+    {
+     "text": "그는 사람들 앞에 서면 말을 잇지 못했다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "그는 사람들 앞에 서면 말을 잇지 못했다."
+    },
+    {
+     "text": "급한 일은 우리가 할 수 있어요.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "급한 일은 우리가 할 수 있어요."
+    },
+    {
+     "text": "그 사람이 다시 서는 데는 시간이 걸려요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "그 사람이 다시 서는 데는 시간이 걸려요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/072_key_slow_insatimeseo-baeun-geot.mp3",
+   "audio_bytes": 95756,
+   "audio_seconds": 23.83
+  },
+  {
+   "track_no": 73,
+   "id": "story-073",
+   "kind": "story",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story19",
+   "group_label": "Story 19 · 물을 너무 자주 주지 마세요 — 4 tracks",
+   "hangul": "물을 너무 자주 주지 마세요",
+   "romanization": "mureul neomu jaju juji maseyo",
+   "pronunciation": "무를 너무 자주 주지 마세요",
+   "pron_roman": "mu-reul neo-mu ja-ju ju-ji ma-se-yo",
+   "display": "mureul neomu jaju juji maseyo [mu-reul neo-mu ja-ju ju-ji ma-se-yo]",
+   "sound_changed": true,
+   "meaning_en": "Story 19 · Don't Water It Too Often — full text (natural speed)",
+   "detail_en": "full text · 105 words · natural +0%",
+   "segments": [
+    {
+     "text": "작년에 작은 화분 하나를 샀다. 잎이 넓고 키가 작아서 책상 위에 두기 좋았다. 처음에는 잘 키우겠다는 마음에 물을 아침저녁으로 주었다. 얼마 지나지 않아 잎이 노랗게 변하기 시작했다. 꽃집 주인에게 물어보니, 물을 너무 자주 주는 것이 문제라고 했다. \"식물은 말을 못 해서요. 흙이 마를 때까지 기다렸다가 한 번에 듬뿍 주세요.\" 나는 그 말을 적어 두고 따라 했다. 두 달쯤 지나자 새 잎이 돋아났다. 가끔 잎끝이 마르기도 했지만, 예전처럼 급하게 마르지는 않았다. 내가 조급해하지 않으니 식물도 자기 속도로 크는 것 같았다. 식물을 키우는 일은 나를 키우는 일과 비슷하다. 사랑한다고 해서 매일 마음껏 부어 주는 것이 늘 좋은 것은 아니었다. 때로는 기다려 주는 것이 가장 좋은 돌봄이 된다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "작년에 작은 화분 하나를 샀다. 잎이 넓고 키가 작아서 책상 위에 두기 좋았다. 처음에는 잘 키우겠다는 마음에 물을 아침저녁으로 주었다. 얼마 지나지 않아 잎이 노랗게 변하기 시작했다. 꽃집 주인에게 물어보니, 물을 너무 자주 주는 것이 문제라고 했다. \"식물은 말을 못 해서요. 흙이 마를 때까지 기다렸다가 한 번에 듬뿍 주세요.\" 나는 그 말을 적어 두고 따라 했다. 두 달쯤 지나자 새 잎이 돋아났다. 가끔 잎끝이 마르기도 했지만, 예전처럼 급하게 마르지는 않았다. 내가 조급해하지 않으니 식물도 자기 속도로 크는 것 같았다. 식물을 키우는 일은 나를 키우는 일과 비슷하다. 사랑한다고 해서 매일 마음껏 부어 주는 것이 늘 좋은 것은 아니었다. 때로는 기다려 주는 것이 가장 좋은 돌봄이 된다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/073_story_mureul-neomu-jaju-juji-maseyo.mp3",
+   "audio_bytes": 353808,
+   "audio_seconds": 58.97
+  },
+  {
+   "track_no": 74,
+   "id": "story_slow-074",
+   "kind": "story_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story19",
+   "group_label": "Story 19 · 물을 너무 자주 주지 마세요 — 4 tracks",
+   "hangul": "물을 너무 자주 주지 마세요",
+   "romanization": "mureul neomu jaju juji maseyo",
+   "pronunciation": "무를 너무 자주 주지 마세요",
+   "pron_roman": "mu-reul neo-mu ja-ju ju-ji ma-se-yo",
+   "display": "mureul neomu jaju juji maseyo [mu-reul neo-mu ja-ju ju-ji ma-se-yo]",
+   "sound_changed": true,
+   "meaning_en": "Story 19 · Don't Water It Too Often — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "작년에 작은 화분 하나를 샀다. 잎이 넓고 키가 작아서 책상 위에 두기 좋았다. 처음에는 잘 키우겠다는 마음에 물을 아침저녁으로 주었다. 얼마 지나지 않아 잎이 노랗게 변하기 시작했다. 꽃집 주인에게 물어보니, 물을 너무 자주 주는 것이 문제라고 했다. \"식물은 말을 못 해서요. 흙이 마를 때까지 기다렸다가 한 번에 듬뿍 주세요.\" 나는 그 말을 적어 두고 따라 했다. 두 달쯤 지나자 새 잎이 돋아났다. 가끔 잎끝이 마르기도 했지만, 예전처럼 급하게 마르지는 않았다. 내가 조급해하지 않으니 식물도 자기 속도로 크는 것 같았다. 식물을 키우는 일은 나를 키우는 일과 비슷하다. 사랑한다고 해서 매일 마음껏 부어 주는 것이 늘 좋은 것은 아니었다. 때로는 기다려 주는 것이 가장 좋은 돌봄이 된다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "작년에 작은 화분 하나를 샀다. 잎이 넓고 키가 작아서 책상 위에 두기 좋았다. 처음에는 잘 키우겠다는 마음에 물을 아침저녁으로 주었다. 얼마 지나지 않아 잎이 노랗게 변하기 시작했다. 꽃집 주인에게 물어보니, 물을 너무 자주 주는 것이 문제라고 했다. \"식물은 말을 못 해서요. 흙이 마를 때까지 기다렸다가 한 번에 듬뿍 주세요.\" 나는 그 말을 적어 두고 따라 했다. 두 달쯤 지나자 새 잎이 돋아났다. 가끔 잎끝이 마르기도 했지만, 예전처럼 급하게 마르지는 않았다. 내가 조급해하지 않으니 식물도 자기 속도로 크는 것 같았다. 식물을 키우는 일은 나를 키우는 일과 비슷하다. 사랑한다고 해서 매일 마음껏 부어 주는 것이 늘 좋은 것은 아니었다. 때로는 기다려 주는 것이 가장 좋은 돌봄이 된다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/074_story_slow_mureul-neomu-jaju-juji-maseyo.mp3",
+   "audio_bytes": 491472,
+   "audio_seconds": 81.91
+  },
+  {
+   "track_no": 75,
+   "id": "key-075",
+   "kind": "key",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story19",
+   "group_label": "Story 19 · 물을 너무 자주 주지 마세요 — 4 tracks",
+   "hangul": "물을 너무 자주 주지 마세요",
+   "romanization": "mureul neomu jaju juji maseyo",
+   "pronunciation": "무를 너무 자주 주지 마세요",
+   "pron_roman": "mu-reul neo-mu ja-ju ju-ji ma-se-yo",
+   "display": "mureul neomu jaju juji maseyo [mu-reul neo-mu ja-ju ju-ji ma-se-yo]",
+   "sound_changed": true,
+   "meaning_en": "Story 19 · Don't Water It Too Often — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "처음에는 잘 키우겠다는 마음에 물을 아침저녁으로 주었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "처음에는 잘 키우겠다는 마음에 물을 아침저녁으로 주었다."
+    },
+    {
+     "text": "물을 너무 자주 주는 것이 문제라고 했다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "물을 너무 자주 주는 것이 문제라고 했다."
+    },
+    {
+     "text": "내가 조급해하지 않으니 식물도 자기 속도로 크는 것 같았다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "내가 조급해하지 않으니 식물도 자기 속도로 크는 것 같았다."
+    },
+    {
+     "text": "때로는 기다려 주는 것이 가장 좋은 돌봄이 된다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "때로는 기다려 주는 것이 가장 좋은 돌봄이 된다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/075_key_mureul-neomu-jaju-juji-maseyo.mp3",
+   "audio_bytes": 84812,
+   "audio_seconds": 21.1
+  },
+  {
+   "track_no": 76,
+   "id": "key_slow-076",
+   "kind": "key_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story19",
+   "group_label": "Story 19 · 물을 너무 자주 주지 마세요 — 4 tracks",
+   "hangul": "물을 너무 자주 주지 마세요",
+   "romanization": "mureul neomu jaju juji maseyo",
+   "pronunciation": "무를 너무 자주 주지 마세요",
+   "pron_roman": "mu-reul neo-mu ja-ju ju-ji ma-se-yo",
+   "display": "mureul neomu jaju juji maseyo [mu-reul neo-mu ja-ju ju-ji ma-se-yo]",
+   "sound_changed": true,
+   "meaning_en": "Story 19 · Don't Water It Too Often — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "처음에는 잘 키우겠다는 마음에 물을 아침저녁으로 주었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "처음에는 잘 키우겠다는 마음에 물을 아침저녁으로 주었다."
+    },
+    {
+     "text": "물을 너무 자주 주는 것이 문제라고 했다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "물을 너무 자주 주는 것이 문제라고 했다."
+    },
+    {
+     "text": "내가 조급해하지 않으니 식물도 자기 속도로 크는 것 같았다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "내가 조급해하지 않으니 식물도 자기 속도로 크는 것 같았다."
+    },
+    {
+     "text": "때로는 기다려 주는 것이 가장 좋은 돌봄이 된다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "때로는 기다려 주는 것이 가장 좋은 돌봄이 된다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/076_key_slow_mureul-neomu-jaju-juji-maseyo.mp3",
+   "audio_bytes": 113516,
+   "audio_seconds": 28.27
+  },
+  {
+   "track_no": 77,
+   "id": "story-077",
+   "kind": "story",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story20",
+   "group_label": "Story 20 · 작은 약속 — 4 tracks",
+   "hangul": "작은 약속",
+   "romanization": "jageun yaksok",
+   "pronunciation": "자근 약쏙",
+   "pron_roman": "ja-geun yak-ssok",
+   "display": "jageun yaksok [ja-geun yak-ssok]",
+   "sound_changed": true,
+   "meaning_en": "Story 20 · A Small Promise — full text (natural speed)",
+   "detail_en": "full text · 102 words · natural +0%",
+   "segments": [
+    {
+     "text": "해가 바뀔 때마다 나는 큰 결심을 했다. 올해는 운동을 매일 하고, 책을 스무 권 읽고, 돈도 모으겠다고 다짐했다. 그런데 큰 결심일수록 오래가지 못했다. 2월이 지나면 어느새 예전 생활로 돌아와 있었다. 작년부터는 방식을 바꿨다. 목표를 아주 작게 정했다. \"하루에 십 분 걷기\", \"잠들기 전에 책 한 쪽 읽기\", \"주말에 한 번 집 청소하기\"가 전부였다. 우습게 들릴 만큼 작은 목표였지만, 나는 이걸 일 년 동안 해냈다. 작은 약속의 좋은 점은 실패해도 다음 날 다시 시작하기 쉽다는 것이다. 하루를 빠졌다고 해서 올해는 망했다고 생각하지 않는다. 그냥 다음 날 다시 하면 된다. 올해도 나는 크게 다짐하지 않았다. 대신 어제의 나보다 조금 나은 오늘을 만들겠다고 조용히 마음먹었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "해가 바뀔 때마다 나는 큰 결심을 했다. 올해는 운동을 매일 하고, 책을 스무 권 읽고, 돈도 모으겠다고 다짐했다. 그런데 큰 결심일수록 오래가지 못했다. 2월이 지나면 어느새 예전 생활로 돌아와 있었다. 작년부터는 방식을 바꿨다. 목표를 아주 작게 정했다. \"하루에 십 분 걷기\", \"잠들기 전에 책 한 쪽 읽기\", \"주말에 한 번 집 청소하기\"가 전부였다. 우습게 들릴 만큼 작은 목표였지만, 나는 이걸 일 년 동안 해냈다. 작은 약속의 좋은 점은 실패해도 다음 날 다시 시작하기 쉽다는 것이다. 하루를 빠졌다고 해서 올해는 망했다고 생각하지 않는다. 그냥 다음 날 다시 하면 된다. 올해도 나는 크게 다짐하지 않았다. 대신 어제의 나보다 조금 나은 오늘을 만들겠다고 조용히 마음먹었다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/077_story_jageun-yaksok.mp3",
+   "audio_bytes": 355392,
+   "audio_seconds": 59.23
+  },
+  {
+   "track_no": 78,
+   "id": "story_slow-078",
+   "kind": "story_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story20",
+   "group_label": "Story 20 · 작은 약속 — 4 tracks",
+   "hangul": "작은 약속",
+   "romanization": "jageun yaksok",
+   "pronunciation": "자근 약쏙",
+   "pron_roman": "ja-geun yak-ssok",
+   "display": "jageun yaksok [ja-geun yak-ssok]",
+   "sound_changed": true,
+   "meaning_en": "Story 20 · A Small Promise — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "해가 바뀔 때마다 나는 큰 결심을 했다. 올해는 운동을 매일 하고, 책을 스무 권 읽고, 돈도 모으겠다고 다짐했다. 그런데 큰 결심일수록 오래가지 못했다. 2월이 지나면 어느새 예전 생활로 돌아와 있었다. 작년부터는 방식을 바꿨다. 목표를 아주 작게 정했다. \"하루에 십 분 걷기\", \"잠들기 전에 책 한 쪽 읽기\", \"주말에 한 번 집 청소하기\"가 전부였다. 우습게 들릴 만큼 작은 목표였지만, 나는 이걸 일 년 동안 해냈다. 작은 약속의 좋은 점은 실패해도 다음 날 다시 시작하기 쉽다는 것이다. 하루를 빠졌다고 해서 올해는 망했다고 생각하지 않는다. 그냥 다음 날 다시 하면 된다. 올해도 나는 크게 다짐하지 않았다. 대신 어제의 나보다 조금 나은 오늘을 만들겠다고 조용히 마음먹었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "해가 바뀔 때마다 나는 큰 결심을 했다. 올해는 운동을 매일 하고, 책을 스무 권 읽고, 돈도 모으겠다고 다짐했다. 그런데 큰 결심일수록 오래가지 못했다. 2월이 지나면 어느새 예전 생활로 돌아와 있었다. 작년부터는 방식을 바꿨다. 목표를 아주 작게 정했다. \"하루에 십 분 걷기\", \"잠들기 전에 책 한 쪽 읽기\", \"주말에 한 번 집 청소하기\"가 전부였다. 우습게 들릴 만큼 작은 목표였지만, 나는 이걸 일 년 동안 해냈다. 작은 약속의 좋은 점은 실패해도 다음 날 다시 시작하기 쉽다는 것이다. 하루를 빠졌다고 해서 올해는 망했다고 생각하지 않는다. 그냥 다음 날 다시 하면 된다. 올해도 나는 크게 다짐하지 않았다. 대신 어제의 나보다 조금 나은 오늘을 만들겠다고 조용히 마음먹었다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/078_story_slow_jageun-yaksok.mp3",
+   "audio_bytes": 493776,
+   "audio_seconds": 82.3
+  },
+  {
+   "track_no": 79,
+   "id": "key-079",
+   "kind": "key",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story20",
+   "group_label": "Story 20 · 작은 약속 — 4 tracks",
+   "hangul": "작은 약속",
+   "romanization": "jageun yaksok",
+   "pronunciation": "자근 약쏙",
+   "pron_roman": "ja-geun yak-ssok",
+   "display": "jageun yaksok [ja-geun yak-ssok]",
+   "sound_changed": true,
+   "meaning_en": "Story 20 · A Small Promise — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "해가 바뀔 때마다 나는 큰 결심을 했다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "해가 바뀔 때마다 나는 큰 결심을 했다."
+    },
+    {
+     "text": "그런데 큰 결심일수록 오래가지 못했다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "그런데 큰 결심일수록 오래가지 못했다."
+    },
+    {
+     "text": "우습게 들릴 만큼 작은 목표였지만, 나는 이걸 일 년 동안 해냈다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "우습게 들릴 만큼 작은 목표였지만, 나는 이걸 일 년 동안 해냈다."
+    },
+    {
+     "text": "대신 어제의 나보다 조금 나은 오늘을 만들겠다고 조용히 마음먹었다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "대신 어제의 나보다 조금 나은 오늘을 만들겠다고 조용히 마음먹었다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/079_key_jageun-yaksok.mp3",
+   "audio_bytes": 88268,
+   "audio_seconds": 21.96
+  },
+  {
+   "track_no": 80,
+   "id": "key_slow-080",
+   "kind": "key_slow",
+   "category": "02_part2",
+   "category_label": "Part 2 · Living Essays",
+   "group": "story20",
+   "group_label": "Story 20 · 작은 약속 — 4 tracks",
+   "hangul": "작은 약속",
+   "romanization": "jageun yaksok",
+   "pronunciation": "자근 약쏙",
+   "pron_roman": "ja-geun yak-ssok",
+   "display": "jageun yaksok [ja-geun yak-ssok]",
+   "sound_changed": true,
+   "meaning_en": "Story 20 · A Small Promise — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "해가 바뀔 때마다 나는 큰 결심을 했다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "해가 바뀔 때마다 나는 큰 결심을 했다."
+    },
+    {
+     "text": "그런데 큰 결심일수록 오래가지 못했다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "그런데 큰 결심일수록 오래가지 못했다."
+    },
+    {
+     "text": "우습게 들릴 만큼 작은 목표였지만, 나는 이걸 일 년 동안 해냈다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "우습게 들릴 만큼 작은 목표였지만, 나는 이걸 일 년 동안 해냈다."
+    },
+    {
+     "text": "대신 어제의 나보다 조금 나은 오늘을 만들겠다고 조용히 마음먹었다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "대신 어제의 나보다 조금 나은 오늘을 만들겠다고 조용히 마음먹었다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/080_key_slow_jageun-yaksok.mp3",
+   "audio_bytes": 118412,
+   "audio_seconds": 29.5
+  },
+  {
+   "track_no": 81,
+   "id": "story-081",
+   "kind": "story",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story21",
+   "group_label": "Story 21 · 문 앞에서 식탁까지 — 4 tracks",
+   "hangul": "문 앞에서 식탁까지",
+   "romanization": "mun apeseo siktakkkaji",
+   "pronunciation": "문 아페서 식탁까지",
+   "pron_roman": "mun a-pe-seo sik-tak-kka-ji",
+   "display": "mun apeseo siktakkkaji [mun a-pe-seo sik-tak-kka-ji]",
+   "sound_changed": true,
+   "meaning_en": "Story 21 · From the Door to the Table — full text (natural speed)",
+   "detail_en": "full text · 156 words · natural +0%",
+   "segments": [
+    {
+     "text": "한국에서 살다 보면 '배달'이라는 말을 하루에 몇 번씩 듣게 된다. 점심시간이 되면 사무실마다 누군가 배달 앱을 열고, 저녁이 되면 동네 골목마다 오토바이 소리가 이어진다. 점심시간만 되면 건물 입구에서 배달원을 기다리는 사람들을 쉽게 볼 수 있다. 집 밖으로 나가지 않고도 식사를 해결하는 일이 이제는 아주 평범해졌다. 배달이 이렇게 빨라진 데에는 여러 가지 이유가 있다. 우선 도시가 촘촘해서 가게와 집 사이의 거리가 짧다. 또 주문이 몰리는 시간대에는 배달원들이 동네를 여러 번 오가며 일을 나눠 맡는다. 가게 입장에서도 손님이 직접 오지 않아도 장사가 되니, 배달을 거절할 이유가 없어진 셈이다. 하지만 반대의 목소리도 크다. 포장 용기가 매일 쓰레기로 남는다는 것이 가장 큰 문제로 꼽힌다. 어떤 가게는 용기를 돌려받는 제도를 시작했지만, 아직은 널리 퍼지지 않았다. 배달은 우리의 생활을 편하게 만들었다. 편한 것만 세다가 그 뒤의 계산을 잊으면, 어느 순간 그 비용이 모두에게 떠넘겨질지도 모른다. 그 편함이 얼마나 오래갈 수 있을지는 우리가 그 뒤의 비용을 어떻게 나눌지에 달려 있다. 다음에 앱을 열 때면, 혹시 그 계산을 한 번쯤 생각해 보는 것도 좋겠다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "한국에서 살다 보면 '배달'이라는 말을 하루에 몇 번씩 듣게 된다. 점심시간이 되면 사무실마다 누군가 배달 앱을 열고, 저녁이 되면 동네 골목마다 오토바이 소리가 이어진다. 점심시간만 되면 건물 입구에서 배달원을 기다리는 사람들을 쉽게 볼 수 있다. 집 밖으로 나가지 않고도 식사를 해결하는 일이 이제는 아주 평범해졌다. 배달이 이렇게 빨라진 데에는 여러 가지 이유가 있다. 우선 도시가 촘촘해서 가게와 집 사이의 거리가 짧다. 또 주문이 몰리는 시간대에는 배달원들이 동네를 여러 번 오가며 일을 나눠 맡는다. 가게 입장에서도 손님이 직접 오지 않아도 장사가 되니, 배달을 거절할 이유가 없어진 셈이다. 하지만 반대의 목소리도 크다. 포장 용기가 매일 쓰레기로 남는다는 것이 가장 큰 문제로 꼽힌다. 어떤 가게는 용기를 돌려받는 제도를 시작했지만, 아직은 널리 퍼지지 않았다. 배달은 우리의 생활을 편하게 만들었다. 편한 것만 세다가 그 뒤의 계산을 잊으면, 어느 순간 그 비용이 모두에게 떠넘겨질지도 모른다. 그 편함이 얼마나 오래갈 수 있을지는 우리가 그 뒤의 비용을 어떻게 나눌지에 달려 있다. 다음에 앱을 열 때면, 혹시 그 계산을 한 번쯤 생각해 보는 것도 좋겠다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/081_story_mun-apeseo-siktakkkaji.mp3",
+   "audio_bytes": 521712,
+   "audio_seconds": 86.95
+  },
+  {
+   "track_no": 82,
+   "id": "story_slow-082",
+   "kind": "story_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story21",
+   "group_label": "Story 21 · 문 앞에서 식탁까지 — 4 tracks",
+   "hangul": "문 앞에서 식탁까지",
+   "romanization": "mun apeseo siktakkkaji",
+   "pronunciation": "문 아페서 식탁까지",
+   "pron_roman": "mun a-pe-seo sik-tak-kka-ji",
+   "display": "mun apeseo siktakkkaji [mun a-pe-seo sik-tak-kka-ji]",
+   "sound_changed": true,
+   "meaning_en": "Story 21 · From the Door to the Table — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "한국에서 살다 보면 '배달'이라는 말을 하루에 몇 번씩 듣게 된다. 점심시간이 되면 사무실마다 누군가 배달 앱을 열고, 저녁이 되면 동네 골목마다 오토바이 소리가 이어진다. 점심시간만 되면 건물 입구에서 배달원을 기다리는 사람들을 쉽게 볼 수 있다. 집 밖으로 나가지 않고도 식사를 해결하는 일이 이제는 아주 평범해졌다. 배달이 이렇게 빨라진 데에는 여러 가지 이유가 있다. 우선 도시가 촘촘해서 가게와 집 사이의 거리가 짧다. 또 주문이 몰리는 시간대에는 배달원들이 동네를 여러 번 오가며 일을 나눠 맡는다. 가게 입장에서도 손님이 직접 오지 않아도 장사가 되니, 배달을 거절할 이유가 없어진 셈이다. 하지만 반대의 목소리도 크다. 포장 용기가 매일 쓰레기로 남는다는 것이 가장 큰 문제로 꼽힌다. 어떤 가게는 용기를 돌려받는 제도를 시작했지만, 아직은 널리 퍼지지 않았다. 배달은 우리의 생활을 편하게 만들었다. 편한 것만 세다가 그 뒤의 계산을 잊으면, 어느 순간 그 비용이 모두에게 떠넘겨질지도 모른다. 그 편함이 얼마나 오래갈 수 있을지는 우리가 그 뒤의 비용을 어떻게 나눌지에 달려 있다. 다음에 앱을 열 때면, 혹시 그 계산을 한 번쯤 생각해 보는 것도 좋겠다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "한국에서 살다 보면 '배달'이라는 말을 하루에 몇 번씩 듣게 된다. 점심시간이 되면 사무실마다 누군가 배달 앱을 열고, 저녁이 되면 동네 골목마다 오토바이 소리가 이어진다. 점심시간만 되면 건물 입구에서 배달원을 기다리는 사람들을 쉽게 볼 수 있다. 집 밖으로 나가지 않고도 식사를 해결하는 일이 이제는 아주 평범해졌다. 배달이 이렇게 빨라진 데에는 여러 가지 이유가 있다. 우선 도시가 촘촘해서 가게와 집 사이의 거리가 짧다. 또 주문이 몰리는 시간대에는 배달원들이 동네를 여러 번 오가며 일을 나눠 맡는다. 가게 입장에서도 손님이 직접 오지 않아도 장사가 되니, 배달을 거절할 이유가 없어진 셈이다. 하지만 반대의 목소리도 크다. 포장 용기가 매일 쓰레기로 남는다는 것이 가장 큰 문제로 꼽힌다. 어떤 가게는 용기를 돌려받는 제도를 시작했지만, 아직은 널리 퍼지지 않았다. 배달은 우리의 생활을 편하게 만들었다. 편한 것만 세다가 그 뒤의 계산을 잊으면, 어느 순간 그 비용이 모두에게 떠넘겨질지도 모른다. 그 편함이 얼마나 오래갈 수 있을지는 우리가 그 뒤의 비용을 어떻게 나눌지에 달려 있다. 다음에 앱을 열 때면, 혹시 그 계산을 한 번쯤 생각해 보는 것도 좋겠다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/082_story_slow_mun-apeseo-siktakkkaji.mp3",
+   "audio_bytes": 724896,
+   "audio_seconds": 120.82
+  },
+  {
+   "track_no": 83,
+   "id": "key-083",
+   "kind": "key",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story21",
+   "group_label": "Story 21 · 문 앞에서 식탁까지 — 4 tracks",
+   "hangul": "문 앞에서 식탁까지",
+   "romanization": "mun apeseo siktakkkaji",
+   "pronunciation": "문 아페서 식탁까지",
+   "pron_roman": "mun a-pe-seo sik-tak-kka-ji",
+   "display": "mun apeseo siktakkkaji [mun a-pe-seo sik-tak-kka-ji]",
+   "sound_changed": true,
+   "meaning_en": "Story 21 · From the Door to the Table — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "집 밖으로 나가지 않고도 식사를 해결하는 일이 이제는 아주 평범해졌다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "집 밖으로 나가지 않고도 식사를 해결하는 일이 이제는 아주 평범해졌다."
+    },
+    {
+     "text": "우선 도시가 촘촘해서 가게와 집 사이의 거리가 짧다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "우선 도시가 촘촘해서 가게와 집 사이의 거리가 짧다."
+    },
+    {
+     "text": "포장 용기가 매일 쓰레기로 남는다는 것이 가장 큰 문제로 꼽힌다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "포장 용기가 매일 쓰레기로 남는다는 것이 가장 큰 문제로 꼽힌다."
+    },
+    {
+     "text": "그 편함이 얼마나 오래갈 수 있을지는 우리가 그 뒤의 비용을 어떻게 나눌지에 달려 있다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "그 편함이 얼마나 오래갈 수 있을지는 우리가 그 뒤의 비용을 어떻게 나눌지에 달려 있다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/083_key_mun-apeseo-siktakkkaji.mp3",
+   "audio_bytes": 104012,
+   "audio_seconds": 25.9
+  },
+  {
+   "track_no": 84,
+   "id": "key_slow-084",
+   "kind": "key_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story21",
+   "group_label": "Story 21 · 문 앞에서 식탁까지 — 4 tracks",
+   "hangul": "문 앞에서 식탁까지",
+   "romanization": "mun apeseo siktakkkaji",
+   "pronunciation": "문 아페서 식탁까지",
+   "pron_roman": "mun a-pe-seo sik-tak-kka-ji",
+   "display": "mun apeseo siktakkkaji [mun a-pe-seo sik-tak-kka-ji]",
+   "sound_changed": true,
+   "meaning_en": "Story 21 · From the Door to the Table — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "집 밖으로 나가지 않고도 식사를 해결하는 일이 이제는 아주 평범해졌다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "집 밖으로 나가지 않고도 식사를 해결하는 일이 이제는 아주 평범해졌다."
+    },
+    {
+     "text": "우선 도시가 촘촘해서 가게와 집 사이의 거리가 짧다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "우선 도시가 촘촘해서 가게와 집 사이의 거리가 짧다."
+    },
+    {
+     "text": "포장 용기가 매일 쓰레기로 남는다는 것이 가장 큰 문제로 꼽힌다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "포장 용기가 매일 쓰레기로 남는다는 것이 가장 큰 문제로 꼽힌다."
+    },
+    {
+     "text": "그 편함이 얼마나 오래갈 수 있을지는 우리가 그 뒤의 비용을 어떻게 나눌지에 달려 있다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "그 편함이 얼마나 오래갈 수 있을지는 우리가 그 뒤의 비용을 어떻게 나눌지에 달려 있다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/084_key_slow_mun-apeseo-siktakkkaji.mp3",
+   "audio_bytes": 140204,
+   "audio_seconds": 34.94
+  },
+  {
+   "track_no": 85,
+   "id": "story-085",
+   "kind": "story",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story22",
+   "group_label": "Story 22 · 밥상 위의 반찬 — 4 tracks",
+   "hangul": "밥상 위의 반찬",
+   "romanization": "bapsang wiui banchan",
+   "pronunciation": "밥쌍 위의 반찬",
+   "pron_roman": "bap-ssang wi-ui ban-chan",
+   "display": "bapsang wiui banchan [bap-ssang wi-ui ban-chan]",
+   "sound_changed": true,
+   "meaning_en": "Story 22 · Side Dishes on the Table — full text (natural speed)",
+   "detail_en": "full text · 147 words · natural +0%",
+   "segments": [
+    {
+     "text": "한국 사람의 밥상은 한 그릇의 밥으로 끝나지 않는다. 작은 접시에 담긴 반찬이 여러 개 놓이고, 국이나 찌개가 한가운데에 자리 잡는다. 작은 접시 하나하나가 그 집의 살림을 보여 준다고 말하는 사람도 있다. 처음 한국 음식을 접한 외국인들은 접시가 왜 이렇게 많은지 의아해하기도 한다. 반찬이 많은 이유는 단순히 양을 늘리기 위해서가 아니다. 한 가지 반찬만으로는 밥 한 공기를 다 먹기 어렵기 때문에, 짜게, 맵게, 싱겁게, 달게 맛을 나누어 놓는다는 설명이 많다. 또한 반찬은 한 번 만들어 두면 며칠 동안 먹을 수 있어서, 바쁜 시절의 살림에 알맞았다. 요즘은 집에서 반찬을 직접 만들기가 쉽지 않다. 맞벌이 부부가 늘고, 1인 가구도 많아졌기 때문이다. 혼자 사는 사람에게는 한 끼를 위해 반찬을 여러 가지 만들기가 특히 부담스럽다. 그 대신 가게에서 사 온 반찬 몇 가지로 밥상을 차리는 사람들이 늘었다. 밥상은 그 시대의 생활을 그대로 보여 준다. 여러 접시가 오갔던 옛날의 밥상과, 한 접시로 끝나는 오늘의 밥상은 모양은 달라도 '함께 나누어 먹는다'는 마음만은 그대로인지도 모른다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "한국 사람의 밥상은 한 그릇의 밥으로 끝나지 않는다. 작은 접시에 담긴 반찬이 여러 개 놓이고, 국이나 찌개가 한가운데에 자리 잡는다. 작은 접시 하나하나가 그 집의 살림을 보여 준다고 말하는 사람도 있다. 처음 한국 음식을 접한 외국인들은 접시가 왜 이렇게 많은지 의아해하기도 한다. 반찬이 많은 이유는 단순히 양을 늘리기 위해서가 아니다. 한 가지 반찬만으로는 밥 한 공기를 다 먹기 어렵기 때문에, 짜게, 맵게, 싱겁게, 달게 맛을 나누어 놓는다는 설명이 많다. 또한 반찬은 한 번 만들어 두면 며칠 동안 먹을 수 있어서, 바쁜 시절의 살림에 알맞았다. 요즘은 집에서 반찬을 직접 만들기가 쉽지 않다. 맞벌이 부부가 늘고, 1인 가구도 많아졌기 때문이다. 혼자 사는 사람에게는 한 끼를 위해 반찬을 여러 가지 만들기가 특히 부담스럽다. 그 대신 가게에서 사 온 반찬 몇 가지로 밥상을 차리는 사람들이 늘었다. 밥상은 그 시대의 생활을 그대로 보여 준다. 여러 접시가 오갔던 옛날의 밥상과, 한 접시로 끝나는 오늘의 밥상은 모양은 달라도 '함께 나누어 먹는다'는 마음만은 그대로인지도 모른다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/085_story_bapsang-wiui-banchan.mp3",
+   "audio_bytes": 482976,
+   "audio_seconds": 80.5
+  },
+  {
+   "track_no": 86,
+   "id": "story_slow-086",
+   "kind": "story_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story22",
+   "group_label": "Story 22 · 밥상 위의 반찬 — 4 tracks",
+   "hangul": "밥상 위의 반찬",
+   "romanization": "bapsang wiui banchan",
+   "pronunciation": "밥쌍 위의 반찬",
+   "pron_roman": "bap-ssang wi-ui ban-chan",
+   "display": "bapsang wiui banchan [bap-ssang wi-ui ban-chan]",
+   "sound_changed": true,
+   "meaning_en": "Story 22 · Side Dishes on the Table — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "한국 사람의 밥상은 한 그릇의 밥으로 끝나지 않는다. 작은 접시에 담긴 반찬이 여러 개 놓이고, 국이나 찌개가 한가운데에 자리 잡는다. 작은 접시 하나하나가 그 집의 살림을 보여 준다고 말하는 사람도 있다. 처음 한국 음식을 접한 외국인들은 접시가 왜 이렇게 많은지 의아해하기도 한다. 반찬이 많은 이유는 단순히 양을 늘리기 위해서가 아니다. 한 가지 반찬만으로는 밥 한 공기를 다 먹기 어렵기 때문에, 짜게, 맵게, 싱겁게, 달게 맛을 나누어 놓는다는 설명이 많다. 또한 반찬은 한 번 만들어 두면 며칠 동안 먹을 수 있어서, 바쁜 시절의 살림에 알맞았다. 요즘은 집에서 반찬을 직접 만들기가 쉽지 않다. 맞벌이 부부가 늘고, 1인 가구도 많아졌기 때문이다. 혼자 사는 사람에게는 한 끼를 위해 반찬을 여러 가지 만들기가 특히 부담스럽다. 그 대신 가게에서 사 온 반찬 몇 가지로 밥상을 차리는 사람들이 늘었다. 밥상은 그 시대의 생활을 그대로 보여 준다. 여러 접시가 오갔던 옛날의 밥상과, 한 접시로 끝나는 오늘의 밥상은 모양은 달라도 '함께 나누어 먹는다'는 마음만은 그대로인지도 모른다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "한국 사람의 밥상은 한 그릇의 밥으로 끝나지 않는다. 작은 접시에 담긴 반찬이 여러 개 놓이고, 국이나 찌개가 한가운데에 자리 잡는다. 작은 접시 하나하나가 그 집의 살림을 보여 준다고 말하는 사람도 있다. 처음 한국 음식을 접한 외국인들은 접시가 왜 이렇게 많은지 의아해하기도 한다. 반찬이 많은 이유는 단순히 양을 늘리기 위해서가 아니다. 한 가지 반찬만으로는 밥 한 공기를 다 먹기 어렵기 때문에, 짜게, 맵게, 싱겁게, 달게 맛을 나누어 놓는다는 설명이 많다. 또한 반찬은 한 번 만들어 두면 며칠 동안 먹을 수 있어서, 바쁜 시절의 살림에 알맞았다. 요즘은 집에서 반찬을 직접 만들기가 쉽지 않다. 맞벌이 부부가 늘고, 1인 가구도 많아졌기 때문이다. 혼자 사는 사람에게는 한 끼를 위해 반찬을 여러 가지 만들기가 특히 부담스럽다. 그 대신 가게에서 사 온 반찬 몇 가지로 밥상을 차리는 사람들이 늘었다. 밥상은 그 시대의 생활을 그대로 보여 준다. 여러 접시가 오갔던 옛날의 밥상과, 한 접시로 끝나는 오늘의 밥상은 모양은 달라도 '함께 나누어 먹는다'는 마음만은 그대로인지도 모른다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/086_story_slow_bapsang-wiui-banchan.mp3",
+   "audio_bytes": 670896,
+   "audio_seconds": 111.82
+  },
+  {
+   "track_no": 87,
+   "id": "key-087",
+   "kind": "key",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story22",
+   "group_label": "Story 22 · 밥상 위의 반찬 — 4 tracks",
+   "hangul": "밥상 위의 반찬",
+   "romanization": "bapsang wiui banchan",
+   "pronunciation": "밥쌍 위의 반찬",
+   "pron_roman": "bap-ssang wi-ui ban-chan",
+   "display": "bapsang wiui banchan [bap-ssang wi-ui ban-chan]",
+   "sound_changed": true,
+   "meaning_en": "Story 22 · Side Dishes on the Table — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "한국 사람의 밥상은 한 그릇의 밥으로 끝나지 않는다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "한국 사람의 밥상은 한 그릇의 밥으로 끝나지 않는다."
+    },
+    {
+     "text": "처음 한국 음식을 접한 외국인들은 접시가 왜 이렇게 많은지 의아해하기도 한다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "처음 한국 음식을 접한 외국인들은 접시가 왜 이렇게 많은지 의아해하기도 한다."
+    },
+    {
+     "text": "맞벌이 부부가 늘고, 1인 가구도 많아졌기 때문이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "맞벌이 부부가 늘고, 1인 가구도 많아졌기 때문이다."
+    },
+    {
+     "text": "모양은 달라도 '함께 나누어 먹는다'는 마음만은 그대로인지도 모른다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "모양은 달라도 '함께 나누어 먹는다'는 마음만은 그대로인지도 모른다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/087_key_bapsang-wiui-banchan.mp3",
+   "audio_bytes": 98444,
+   "audio_seconds": 24.5
+  },
+  {
+   "track_no": 88,
+   "id": "key_slow-088",
+   "kind": "key_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story22",
+   "group_label": "Story 22 · 밥상 위의 반찬 — 4 tracks",
+   "hangul": "밥상 위의 반찬",
+   "romanization": "bapsang wiui banchan",
+   "pronunciation": "밥쌍 위의 반찬",
+   "pron_roman": "bap-ssang wi-ui ban-chan",
+   "display": "bapsang wiui banchan [bap-ssang wi-ui ban-chan]",
+   "sound_changed": true,
+   "meaning_en": "Story 22 · Side Dishes on the Table — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "한국 사람의 밥상은 한 그릇의 밥으로 끝나지 않는다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "한국 사람의 밥상은 한 그릇의 밥으로 끝나지 않는다."
+    },
+    {
+     "text": "처음 한국 음식을 접한 외국인들은 접시가 왜 이렇게 많은지 의아해하기도 한다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "처음 한국 음식을 접한 외국인들은 접시가 왜 이렇게 많은지 의아해하기도 한다."
+    },
+    {
+     "text": "맞벌이 부부가 늘고, 1인 가구도 많아졌기 때문이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "맞벌이 부부가 늘고, 1인 가구도 많아졌기 때문이다."
+    },
+    {
+     "text": "모양은 달라도 '함께 나누어 먹는다'는 마음만은 그대로인지도 모른다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "모양은 달라도 '함께 나누어 먹는다'는 마음만은 그대로인지도 모른다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/088_key_slow_bapsang-wiui-banchan.mp3",
+   "audio_bytes": 132524,
+   "audio_seconds": 33.02
+  },
+  {
+   "track_no": 89,
+   "id": "story-089",
+   "kind": "story",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story23",
+   "group_label": "Story 23 · 사수와 신입 사이 — 4 tracks",
+   "hangul": "사수와 신입 사이",
+   "romanization": "sasuwa sinip sai",
+   "pronunciation": "사수와 시닙 사이",
+   "pron_roman": "sa-su-wa si-nip sa-i",
+   "display": "sasuwa sinip sai [sa-su-wa si-nip sa-i]",
+   "sound_changed": true,
+   "meaning_en": "Story 23 · Between Mentor and Newcomer — full text (natural speed)",
+   "detail_en": "full text · 132 words · natural +0%",
+   "segments": [
+    {
+     "text": "회사에 새로 들어온 동료가 자리 옆에 앉았다. 첫 주에 그 동료는 아주 작은 일에도 '제가 할까요?' 하고 물었다. 그 물음이 반가웠던 이유는, 요즘에는 먼저 나서서 묻는 사람이 드물기 때문이다. 옛날의 나와 비슷한 모습이라 더 반가웠다. 요즘 신입 사원들은 선배에게 실수하는 것을 무서워한다. 무서워하는 이유는 단순하다. 한 번 실수하면 모든 사람이 알게 되는 구조이기 때문이다. 단체 채팅방에서 질문 하나만 던져도, 모르는 사람이 수십 명 앞에 공개된다. 그래서 요즘에는 '사수'를 부탁하는 대신, 먼저 물어볼 사람을 정하라고 권하는 회사가 많다. 물어보는 것을 이상하게 여기지 않는 분위기가 중요하다는 것이다. 세대 차이는 결국 말을 거는 방식의 차이일 뿐일 때가 많다. 오래 일한 사람은 말끝을 흐리고, 새로 온 사람은 이모지와 짧은 문장으로 말한다. 어느 쪽이 옳다고 말하기보다, 서로가 어떤 방식으로 말을 거는지 알아 가는 것이 먼저일 것이다. 서로의 말투를 조금만 더 듣는다면, 그 사이는 생각보다 금방 좁아질 것이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "회사에 새로 들어온 동료가 자리 옆에 앉았다. 첫 주에 그 동료는 아주 작은 일에도 '제가 할까요?' 하고 물었다. 그 물음이 반가웠던 이유는, 요즘에는 먼저 나서서 묻는 사람이 드물기 때문이다. 옛날의 나와 비슷한 모습이라 더 반가웠다. 요즘 신입 사원들은 선배에게 실수하는 것을 무서워한다. 무서워하는 이유는 단순하다. 한 번 실수하면 모든 사람이 알게 되는 구조이기 때문이다. 단체 채팅방에서 질문 하나만 던져도, 모르는 사람이 수십 명 앞에 공개된다. 그래서 요즘에는 '사수'를 부탁하는 대신, 먼저 물어볼 사람을 정하라고 권하는 회사가 많다. 물어보는 것을 이상하게 여기지 않는 분위기가 중요하다는 것이다. 세대 차이는 결국 말을 거는 방식의 차이일 뿐일 때가 많다. 오래 일한 사람은 말끝을 흐리고, 새로 온 사람은 이모지와 짧은 문장으로 말한다. 어느 쪽이 옳다고 말하기보다, 서로가 어떤 방식으로 말을 거는지 알아 가는 것이 먼저일 것이다. 서로의 말투를 조금만 더 듣는다면, 그 사이는 생각보다 금방 좁아질 것이다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/089_story_sasuwa-sinip-sai.mp3",
+   "audio_bytes": 448128,
+   "audio_seconds": 74.69
+  },
+  {
+   "track_no": 90,
+   "id": "story_slow-090",
+   "kind": "story_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story23",
+   "group_label": "Story 23 · 사수와 신입 사이 — 4 tracks",
+   "hangul": "사수와 신입 사이",
+   "romanization": "sasuwa sinip sai",
+   "pronunciation": "사수와 시닙 사이",
+   "pron_roman": "sa-su-wa si-nip sa-i",
+   "display": "sasuwa sinip sai [sa-su-wa si-nip sa-i]",
+   "sound_changed": true,
+   "meaning_en": "Story 23 · Between Mentor and Newcomer — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "회사에 새로 들어온 동료가 자리 옆에 앉았다. 첫 주에 그 동료는 아주 작은 일에도 '제가 할까요?' 하고 물었다. 그 물음이 반가웠던 이유는, 요즘에는 먼저 나서서 묻는 사람이 드물기 때문이다. 옛날의 나와 비슷한 모습이라 더 반가웠다. 요즘 신입 사원들은 선배에게 실수하는 것을 무서워한다. 무서워하는 이유는 단순하다. 한 번 실수하면 모든 사람이 알게 되는 구조이기 때문이다. 단체 채팅방에서 질문 하나만 던져도, 모르는 사람이 수십 명 앞에 공개된다. 그래서 요즘에는 '사수'를 부탁하는 대신, 먼저 물어볼 사람을 정하라고 권하는 회사가 많다. 물어보는 것을 이상하게 여기지 않는 분위기가 중요하다는 것이다. 세대 차이는 결국 말을 거는 방식의 차이일 뿐일 때가 많다. 오래 일한 사람은 말끝을 흐리고, 새로 온 사람은 이모지와 짧은 문장으로 말한다. 어느 쪽이 옳다고 말하기보다, 서로가 어떤 방식으로 말을 거는지 알아 가는 것이 먼저일 것이다. 서로의 말투를 조금만 더 듣는다면, 그 사이는 생각보다 금방 좁아질 것이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "회사에 새로 들어온 동료가 자리 옆에 앉았다. 첫 주에 그 동료는 아주 작은 일에도 '제가 할까요?' 하고 물었다. 그 물음이 반가웠던 이유는, 요즘에는 먼저 나서서 묻는 사람이 드물기 때문이다. 옛날의 나와 비슷한 모습이라 더 반가웠다. 요즘 신입 사원들은 선배에게 실수하는 것을 무서워한다. 무서워하는 이유는 단순하다. 한 번 실수하면 모든 사람이 알게 되는 구조이기 때문이다. 단체 채팅방에서 질문 하나만 던져도, 모르는 사람이 수십 명 앞에 공개된다. 그래서 요즘에는 '사수'를 부탁하는 대신, 먼저 물어볼 사람을 정하라고 권하는 회사가 많다. 물어보는 것을 이상하게 여기지 않는 분위기가 중요하다는 것이다. 세대 차이는 결국 말을 거는 방식의 차이일 뿐일 때가 많다. 오래 일한 사람은 말끝을 흐리고, 새로 온 사람은 이모지와 짧은 문장으로 말한다. 어느 쪽이 옳다고 말하기보다, 서로가 어떤 방식으로 말을 거는지 알아 가는 것이 먼저일 것이다. 서로의 말투를 조금만 더 듣는다면, 그 사이는 생각보다 금방 좁아질 것이다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/090_story_slow_sasuwa-sinip-sai.mp3",
+   "audio_bytes": 622656,
+   "audio_seconds": 103.78
+  },
+  {
+   "track_no": 91,
+   "id": "key-091",
+   "kind": "key",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story23",
+   "group_label": "Story 23 · 사수와 신입 사이 — 4 tracks",
+   "hangul": "사수와 신입 사이",
+   "romanization": "sasuwa sinip sai",
+   "pronunciation": "사수와 시닙 사이",
+   "pron_roman": "sa-su-wa si-nip sa-i",
+   "display": "sasuwa sinip sai [sa-su-wa si-nip sa-i]",
+   "sound_changed": true,
+   "meaning_en": "Story 23 · Between Mentor and Newcomer — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "첫 주에 그 동료는 아주 작은 일에도 '제가 할까요?' 하고 물었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "첫 주에 그 동료는 아주 작은 일에도 '제가 할까요?' 하고 물었다."
+    },
+    {
+     "text": "한 번 실수하면 모든 사람이 알게 되는 구조이기 때문이다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "한 번 실수하면 모든 사람이 알게 되는 구조이기 때문이다."
+    },
+    {
+     "text": "먼저 물어볼 사람을 정하라고 권하는 회사가 많다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "먼저 물어볼 사람을 정하라고 권하는 회사가 많다."
+    },
+    {
+     "text": "세대 차이는 결국 말을 거는 방식의 차이일 뿐일 때가 많다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "세대 차이는 결국 말을 거는 방식의 차이일 뿐일 때가 많다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/091_key_sasuwa-sinip-sai.mp3",
+   "audio_bytes": 90956,
+   "audio_seconds": 22.63
+  },
+  {
+   "track_no": 92,
+   "id": "key_slow-092",
+   "kind": "key_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story23",
+   "group_label": "Story 23 · 사수와 신입 사이 — 4 tracks",
+   "hangul": "사수와 신입 사이",
+   "romanization": "sasuwa sinip sai",
+   "pronunciation": "사수와 시닙 사이",
+   "pron_roman": "sa-su-wa si-nip sa-i",
+   "display": "sasuwa sinip sai [sa-su-wa si-nip sa-i]",
+   "sound_changed": true,
+   "meaning_en": "Story 23 · Between Mentor and Newcomer — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "첫 주에 그 동료는 아주 작은 일에도 '제가 할까요?' 하고 물었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "첫 주에 그 동료는 아주 작은 일에도 '제가 할까요?' 하고 물었다."
+    },
+    {
+     "text": "한 번 실수하면 모든 사람이 알게 되는 구조이기 때문이다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "한 번 실수하면 모든 사람이 알게 되는 구조이기 때문이다."
+    },
+    {
+     "text": "먼저 물어볼 사람을 정하라고 권하는 회사가 많다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "먼저 물어볼 사람을 정하라고 권하는 회사가 많다."
+    },
+    {
+     "text": "세대 차이는 결국 말을 거는 방식의 차이일 뿐일 때가 많다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "세대 차이는 결국 말을 거는 방식의 차이일 뿐일 때가 많다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/092_key_slow_sasuwa-sinip-sai.mp3",
+   "audio_bytes": 122156,
+   "audio_seconds": 30.43
+  },
+  {
+   "track_no": 93,
+   "id": "story-093",
+   "kind": "story",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story24",
+   "group_label": "Story 24 · 책을 안 읽는 사람의 독서법 — 4 tracks",
+   "hangul": "책을 안 읽는 사람의 독서법",
+   "romanization": "chaegeul an illeun saramui dokseobeop",
+   "pronunciation": "채글 안 일른 사라믜 독써법",
+   "pron_roman": "chae-geul an il-leun sa-ra-mui dok-sseo-beop",
+   "display": "chaegeul an illeun saramui dokseobeop [chae-geul an il-leun sa-ra-mui dok-sseo-beop]",
+   "sound_changed": true,
+   "meaning_en": "Story 24 · A Non-Reader's Guide to Reading — full text (natural speed)",
+   "detail_en": "full text · 143 words · natural +0%",
+   "segments": [
+    {
+     "text": "나는 책을 많이 읽는 편이 아니다. 한 달에 두 권 읽으면 잘 읽은 달이라고 말할 정도다. 그런데 요즘은 독서 모임에 나가거나, 읽은 책을 정리해 두는 것이 습관이 되었다. 예전에는 책을 사 놓고도 첫 장을 넘기지 못하는 날이 많았다. 잘 읽어야 한다는 부담이 컸기 때문이다. 지금은 다르다. 읽다가 재미가 없으면 덮어 두고, 다음 달에 다시 펴 본다. 책을 덮어 둔 곳에는 작은 종이를 끼워 두는데, 그 종이가 높아질수록 오히려 다시 펴 볼 마음이 생긴다. '끝까지 읽어야 한다'는 규칙을 버리니 책을 더 많이 읽게 되었다. 독서 모임에 가면 나와 전혀 다른 사람이 같은 책을 어떻게 읽었는지 알 수 있어서 좋다. 내가 지나친 문장을 누군가는 오래 붙들고 있고, 내가 오래 머문 부분을 누군가는 그냥 지나친다. 같은 책을 읽어도 사람마다 밑줄 긋는 곳이 다르다는 것이 신기하다. 책은 많이 읽는 것보다, 한 줄이라도 내 것으로 만드는 일이 중요하다고 생각한다. 오늘도 나는 열 쪽을 읽고 덮을 것이다. 그것으로 충분하다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "나는 책을 많이 읽는 편이 아니다. 한 달에 두 권 읽으면 잘 읽은 달이라고 말할 정도다. 그런데 요즘은 독서 모임에 나가거나, 읽은 책을 정리해 두는 것이 습관이 되었다. 예전에는 책을 사 놓고도 첫 장을 넘기지 못하는 날이 많았다. 잘 읽어야 한다는 부담이 컸기 때문이다. 지금은 다르다. 읽다가 재미가 없으면 덮어 두고, 다음 달에 다시 펴 본다. 책을 덮어 둔 곳에는 작은 종이를 끼워 두는데, 그 종이가 높아질수록 오히려 다시 펴 볼 마음이 생긴다. '끝까지 읽어야 한다'는 규칙을 버리니 책을 더 많이 읽게 되었다. 독서 모임에 가면 나와 전혀 다른 사람이 같은 책을 어떻게 읽었는지 알 수 있어서 좋다. 내가 지나친 문장을 누군가는 오래 붙들고 있고, 내가 오래 머문 부분을 누군가는 그냥 지나친다. 같은 책을 읽어도 사람마다 밑줄 긋는 곳이 다르다는 것이 신기하다. 책은 많이 읽는 것보다, 한 줄이라도 내 것으로 만드는 일이 중요하다고 생각한다. 오늘도 나는 열 쪽을 읽고 덮을 것이다. 그것으로 충분하다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/093_story_chaegeul-an-illeun-saramui-dokseobeop.mp3",
+   "audio_bytes": 451872,
+   "audio_seconds": 75.31
+  },
+  {
+   "track_no": 94,
+   "id": "story_slow-094",
+   "kind": "story_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story24",
+   "group_label": "Story 24 · 책을 안 읽는 사람의 독서법 — 4 tracks",
+   "hangul": "책을 안 읽는 사람의 독서법",
+   "romanization": "chaegeul an illeun saramui dokseobeop",
+   "pronunciation": "채글 안 일른 사라믜 독써법",
+   "pron_roman": "chae-geul an il-leun sa-ra-mui dok-sseo-beop",
+   "display": "chaegeul an illeun saramui dokseobeop [chae-geul an il-leun sa-ra-mui dok-sseo-beop]",
+   "sound_changed": true,
+   "meaning_en": "Story 24 · A Non-Reader's Guide to Reading — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "나는 책을 많이 읽는 편이 아니다. 한 달에 두 권 읽으면 잘 읽은 달이라고 말할 정도다. 그런데 요즘은 독서 모임에 나가거나, 읽은 책을 정리해 두는 것이 습관이 되었다. 예전에는 책을 사 놓고도 첫 장을 넘기지 못하는 날이 많았다. 잘 읽어야 한다는 부담이 컸기 때문이다. 지금은 다르다. 읽다가 재미가 없으면 덮어 두고, 다음 달에 다시 펴 본다. 책을 덮어 둔 곳에는 작은 종이를 끼워 두는데, 그 종이가 높아질수록 오히려 다시 펴 볼 마음이 생긴다. '끝까지 읽어야 한다'는 규칙을 버리니 책을 더 많이 읽게 되었다. 독서 모임에 가면 나와 전혀 다른 사람이 같은 책을 어떻게 읽었는지 알 수 있어서 좋다. 내가 지나친 문장을 누군가는 오래 붙들고 있고, 내가 오래 머문 부분을 누군가는 그냥 지나친다. 같은 책을 읽어도 사람마다 밑줄 긋는 곳이 다르다는 것이 신기하다. 책은 많이 읽는 것보다, 한 줄이라도 내 것으로 만드는 일이 중요하다고 생각한다. 오늘도 나는 열 쪽을 읽고 덮을 것이다. 그것으로 충분하다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "나는 책을 많이 읽는 편이 아니다. 한 달에 두 권 읽으면 잘 읽은 달이라고 말할 정도다. 그런데 요즘은 독서 모임에 나가거나, 읽은 책을 정리해 두는 것이 습관이 되었다. 예전에는 책을 사 놓고도 첫 장을 넘기지 못하는 날이 많았다. 잘 읽어야 한다는 부담이 컸기 때문이다. 지금은 다르다. 읽다가 재미가 없으면 덮어 두고, 다음 달에 다시 펴 본다. 책을 덮어 둔 곳에는 작은 종이를 끼워 두는데, 그 종이가 높아질수록 오히려 다시 펴 볼 마음이 생긴다. '끝까지 읽어야 한다'는 규칙을 버리니 책을 더 많이 읽게 되었다. 독서 모임에 가면 나와 전혀 다른 사람이 같은 책을 어떻게 읽었는지 알 수 있어서 좋다. 내가 지나친 문장을 누군가는 오래 붙들고 있고, 내가 오래 머문 부분을 누군가는 그냥 지나친다. 같은 책을 읽어도 사람마다 밑줄 긋는 곳이 다르다는 것이 신기하다. 책은 많이 읽는 것보다, 한 줄이라도 내 것으로 만드는 일이 중요하다고 생각한다. 오늘도 나는 열 쪽을 읽고 덮을 것이다. 그것으로 충분하다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/094_story_slow_chaegeul-an-illeun-saramui-dokseobeop.mp3",
+   "audio_bytes": 627840,
+   "audio_seconds": 104.64
+  },
+  {
+   "track_no": 95,
+   "id": "key-095",
+   "kind": "key",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story24",
+   "group_label": "Story 24 · 책을 안 읽는 사람의 독서법 — 4 tracks",
+   "hangul": "책을 안 읽는 사람의 독서법",
+   "romanization": "chaegeul an illeun saramui dokseobeop",
+   "pronunciation": "채글 안 일른 사라믜 독써법",
+   "pron_roman": "chae-geul an il-leun sa-ra-mui dok-sseo-beop",
+   "display": "chaegeul an illeun saramui dokseobeop [chae-geul an il-leun sa-ra-mui dok-sseo-beop]",
+   "sound_changed": true,
+   "meaning_en": "Story 24 · A Non-Reader's Guide to Reading — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "나는 책을 많이 읽는 편이 아니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "나는 책을 많이 읽는 편이 아니다."
+    },
+    {
+     "text": "잘 읽어야 한다는 부담이 컸기 때문이다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "잘 읽어야 한다는 부담이 컸기 때문이다."
+    },
+    {
+     "text": "'끝까지 읽어야 한다'는 규칙을 버리니 오히려 책을 더 많이 읽게 되었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "'끝까지 읽어야 한다'는 규칙을 버리니 오히려 책을 더 많이 읽게 되었다."
+    },
+    {
+     "text": "한 줄이라도 내 것으로 만드는 일이 중요하다고 생각한다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "한 줄이라도 내 것으로 만드는 일이 중요하다고 생각한다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/095_key_chaegeul-an-illeun-saramui-dokseobeop.mp3",
+   "audio_bytes": 82796,
+   "audio_seconds": 20.59
+  },
+  {
+   "track_no": 96,
+   "id": "key_slow-096",
+   "kind": "key_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story24",
+   "group_label": "Story 24 · 책을 안 읽는 사람의 독서법 — 4 tracks",
+   "hangul": "책을 안 읽는 사람의 독서법",
+   "romanization": "chaegeul an illeun saramui dokseobeop",
+   "pronunciation": "채글 안 일른 사라믜 독써법",
+   "pron_roman": "chae-geul an il-leun sa-ra-mui dok-sseo-beop",
+   "display": "chaegeul an illeun saramui dokseobeop [chae-geul an il-leun sa-ra-mui dok-sseo-beop]",
+   "sound_changed": true,
+   "meaning_en": "Story 24 · A Non-Reader's Guide to Reading — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "나는 책을 많이 읽는 편이 아니다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "나는 책을 많이 읽는 편이 아니다."
+    },
+    {
+     "text": "잘 읽어야 한다는 부담이 컸기 때문이다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "잘 읽어야 한다는 부담이 컸기 때문이다."
+    },
+    {
+     "text": "'끝까지 읽어야 한다'는 규칙을 버리니 오히려 책을 더 많이 읽게 되었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "'끝까지 읽어야 한다'는 규칙을 버리니 오히려 책을 더 많이 읽게 되었다."
+    },
+    {
+     "text": "한 줄이라도 내 것으로 만드는 일이 중요하다고 생각한다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "한 줄이라도 내 것으로 만드는 일이 중요하다고 생각한다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/096_key_slow_chaegeul-an-illeun-saramui-dokseobeop.mp3",
+   "audio_bytes": 110828,
+   "audio_seconds": 27.6
+  },
+  {
+   "track_no": 97,
+   "id": "story-097",
+   "kind": "story",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story25",
+   "group_label": "Story 25 · 알림을 꺼 본 일주일 — 4 tracks",
+   "hangul": "알림을 꺼 본 일주일",
+   "romanization": "allimeul kkeo bon iljuil",
+   "pronunciation": "알리믈 꺼 본 일주일",
+   "pron_roman": "al-li-meul kkeo bon il-ju-il",
+   "display": "allimeul kkeo bon iljuil [al-li-meul kkeo bon il-ju-il]",
+   "sound_changed": true,
+   "meaning_en": "Story 25 · One Week With Notifications Off — full text (natural speed)",
+   "detail_en": "full text · 128 words · natural +0%",
+   "segments": [
+    {
+     "text": "지난주에 나는 휴대폰의 모든 알림을 꺼 보았다. 문자 몇 개를 빼고는 아무런 소리도 나지 않게 해 두었다. 알림 소리가 하나도 나지 않으니 처음에는 오히려 휴대폰이 고장 난 것처럼 느껴졌다. 처음 하루는 무언가를 놓칠 것 같아 자꾸 화면을 들여다보았다. 이틀이 지나자 생각보다 많은 것이 달라졌다. 알림이 없는데도 할 일은 다 하고 있었다. 일이 밀리지도 않았고, 대답이 늦어서 문제가 된 적도 없었다. 오히려 화면을 보는 시간이 줄고, 저녁에 책을 펴는 시간이 늘었다. 꺼야 할 것은 기계가 아니라 습관이었다는 생각이 들었다. 물론 완벽하지는 않았다. 중요한 연락을 놓칠까 봐 몇 번이고 다시 알림을 켜려고 손이 갔다. 그럴 때마다 나는 '정말 급하면 전화가 올 것이다' 하고 마음을 다잡았다. 일주일 뒤 알림을 다시 켰지만, 예전처럼 모든 알림을 켜지는 않았다. 내가 고른 것만 나에게 말을 걸게 바꾸었다. 작은 변화였지만, 하루의 리듬이 조금 달라진 것 같다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "지난주에 나는 휴대폰의 모든 알림을 꺼 보았다. 문자 몇 개를 빼고는 아무런 소리도 나지 않게 해 두었다. 알림 소리가 하나도 나지 않으니 처음에는 오히려 휴대폰이 고장 난 것처럼 느껴졌다. 처음 하루는 무언가를 놓칠 것 같아 자꾸 화면을 들여다보았다. 이틀이 지나자 생각보다 많은 것이 달라졌다. 알림이 없는데도 할 일은 다 하고 있었다. 일이 밀리지도 않았고, 대답이 늦어서 문제가 된 적도 없었다. 오히려 화면을 보는 시간이 줄고, 저녁에 책을 펴는 시간이 늘었다. 꺼야 할 것은 기계가 아니라 습관이었다는 생각이 들었다. 물론 완벽하지는 않았다. 중요한 연락을 놓칠까 봐 몇 번이고 다시 알림을 켜려고 손이 갔다. 그럴 때마다 나는 '정말 급하면 전화가 올 것이다' 하고 마음을 다잡았다. 일주일 뒤 알림을 다시 켰지만, 예전처럼 모든 알림을 켜지는 않았다. 내가 고른 것만 나에게 말을 걸게 바꾸었다. 작은 변화였지만, 하루의 리듬이 조금 달라진 것 같다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/097_story_allimeul-kkeo-bon-iljuil.mp3",
+   "audio_bytes": 428112,
+   "audio_seconds": 71.35
+  },
+  {
+   "track_no": 98,
+   "id": "story_slow-098",
+   "kind": "story_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story25",
+   "group_label": "Story 25 · 알림을 꺼 본 일주일 — 4 tracks",
+   "hangul": "알림을 꺼 본 일주일",
+   "romanization": "allimeul kkeo bon iljuil",
+   "pronunciation": "알리믈 꺼 본 일주일",
+   "pron_roman": "al-li-meul kkeo bon il-ju-il",
+   "display": "allimeul kkeo bon iljuil [al-li-meul kkeo bon il-ju-il]",
+   "sound_changed": true,
+   "meaning_en": "Story 25 · One Week With Notifications Off — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "지난주에 나는 휴대폰의 모든 알림을 꺼 보았다. 문자 몇 개를 빼고는 아무런 소리도 나지 않게 해 두었다. 알림 소리가 하나도 나지 않으니 처음에는 오히려 휴대폰이 고장 난 것처럼 느껴졌다. 처음 하루는 무언가를 놓칠 것 같아 자꾸 화면을 들여다보았다. 이틀이 지나자 생각보다 많은 것이 달라졌다. 알림이 없는데도 할 일은 다 하고 있었다. 일이 밀리지도 않았고, 대답이 늦어서 문제가 된 적도 없었다. 오히려 화면을 보는 시간이 줄고, 저녁에 책을 펴는 시간이 늘었다. 꺼야 할 것은 기계가 아니라 습관이었다는 생각이 들었다. 물론 완벽하지는 않았다. 중요한 연락을 놓칠까 봐 몇 번이고 다시 알림을 켜려고 손이 갔다. 그럴 때마다 나는 '정말 급하면 전화가 올 것이다' 하고 마음을 다잡았다. 일주일 뒤 알림을 다시 켰지만, 예전처럼 모든 알림을 켜지는 않았다. 내가 고른 것만 나에게 말을 걸게 바꾸었다. 작은 변화였지만, 하루의 리듬이 조금 달라진 것 같다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "지난주에 나는 휴대폰의 모든 알림을 꺼 보았다. 문자 몇 개를 빼고는 아무런 소리도 나지 않게 해 두었다. 알림 소리가 하나도 나지 않으니 처음에는 오히려 휴대폰이 고장 난 것처럼 느껴졌다. 처음 하루는 무언가를 놓칠 것 같아 자꾸 화면을 들여다보았다. 이틀이 지나자 생각보다 많은 것이 달라졌다. 알림이 없는데도 할 일은 다 하고 있었다. 일이 밀리지도 않았고, 대답이 늦어서 문제가 된 적도 없었다. 오히려 화면을 보는 시간이 줄고, 저녁에 책을 펴는 시간이 늘었다. 꺼야 할 것은 기계가 아니라 습관이었다는 생각이 들었다. 물론 완벽하지는 않았다. 중요한 연락을 놓칠까 봐 몇 번이고 다시 알림을 켜려고 손이 갔다. 그럴 때마다 나는 '정말 급하면 전화가 올 것이다' 하고 마음을 다잡았다. 일주일 뒤 알림을 다시 켰지만, 예전처럼 모든 알림을 켜지는 않았다. 내가 고른 것만 나에게 말을 걸게 바꾸었다. 작은 변화였지만, 하루의 리듬이 조금 달라진 것 같다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/098_story_slow_allimeul-kkeo-bon-iljuil.mp3",
+   "audio_bytes": 486000,
+   "audio_seconds": 81.0
+  },
+  {
+   "track_no": 99,
+   "id": "key-099",
+   "kind": "key",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story25",
+   "group_label": "Story 25 · 알림을 꺼 본 일주일 — 4 tracks",
+   "hangul": "알림을 꺼 본 일주일",
+   "romanization": "allimeul kkeo bon iljuil",
+   "pronunciation": "알리믈 꺼 본 일주일",
+   "pron_roman": "al-li-meul kkeo bon il-ju-il",
+   "display": "allimeul kkeo bon iljuil [al-li-meul kkeo bon il-ju-il]",
+   "sound_changed": true,
+   "meaning_en": "Story 25 · One Week With Notifications Off — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "지난주에 나는 휴대폰의 모든 알림을 꺼 보았다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "지난주에 나는 휴대폰의 모든 알림을 꺼 보았다."
+    },
+    {
+     "text": "알림이 없는데도 할 일은 다 하고 있었다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "알림이 없는데도 할 일은 다 하고 있었다."
+    },
+    {
+     "text": "꺼야 할 것은 기계가 아니라 습관이었다는 생각이 들었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "꺼야 할 것은 기계가 아니라 습관이었다는 생각이 들었다."
+    },
+    {
+     "text": "내가 고른 것만 나에게 말을 걸게 바꾸었다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "내가 고른 것만 나에게 말을 걸게 바꾸었다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/099_key_allimeul-kkeo-bon-iljuil.mp3",
+   "audio_bytes": 79628,
+   "audio_seconds": 19.8
+  },
+  {
+   "track_no": 100,
+   "id": "key_slow-100",
+   "kind": "key_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story25",
+   "group_label": "Story 25 · 알림을 꺼 본 일주일 — 4 tracks",
+   "hangul": "알림을 꺼 본 일주일",
+   "romanization": "allimeul kkeo bon iljuil",
+   "pronunciation": "알리믈 꺼 본 일주일",
+   "pron_roman": "al-li-meul kkeo bon il-ju-il",
+   "display": "allimeul kkeo bon iljuil [al-li-meul kkeo bon il-ju-il]",
+   "sound_changed": true,
+   "meaning_en": "Story 25 · One Week With Notifications Off — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "지난주에 나는 휴대폰의 모든 알림을 꺼 보았다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "지난주에 나는 휴대폰의 모든 알림을 꺼 보았다."
+    },
+    {
+     "text": "알림이 없는데도 할 일은 다 하고 있었다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "알림이 없는데도 할 일은 다 하고 있었다."
+    },
+    {
+     "text": "꺼야 할 것은 기계가 아니라 습관이었다는 생각이 들었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "꺼야 할 것은 기계가 아니라 습관이었다는 생각이 들었다."
+    },
+    {
+     "text": "내가 고른 것만 나에게 말을 걸게 바꾸었다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "내가 고른 것만 나에게 말을 걸게 바꾸었다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/100_key_slow_allimeul-kkeo-bon-iljuil.mp3",
+   "audio_bytes": 106316,
+   "audio_seconds": 26.47
+  },
+  {
+   "track_no": 101,
+   "id": "story-101",
+   "kind": "story",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story26",
+   "group_label": "Story 26 · 새벽 시장을 지키는 사람 — 4 tracks",
+   "hangul": "새벽 시장을 지키는 사람",
+   "romanization": "saebyeok sijangeul jikineun saram",
+   "pronunciation": "새벽 시장을 지키는 사람",
+   "pron_roman": "sae-byeok si-jang-eul ji-ki-neun sa-ram",
+   "display": "saebyeok sijangeul jikineun saram",
+   "sound_changed": false,
+   "meaning_en": "Story 26 · The Person Who Keeps the Dawn Market — full text (natural speed)",
+   "detail_en": "full text · 135 words · natural +0%",
+   "segments": [
+    {
+     "text": "새벽 네 시, 아직 어두운 시장 골목에서 한 사람을 만났다. 이 시장에서 이십 년째 과일 가게를 하는 김 씨는 하루 중에서 이 시간이 제일 좋다고 했다. \"사람들은 제가 새벽에 일하는 걸 힘들다고 하는데, 사실 제일 조용한 시간이에요. 손님이 오기 전에 상을 정리하면서 오늘 하루를 미리 그려 보거든요.\" 김 씨는 요즘 변화도 체감한다고 했다. 큰 가게에서 새벽 배송이 시작되면서, 시장을 찾는 젊은 손님이 확 줄었기 때문이다. \"그래도 우리 시장에는 얼굴이 있어요. 누가 오늘 뭐가 좋은지 다 알죠.\" 그는 시장만의 장점도 믿고 있었다. 오늘 아침에 들어온 과일을 눈으로 보고 고를 수 있다는 것, 그리고 단골의 취향을 기억한다는 것이다. 인터뷰를 마치고 나오는 길에, 골목마다 불이 하나씩 켜지는 것이 보였다. 김 씨의 말이 떠올랐다. \"아침에 누가 제일 먼저 문을 여는지 보면, 그 동네가 어떤 곳인지 알 수 있어요.\" 골목의 불빛은 그가 이십 년 동안 먼저 켜 온 시간이기도 했다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "새벽 네 시, 아직 어두운 시장 골목에서 한 사람을 만났다. 이 시장에서 이십 년째 과일 가게를 하는 김 씨는 하루 중에서 이 시간이 제일 좋다고 했다. \"사람들은 제가 새벽에 일하는 걸 힘들다고 하는데, 사실 제일 조용한 시간이에요. 손님이 오기 전에 상을 정리하면서 오늘 하루를 미리 그려 보거든요.\" 김 씨는 요즘 변화도 체감한다고 했다. 큰 가게에서 새벽 배송이 시작되면서, 시장을 찾는 젊은 손님이 확 줄었기 때문이다. \"그래도 우리 시장에는 얼굴이 있어요. 누가 오늘 뭐가 좋은지 다 알죠.\" 그는 시장만의 장점도 믿고 있었다. 오늘 아침에 들어온 과일을 눈으로 보고 고를 수 있다는 것, 그리고 단골의 취향을 기억한다는 것이다. 인터뷰를 마치고 나오는 길에, 골목마다 불이 하나씩 켜지는 것이 보였다. 김 씨의 말이 떠올랐다. \"아침에 누가 제일 먼저 문을 여는지 보면, 그 동네가 어떤 곳인지 알 수 있어요.\" 골목의 불빛은 그가 이십 년 동안 먼저 켜 온 시간이기도 했다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/101_story_saebyeok-sijangeul-jikineun-saram.mp3",
+   "audio_bytes": 291600,
+   "audio_seconds": 48.6
+  },
+  {
+   "track_no": 102,
+   "id": "story_slow-102",
+   "kind": "story_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story26",
+   "group_label": "Story 26 · 새벽 시장을 지키는 사람 — 4 tracks",
+   "hangul": "새벽 시장을 지키는 사람",
+   "romanization": "saebyeok sijangeul jikineun saram",
+   "pronunciation": "새벽 시장을 지키는 사람",
+   "pron_roman": "sae-byeok si-jang-eul ji-ki-neun sa-ram",
+   "display": "saebyeok sijangeul jikineun saram",
+   "sound_changed": false,
+   "meaning_en": "Story 26 · The Person Who Keeps the Dawn Market — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "새벽 네 시, 아직 어두운 시장 골목에서 한 사람을 만났다. 이 시장에서 이십 년째 과일 가게를 하는 김 씨는 하루 중에서 이 시간이 제일 좋다고 했다. \"사람들은 제가 새벽에 일하는 걸 힘들다고 하는데, 사실 제일 조용한 시간이에요. 손님이 오기 전에 상을 정리하면서 오늘 하루를 미리 그려 보거든요.\" 김 씨는 요즘 변화도 체감한다고 했다. 큰 가게에서 새벽 배송이 시작되면서, 시장을 찾는 젊은 손님이 확 줄었기 때문이다. \"그래도 우리 시장에는 얼굴이 있어요. 누가 오늘 뭐가 좋은지 다 알죠.\" 그는 시장만의 장점도 믿고 있었다. 오늘 아침에 들어온 과일을 눈으로 보고 고를 수 있다는 것, 그리고 단골의 취향을 기억한다는 것이다. 인터뷰를 마치고 나오는 길에, 골목마다 불이 하나씩 켜지는 것이 보였다. 김 씨의 말이 떠올랐다. \"아침에 누가 제일 먼저 문을 여는지 보면, 그 동네가 어떤 곳인지 알 수 있어요.\" 골목의 불빛은 그가 이십 년 동안 먼저 켜 온 시간이기도 했다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "새벽 네 시, 아직 어두운 시장 골목에서 한 사람을 만났다. 이 시장에서 이십 년째 과일 가게를 하는 김 씨는 하루 중에서 이 시간이 제일 좋다고 했다. \"사람들은 제가 새벽에 일하는 걸 힘들다고 하는데, 사실 제일 조용한 시간이에요. 손님이 오기 전에 상을 정리하면서 오늘 하루를 미리 그려 보거든요.\" 김 씨는 요즘 변화도 체감한다고 했다. 큰 가게에서 새벽 배송이 시작되면서, 시장을 찾는 젊은 손님이 확 줄었기 때문이다. \"그래도 우리 시장에는 얼굴이 있어요. 누가 오늘 뭐가 좋은지 다 알죠.\" 그는 시장만의 장점도 믿고 있었다. 오늘 아침에 들어온 과일을 눈으로 보고 고를 수 있다는 것, 그리고 단골의 취향을 기억한다는 것이다. 인터뷰를 마치고 나오는 길에, 골목마다 불이 하나씩 켜지는 것이 보였다. 김 씨의 말이 떠올랐다. \"아침에 누가 제일 먼저 문을 여는지 보면, 그 동네가 어떤 곳인지 알 수 있어요.\" 골목의 불빛은 그가 이십 년 동안 먼저 켜 온 시간이기도 했다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/102_story_slow_saebyeok-sijangeul-jikineun-saram.mp3",
+   "audio_bytes": 219600,
+   "audio_seconds": 36.6
+  },
+  {
+   "track_no": 103,
+   "id": "key-103",
+   "kind": "key",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story26",
+   "group_label": "Story 26 · 새벽 시장을 지키는 사람 — 4 tracks",
+   "hangul": "새벽 시장을 지키는 사람",
+   "romanization": "saebyeok sijangeul jikineun saram",
+   "pronunciation": "새벽 시장을 지키는 사람",
+   "pron_roman": "sae-byeok si-jang-eul ji-ki-neun sa-ram",
+   "display": "saebyeok sijangeul jikineun saram",
+   "sound_changed": false,
+   "meaning_en": "Story 26 · The Person Who Keeps the Dawn Market — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "이 시장에서 이십 년째 과일 가게를 하는 김 씨는 하루 중에서 이 시간이 제일 좋다고 했다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "이 시장에서 이십 년째 과일 가게를 하는 김 씨는 하루 중에서 이 시간이 제일 좋다고 했다."
+    },
+    {
+     "text": "사람들은 제가 새벽에 일하는 걸 힘들다고 하는데, 사실 제일 조용한 시간이에요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "사람들은 제가 새벽에 일하는 걸 힘들다고 하는데, 사실 제일 조용한 시간이에요."
+    },
+    {
+     "text": "큰 가게에서 새벽 배송이 시작되면서, 시장을 찾는 젊은 손님이 확 줄었기 때문이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "큰 가게에서 새벽 배송이 시작되면서, 시장을 찾는 젊은 손님이 확 줄었기 때문이다."
+    },
+    {
+     "text": "아침에 누가 제일 먼저 문을 여는지 보면, 그 동네가 어떤 곳인지 알 수 있어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "아침에 누가 제일 먼저 문을 여는지 보면, 그 동네가 어떤 곳인지 알 수 있어요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/103_key_saebyeok-sijangeul-jikineun-saram.mp3",
+   "audio_bytes": 118700,
+   "audio_seconds": 29.57
+  },
+  {
+   "track_no": 104,
+   "id": "key_slow-104",
+   "kind": "key_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story26",
+   "group_label": "Story 26 · 새벽 시장을 지키는 사람 — 4 tracks",
+   "hangul": "새벽 시장을 지키는 사람",
+   "romanization": "saebyeok sijangeul jikineun saram",
+   "pronunciation": "새벽 시장을 지키는 사람",
+   "pron_roman": "sae-byeok si-jang-eul ji-ki-neun sa-ram",
+   "display": "saebyeok sijangeul jikineun saram",
+   "sound_changed": false,
+   "meaning_en": "Story 26 · The Person Who Keeps the Dawn Market — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "이 시장에서 이십 년째 과일 가게를 하는 김 씨는 하루 중에서 이 시간이 제일 좋다고 했다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "이 시장에서 이십 년째 과일 가게를 하는 김 씨는 하루 중에서 이 시간이 제일 좋다고 했다."
+    },
+    {
+     "text": "사람들은 제가 새벽에 일하는 걸 힘들다고 하는데, 사실 제일 조용한 시간이에요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "사람들은 제가 새벽에 일하는 걸 힘들다고 하는데, 사실 제일 조용한 시간이에요."
+    },
+    {
+     "text": "큰 가게에서 새벽 배송이 시작되면서, 시장을 찾는 젊은 손님이 확 줄었기 때문이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "큰 가게에서 새벽 배송이 시작되면서, 시장을 찾는 젊은 손님이 확 줄었기 때문이다."
+    },
+    {
+     "text": "아침에 누가 제일 먼저 문을 여는지 보면, 그 동네가 어떤 곳인지 알 수 있어요.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "아침에 누가 제일 먼저 문을 여는지 보면, 그 동네가 어떤 곳인지 알 수 있어요."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/104_key_slow_saebyeok-sijangeul-jikineun-saram.mp3",
+   "audio_bytes": 160748,
+   "audio_seconds": 40.08
+  },
+  {
+   "track_no": 105,
+   "id": "story-105",
+   "kind": "story",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story27",
+   "group_label": "Story 27 · 동네 도서관, 밤 10시까지 연다 — 4 tracks",
+   "hangul": "동네 도서관, 밤 10시까지 연다",
+   "romanization": "dongne doseogwan, bam 10sikkaji yeonda",
+   "pronunciation": "동네 도서관, 밤 10시까지 연다",
+   "pron_roman": "dong-ne do-seo-gwan, bam 10si-kka-ji yeon-da",
+   "display": "dongne doseogwan, bam 10sikkaji yeonda",
+   "sound_changed": false,
+   "meaning_en": "Story 27 · Neighborhood Library to Stay Open Until 10 p.m. — full text (natural speed)",
+   "detail_en": "full text · 126 words · natural +0%",
+   "segments": [
+    {
+     "text": "동네 도서관, 밤 10시까지 연다 우리 동네 도서관이 다음 달부터 밤 열 시까지 문을 연다. 도서관 측은 직장인과 학생들이 저녁에 이용할 시간이 부족하다는 요청을 받아들여, 월요일부터 금요일까지 운영 시간을 두 시간 늘리기로 했다. 도서관 측에 따르면, 지난해 저녁 시간대 이용자는 오전의 절반에도 미치지 못했다. 그런데도 이용자 설문에서는 \"밤에도 열었으면 좋겠다\"는 의견이 가장 많았다. 도서관 측은 저녁 시간대에 책을 빌리는 사람보다 공부나 독서를 위해 머무는 사람이 많아질 것으로 기대하고 있다. 밤 운영은 시범적으로 세 달 동안 해 보고, 이용자 수에 따라 계속할지 결정한다. 다만 안전을 위해 밤 여덟 시 이후에는 정문 하나만 열고, 야간 당직 직원 한 명이 남는다. 또한 밤에는 도서관 앞 길의 가로등을 모두 켜고, 늦게 귀가하는 이용자에게 안내 문자를 보낼 예정이다. 도서관 관계자는 \"저녁에 책을 읽고 싶은 분들이 편하게 오실 수 있도록 준비하겠다\"고 말했다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "동네 도서관, 밤 10시까지 연다 우리 동네 도서관이 다음 달부터 밤 열 시까지 문을 연다. 도서관 측은 직장인과 학생들이 저녁에 이용할 시간이 부족하다는 요청을 받아들여, 월요일부터 금요일까지 운영 시간을 두 시간 늘리기로 했다. 도서관 측에 따르면, 지난해 저녁 시간대 이용자는 오전의 절반에도 미치지 못했다. 그런데도 이용자 설문에서는 \"밤에도 열었으면 좋겠다\"는 의견이 가장 많았다. 도서관 측은 저녁 시간대에 책을 빌리는 사람보다 공부나 독서를 위해 머무는 사람이 많아질 것으로 기대하고 있다. 밤 운영은 시범적으로 세 달 동안 해 보고, 이용자 수에 따라 계속할지 결정한다. 다만 안전을 위해 밤 여덟 시 이후에는 정문 하나만 열고, 야간 당직 직원 한 명이 남는다. 또한 밤에는 도서관 앞 길의 가로등을 모두 켜고, 늦게 귀가하는 이용자에게 안내 문자를 보낼 예정이다. 도서관 관계자는 \"저녁에 책을 읽고 싶은 분들이 편하게 오실 수 있도록 준비하겠다\"고 말했다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/105_story_dongne-doseogwan-bam-10sikkaji-yeonda.mp3",
+   "audio_bytes": 406944,
+   "audio_seconds": 67.82
+  },
+  {
+   "track_no": 106,
+   "id": "story_slow-106",
+   "kind": "story_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story27",
+   "group_label": "Story 27 · 동네 도서관, 밤 10시까지 연다 — 4 tracks",
+   "hangul": "동네 도서관, 밤 10시까지 연다",
+   "romanization": "dongne doseogwan, bam 10sikkaji yeonda",
+   "pronunciation": "동네 도서관, 밤 10시까지 연다",
+   "pron_roman": "dong-ne do-seo-gwan, bam 10si-kka-ji yeon-da",
+   "display": "dongne doseogwan, bam 10sikkaji yeonda",
+   "sound_changed": false,
+   "meaning_en": "Story 27 · Neighborhood Library to Stay Open Until 10 p.m. — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "동네 도서관, 밤 10시까지 연다 우리 동네 도서관이 다음 달부터 밤 열 시까지 문을 연다. 도서관 측은 직장인과 학생들이 저녁에 이용할 시간이 부족하다는 요청을 받아들여, 월요일부터 금요일까지 운영 시간을 두 시간 늘리기로 했다. 도서관 측에 따르면, 지난해 저녁 시간대 이용자는 오전의 절반에도 미치지 못했다. 그런데도 이용자 설문에서는 \"밤에도 열었으면 좋겠다\"는 의견이 가장 많았다. 도서관 측은 저녁 시간대에 책을 빌리는 사람보다 공부나 독서를 위해 머무는 사람이 많아질 것으로 기대하고 있다. 밤 운영은 시범적으로 세 달 동안 해 보고, 이용자 수에 따라 계속할지 결정한다. 다만 안전을 위해 밤 여덟 시 이후에는 정문 하나만 열고, 야간 당직 직원 한 명이 남는다. 또한 밤에는 도서관 앞 길의 가로등을 모두 켜고, 늦게 귀가하는 이용자에게 안내 문자를 보낼 예정이다. 도서관 관계자는 \"저녁에 책을 읽고 싶은 분들이 편하게 오실 수 있도록 준비하겠다\"고 말했다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "동네 도서관, 밤 10시까지 연다 우리 동네 도서관이 다음 달부터 밤 열 시까지 문을 연다. 도서관 측은 직장인과 학생들이 저녁에 이용할 시간이 부족하다는 요청을 받아들여, 월요일부터 금요일까지 운영 시간을 두 시간 늘리기로 했다. 도서관 측에 따르면, 지난해 저녁 시간대 이용자는 오전의 절반에도 미치지 못했다. 그런데도 이용자 설문에서는 \"밤에도 열었으면 좋겠다\"는 의견이 가장 많았다. 도서관 측은 저녁 시간대에 책을 빌리는 사람보다 공부나 독서를 위해 머무는 사람이 많아질 것으로 기대하고 있다. 밤 운영은 시범적으로 세 달 동안 해 보고, 이용자 수에 따라 계속할지 결정한다. 다만 안전을 위해 밤 여덟 시 이후에는 정문 하나만 열고, 야간 당직 직원 한 명이 남는다. 또한 밤에는 도서관 앞 길의 가로등을 모두 켜고, 늦게 귀가하는 이용자에게 안내 문자를 보낼 예정이다. 도서관 관계자는 \"저녁에 책을 읽고 싶은 분들이 편하게 오실 수 있도록 준비하겠다\"고 말했다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/106_story_slow_dongne-doseogwan-bam-10sikkaji-yeonda.mp3",
+   "audio_bytes": 565344,
+   "audio_seconds": 94.22
+  },
+  {
+   "track_no": 107,
+   "id": "key-107",
+   "kind": "key",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story27",
+   "group_label": "Story 27 · 동네 도서관, 밤 10시까지 연다 — 4 tracks",
+   "hangul": "동네 도서관, 밤 10시까지 연다",
+   "romanization": "dongne doseogwan, bam 10sikkaji yeonda",
+   "pronunciation": "동네 도서관, 밤 10시까지 연다",
+   "pron_roman": "dong-ne do-seo-gwan, bam 10si-kka-ji yeon-da",
+   "display": "dongne doseogwan, bam 10sikkaji yeonda",
+   "sound_changed": false,
+   "meaning_en": "Story 27 · Neighborhood Library to Stay Open Until 10 p.m. — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "우리 동네 도서관이 다음 달부터 밤 열 시까지 문을 연다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "우리 동네 도서관이 다음 달부터 밤 열 시까지 문을 연다."
+    },
+    {
+     "text": "도서관 측에 따르면, 지난해 저녁 시간대 이용자는 오전의 절반에도 미치지 못했다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "도서관 측에 따르면, 지난해 저녁 시간대 이용자는 오전의 절반에도 미치지 못했다."
+    },
+    {
+     "text": "밤 운영은 시범적으로 세 달 동안 해 보고, 이용자 수에 따라 계속할지 결정한다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "밤 운영은 시범적으로 세 달 동안 해 보고, 이용자 수에 따라 계속할지 결정한다."
+    },
+    {
+     "text": "저녁에 책을 읽고 싶은 분들이 편하게 오실 수 있도록 준비하겠다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "저녁에 책을 읽고 싶은 분들이 편하게 오실 수 있도록 준비하겠다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/107_key_dongne-doseogwan-bam-10sikkaji-yeonda.mp3",
+   "audio_bytes": 106124,
+   "audio_seconds": 26.42
+  },
+  {
+   "track_no": 108,
+   "id": "key_slow-108",
+   "kind": "key_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story27",
+   "group_label": "Story 27 · 동네 도서관, 밤 10시까지 연다 — 4 tracks",
+   "hangul": "동네 도서관, 밤 10시까지 연다",
+   "romanization": "dongne doseogwan, bam 10sikkaji yeonda",
+   "pronunciation": "동네 도서관, 밤 10시까지 연다",
+   "pron_roman": "dong-ne do-seo-gwan, bam 10si-kka-ji yeon-da",
+   "display": "dongne doseogwan, bam 10sikkaji yeonda",
+   "sound_changed": false,
+   "meaning_en": "Story 27 · Neighborhood Library to Stay Open Until 10 p.m. — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "우리 동네 도서관이 다음 달부터 밤 열 시까지 문을 연다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "우리 동네 도서관이 다음 달부터 밤 열 시까지 문을 연다."
+    },
+    {
+     "text": "도서관 측에 따르면, 지난해 저녁 시간대 이용자는 오전의 절반에도 미치지 못했다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "도서관 측에 따르면, 지난해 저녁 시간대 이용자는 오전의 절반에도 미치지 못했다."
+    },
+    {
+     "text": "밤 운영은 시범적으로 세 달 동안 해 보고, 이용자 수에 따라 계속할지 결정한다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "밤 운영은 시범적으로 세 달 동안 해 보고, 이용자 수에 따라 계속할지 결정한다."
+    },
+    {
+     "text": "저녁에 책을 읽고 싶은 분들이 편하게 오실 수 있도록 준비하겠다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "저녁에 책을 읽고 싶은 분들이 편하게 오실 수 있도록 준비하겠다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/108_key_slow_dongne-doseogwan-bam-10sikkaji-yeonda.mp3",
+   "audio_bytes": 143180,
+   "audio_seconds": 35.69
+  },
+  {
+   "track_no": 109,
+   "id": "story-109",
+   "kind": "story",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story28",
+   "group_label": "Story 28 · 커피 한 잔의 가격 — 4 tracks",
+   "hangul": "커피 한 잔의 가격",
+   "romanization": "keopi han janui gagyeok",
+   "pronunciation": "커피 한 자늬 가격",
+   "pron_roman": "keo-pi han ja-nui ga-gyeok",
+   "display": "keopi han janui gagyeok [keo-pi han ja-nui ga-gyeok]",
+   "sound_changed": true,
+   "meaning_en": "Story 28 · The Price of One Cup of Coffee — full text (natural speed)",
+   "detail_en": "full text · 130 words · natural +0%",
+   "segments": [
+    {
+     "text": "직장인에게 커피 한 잔은 하루의 시작이다. 그런데 요즘 한 잔에 오천 원이 넘는 커피가 낯설지 않다. 오 년 전만 해도 삼천 원이면 마실 수 있었는데, 지금은 같은 커피가 거의 두 배가 되었다. 작은 카페일수록 값이 오른 폭이 크다는 이야기도 들린다. 가격이 오른 이유는 여러 가지다. 원두 값이 오르고, 인건비와 임대료도 함께 올랐다. 집에서 커피를 내려 마시는 사람이 늘어난 것도 가게 입장에서는 부담이다. 손님이 줄면 가격을 올릴 수밖에 없다. 하지만 비싼 커피가 모두 나쁜 것만은 아니다. 한 잔의 값에 얼마의 시간과 정성이 들어갔는지 생각해 보게 되었기 때문이다. 한 잔을 오래 마시면서 일하는 사람들이 늘어난 것도 비슷한 이유다. 싸게 사 마시던 커피를 줄이고, 좋아하는 가게에서 한 잔을 천천히 마시는 사람도 늘었다. 다음에 커피를 주문할 때, 그 가격표를 한 번쯤 들여다보면 좋겠다. 그 안에는 원두와 사람, 그리고 가게의 하루가 함께 들어 있기 때문이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "직장인에게 커피 한 잔은 하루의 시작이다. 그런데 요즘 한 잔에 오천 원이 넘는 커피가 낯설지 않다. 오 년 전만 해도 삼천 원이면 마실 수 있었는데, 지금은 같은 커피가 거의 두 배가 되었다. 작은 카페일수록 값이 오른 폭이 크다는 이야기도 들린다. 가격이 오른 이유는 여러 가지다. 원두 값이 오르고, 인건비와 임대료도 함께 올랐다. 집에서 커피를 내려 마시는 사람이 늘어난 것도 가게 입장에서는 부담이다. 손님이 줄면 가격을 올릴 수밖에 없다. 하지만 비싼 커피가 모두 나쁜 것만은 아니다. 한 잔의 값에 얼마의 시간과 정성이 들어갔는지 생각해 보게 되었기 때문이다. 한 잔을 오래 마시면서 일하는 사람들이 늘어난 것도 비슷한 이유다. 싸게 사 마시던 커피를 줄이고, 좋아하는 가게에서 한 잔을 천천히 마시는 사람도 늘었다. 다음에 커피를 주문할 때, 그 가격표를 한 번쯤 들여다보면 좋겠다. 그 안에는 원두와 사람, 그리고 가게의 하루가 함께 들어 있기 때문이다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/109_story_keopi-han-janui-gagyeok.mp3",
+   "audio_bytes": 427824,
+   "audio_seconds": 71.3
+  },
+  {
+   "track_no": 110,
+   "id": "story_slow-110",
+   "kind": "story_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story28",
+   "group_label": "Story 28 · 커피 한 잔의 가격 — 4 tracks",
+   "hangul": "커피 한 잔의 가격",
+   "romanization": "keopi han janui gagyeok",
+   "pronunciation": "커피 한 자늬 가격",
+   "pron_roman": "keo-pi han ja-nui ga-gyeok",
+   "display": "keopi han janui gagyeok [keo-pi han ja-nui ga-gyeok]",
+   "sound_changed": true,
+   "meaning_en": "Story 28 · The Price of One Cup of Coffee — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "직장인에게 커피 한 잔은 하루의 시작이다. 그런데 요즘 한 잔에 오천 원이 넘는 커피가 낯설지 않다. 오 년 전만 해도 삼천 원이면 마실 수 있었는데, 지금은 같은 커피가 거의 두 배가 되었다. 작은 카페일수록 값이 오른 폭이 크다는 이야기도 들린다. 가격이 오른 이유는 여러 가지다. 원두 값이 오르고, 인건비와 임대료도 함께 올랐다. 집에서 커피를 내려 마시는 사람이 늘어난 것도 가게 입장에서는 부담이다. 손님이 줄면 가격을 올릴 수밖에 없다. 하지만 비싼 커피가 모두 나쁜 것만은 아니다. 한 잔의 값에 얼마의 시간과 정성이 들어갔는지 생각해 보게 되었기 때문이다. 한 잔을 오래 마시면서 일하는 사람들이 늘어난 것도 비슷한 이유다. 싸게 사 마시던 커피를 줄이고, 좋아하는 가게에서 한 잔을 천천히 마시는 사람도 늘었다. 다음에 커피를 주문할 때, 그 가격표를 한 번쯤 들여다보면 좋겠다. 그 안에는 원두와 사람, 그리고 가게의 하루가 함께 들어 있기 때문이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "직장인에게 커피 한 잔은 하루의 시작이다. 그런데 요즘 한 잔에 오천 원이 넘는 커피가 낯설지 않다. 오 년 전만 해도 삼천 원이면 마실 수 있었는데, 지금은 같은 커피가 거의 두 배가 되었다. 작은 카페일수록 값이 오른 폭이 크다는 이야기도 들린다. 가격이 오른 이유는 여러 가지다. 원두 값이 오르고, 인건비와 임대료도 함께 올랐다. 집에서 커피를 내려 마시는 사람이 늘어난 것도 가게 입장에서는 부담이다. 손님이 줄면 가격을 올릴 수밖에 없다. 하지만 비싼 커피가 모두 나쁜 것만은 아니다. 한 잔의 값에 얼마의 시간과 정성이 들어갔는지 생각해 보게 되었기 때문이다. 한 잔을 오래 마시면서 일하는 사람들이 늘어난 것도 비슷한 이유다. 싸게 사 마시던 커피를 줄이고, 좋아하는 가게에서 한 잔을 천천히 마시는 사람도 늘었다. 다음에 커피를 주문할 때, 그 가격표를 한 번쯤 들여다보면 좋겠다. 그 안에는 원두와 사람, 그리고 가게의 하루가 함께 들어 있기 때문이다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/110_story_slow_keopi-han-janui-gagyeok.mp3",
+   "audio_bytes": 594432,
+   "audio_seconds": 99.07
+  },
+  {
+   "track_no": 111,
+   "id": "key-111",
+   "kind": "key",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story28",
+   "group_label": "Story 28 · 커피 한 잔의 가격 — 4 tracks",
+   "hangul": "커피 한 잔의 가격",
+   "romanization": "keopi han janui gagyeok",
+   "pronunciation": "커피 한 자늬 가격",
+   "pron_roman": "keo-pi han ja-nui ga-gyeok",
+   "display": "keopi han janui gagyeok [keo-pi han ja-nui ga-gyeok]",
+   "sound_changed": true,
+   "meaning_en": "Story 28 · The Price of One Cup of Coffee — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "오 년 전만 해도 삼천 원이면 마실 수 있었는데, 지금은 같은 커피가 거의 두 배가 되었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "오 년 전만 해도 삼천 원이면 마실 수 있었는데, 지금은 같은 커피가 거의 두 배가 되었다."
+    },
+    {
+     "text": "손님이 줄면 가격을 올릴 수밖에 없다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "손님이 줄면 가격을 올릴 수밖에 없다."
+    },
+    {
+     "text": "한 잔의 값에 얼마의 시간과 정성이 들어갔는지 생각해 보게 되었기 때문이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "한 잔의 값에 얼마의 시간과 정성이 들어갔는지 생각해 보게 되었기 때문이다."
+    },
+    {
+     "text": "그 안에는 원두와 사람, 그리고 가게의 하루가 함께 들어 있기 때문이다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "그 안에는 원두와 사람, 그리고 가게의 하루가 함께 들어 있기 때문이다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/111_key_keopi-han-janui-gagyeok.mp3",
+   "audio_bytes": 105164,
+   "audio_seconds": 26.18
+  },
+  {
+   "track_no": 112,
+   "id": "key_slow-112",
+   "kind": "key_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story28",
+   "group_label": "Story 28 · 커피 한 잔의 가격 — 4 tracks",
+   "hangul": "커피 한 잔의 가격",
+   "romanization": "keopi han janui gagyeok",
+   "pronunciation": "커피 한 자늬 가격",
+   "pron_roman": "keo-pi han ja-nui ga-gyeok",
+   "display": "keopi han janui gagyeok [keo-pi han ja-nui ga-gyeok]",
+   "sound_changed": true,
+   "meaning_en": "Story 28 · The Price of One Cup of Coffee — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "오 년 전만 해도 삼천 원이면 마실 수 있었는데, 지금은 같은 커피가 거의 두 배가 되었다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "오 년 전만 해도 삼천 원이면 마실 수 있었는데, 지금은 같은 커피가 거의 두 배가 되었다."
+    },
+    {
+     "text": "손님이 줄면 가격을 올릴 수밖에 없다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "손님이 줄면 가격을 올릴 수밖에 없다."
+    },
+    {
+     "text": "한 잔의 값에 얼마의 시간과 정성이 들어갔는지 생각해 보게 되었기 때문이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "한 잔의 값에 얼마의 시간과 정성이 들어갔는지 생각해 보게 되었기 때문이다."
+    },
+    {
+     "text": "그 안에는 원두와 사람, 그리고 가게의 하루가 함께 들어 있기 때문이다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "그 안에는 원두와 사람, 그리고 가게의 하루가 함께 들어 있기 때문이다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/112_key_slow_keopi-han-janui-gagyeok.mp3",
+   "audio_bytes": 141932,
+   "audio_seconds": 35.38
+  },
+  {
+   "track_no": 113,
+   "id": "story-113",
+   "kind": "story",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story29",
+   "group_label": "Story 29 · 혼자 사는 집의 변화 — 4 tracks",
+   "hangul": "혼자 사는 집의 변화",
+   "romanization": "honja saneun jibui byeonhwa",
+   "pronunciation": "혼자 사는 지븨 벼놔",
+   "pron_roman": "hon-ja sa-neun ji-bui byeo-nwa",
+   "display": "honja saneun jibui byeonhwa [hon-ja sa-neun ji-bui byeo-nwa]",
+   "sound_changed": true,
+   "meaning_en": "Story 29 · How the Single Household Is Changing — full text (natural speed)",
+   "detail_en": "full text · 134 words · natural +0%",
+   "segments": [
+    {
+     "text": "혼자 사는 집이 늘고 있다. 친구나 가족과 함께 사는 사람보다, 혼자 사는 사람이 더 많아진 동네도 적지 않다. 부동산에서도 '혼자 사는 사람을 위한 작은 집'이 가장 먼저 나간다는 말이 나온다. 그만큼 집을 고르는 기준도 달라졌다. 예전에는 방이 몇 개인지가 중요했다. 요즘은 작은 집에서도 얼마나 잘 지낼 수 있는지가 더 중요하다. 주방이 좁아도 요리를 잘할 수 있는 사람, 방이 작아도 친구를 부를 수 있는 사람이 많아졌다. 혼자 산다고 해서 외롭지만은 않다. 원하는 시간에 원하는 대로 생활할 수 있다는 것이 가장 큰 장점이다. 하지만 아플 때 혼자 병원에 가야 하고, 무거운 물건을 옮길 때 누군가의 도움이 필요하다는 점은 여전히 해결하기 어려운 숙제다. 명절이나 생일 같은 날에는 혼자 산다는 사실이 더 크게 느껴지기도 한다. 혼자 사는 집은 작지만, 그 안의 생활은 작지 않다. 한 사람의 하루를 얼마나 잘 담을 수 있는가가 이제 집의 크기를 결정하는 것 같다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "혼자 사는 집이 늘고 있다. 친구나 가족과 함께 사는 사람보다, 혼자 사는 사람이 더 많아진 동네도 적지 않다. 부동산에서도 '혼자 사는 사람을 위한 작은 집'이 가장 먼저 나간다는 말이 나온다. 그만큼 집을 고르는 기준도 달라졌다. 예전에는 방이 몇 개인지가 중요했다. 요즘은 작은 집에서도 얼마나 잘 지낼 수 있는지가 더 중요하다. 주방이 좁아도 요리를 잘할 수 있는 사람, 방이 작아도 친구를 부를 수 있는 사람이 많아졌다. 혼자 산다고 해서 외롭지만은 않다. 원하는 시간에 원하는 대로 생활할 수 있다는 것이 가장 큰 장점이다. 하지만 아플 때 혼자 병원에 가야 하고, 무거운 물건을 옮길 때 누군가의 도움이 필요하다는 점은 여전히 해결하기 어려운 숙제다. 명절이나 생일 같은 날에는 혼자 산다는 사실이 더 크게 느껴지기도 한다. 혼자 사는 집은 작지만, 그 안의 생활은 작지 않다. 한 사람의 하루를 얼마나 잘 담을 수 있는가가 이제 집의 크기를 결정하는 것 같다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/113_story_honja-saneun-jibui-byeonhwa.mp3",
+   "audio_bytes": 427104,
+   "audio_seconds": 71.18
+  },
+  {
+   "track_no": 114,
+   "id": "story_slow-114",
+   "kind": "story_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story29",
+   "group_label": "Story 29 · 혼자 사는 집의 변화 — 4 tracks",
+   "hangul": "혼자 사는 집의 변화",
+   "romanization": "honja saneun jibui byeonhwa",
+   "pronunciation": "혼자 사는 지븨 벼놔",
+   "pron_roman": "hon-ja sa-neun ji-bui byeo-nwa",
+   "display": "honja saneun jibui byeonhwa [hon-ja sa-neun ji-bui byeo-nwa]",
+   "sound_changed": true,
+   "meaning_en": "Story 29 · How the Single Household Is Changing — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "혼자 사는 집이 늘고 있다. 친구나 가족과 함께 사는 사람보다, 혼자 사는 사람이 더 많아진 동네도 적지 않다. 부동산에서도 '혼자 사는 사람을 위한 작은 집'이 가장 먼저 나간다는 말이 나온다. 그만큼 집을 고르는 기준도 달라졌다. 예전에는 방이 몇 개인지가 중요했다. 요즘은 작은 집에서도 얼마나 잘 지낼 수 있는지가 더 중요하다. 주방이 좁아도 요리를 잘할 수 있는 사람, 방이 작아도 친구를 부를 수 있는 사람이 많아졌다. 혼자 산다고 해서 외롭지만은 않다. 원하는 시간에 원하는 대로 생활할 수 있다는 것이 가장 큰 장점이다. 하지만 아플 때 혼자 병원에 가야 하고, 무거운 물건을 옮길 때 누군가의 도움이 필요하다는 점은 여전히 해결하기 어려운 숙제다. 명절이나 생일 같은 날에는 혼자 산다는 사실이 더 크게 느껴지기도 한다. 혼자 사는 집은 작지만, 그 안의 생활은 작지 않다. 한 사람의 하루를 얼마나 잘 담을 수 있는가가 이제 집의 크기를 결정하는 것 같다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "혼자 사는 집이 늘고 있다. 친구나 가족과 함께 사는 사람보다, 혼자 사는 사람이 더 많아진 동네도 적지 않다. 부동산에서도 '혼자 사는 사람을 위한 작은 집'이 가장 먼저 나간다는 말이 나온다. 그만큼 집을 고르는 기준도 달라졌다. 예전에는 방이 몇 개인지가 중요했다. 요즘은 작은 집에서도 얼마나 잘 지낼 수 있는지가 더 중요하다. 주방이 좁아도 요리를 잘할 수 있는 사람, 방이 작아도 친구를 부를 수 있는 사람이 많아졌다. 혼자 산다고 해서 외롭지만은 않다. 원하는 시간에 원하는 대로 생활할 수 있다는 것이 가장 큰 장점이다. 하지만 아플 때 혼자 병원에 가야 하고, 무거운 물건을 옮길 때 누군가의 도움이 필요하다는 점은 여전히 해결하기 어려운 숙제다. 명절이나 생일 같은 날에는 혼자 산다는 사실이 더 크게 느껴지기도 한다. 혼자 사는 집은 작지만, 그 안의 생활은 작지 않다. 한 사람의 하루를 얼마나 잘 담을 수 있는가가 이제 집의 크기를 결정하는 것 같다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/114_story_slow_honja-saneun-jibui-byeonhwa.mp3",
+   "audio_bytes": 593424,
+   "audio_seconds": 98.9
+  },
+  {
+   "track_no": 115,
+   "id": "key-115",
+   "kind": "key",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story29",
+   "group_label": "Story 29 · 혼자 사는 집의 변화 — 4 tracks",
+   "hangul": "혼자 사는 집의 변화",
+   "romanization": "honja saneun jibui byeonhwa",
+   "pronunciation": "혼자 사는 지븨 벼놔",
+   "pron_roman": "hon-ja sa-neun ji-bui byeo-nwa",
+   "display": "honja saneun jibui byeonhwa [hon-ja sa-neun ji-bui byeo-nwa]",
+   "sound_changed": true,
+   "meaning_en": "Story 29 · How the Single Household Is Changing — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "혼자 사는 집이 늘고 있다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "혼자 사는 집이 늘고 있다."
+    },
+    {
+     "text": "요즘은 작은 집에서도 얼마나 잘 지낼 수 있는지가 더 중요하다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "요즘은 작은 집에서도 얼마나 잘 지낼 수 있는지가 더 중요하다."
+    },
+    {
+     "text": "원하는 시간에 원하는 대로 생활할 수 있다는 것이 가장 큰 장점이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "원하는 시간에 원하는 대로 생활할 수 있다는 것이 가장 큰 장점이다."
+    },
+    {
+     "text": "한 사람의 하루를 얼마나 잘 담을 수 있는가가 이제 집의 크기를 결정하는 것 같다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "한 사람의 하루를 얼마나 잘 담을 수 있는가가 이제 집의 크기를 결정하는 것 같다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/115_key_honja-saneun-jibui-byeonhwa.mp3",
+   "audio_bytes": 93644,
+   "audio_seconds": 23.3
+  },
+  {
+   "track_no": 116,
+   "id": "key_slow-116",
+   "kind": "key_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story29",
+   "group_label": "Story 29 · 혼자 사는 집의 변화 — 4 tracks",
+   "hangul": "혼자 사는 집의 변화",
+   "romanization": "honja saneun jibui byeonhwa",
+   "pronunciation": "혼자 사는 지븨 벼놔",
+   "pron_roman": "hon-ja sa-neun ji-bui byeo-nwa",
+   "display": "honja saneun jibui byeonhwa [hon-ja sa-neun ji-bui byeo-nwa]",
+   "sound_changed": true,
+   "meaning_en": "Story 29 · How the Single Household Is Changing — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "혼자 사는 집이 늘고 있다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "혼자 사는 집이 늘고 있다."
+    },
+    {
+     "text": "요즘은 작은 집에서도 얼마나 잘 지낼 수 있는지가 더 중요하다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "요즘은 작은 집에서도 얼마나 잘 지낼 수 있는지가 더 중요하다."
+    },
+    {
+     "text": "원하는 시간에 원하는 대로 생활할 수 있다는 것이 가장 큰 장점이다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "원하는 시간에 원하는 대로 생활할 수 있다는 것이 가장 큰 장점이다."
+    },
+    {
+     "text": "한 사람의 하루를 얼마나 잘 담을 수 있는가가 이제 집의 크기를 결정하는 것 같다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "한 사람의 하루를 얼마나 잘 담을 수 있는가가 이제 집의 크기를 결정하는 것 같다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/116_key_slow_honja-saneun-jibui-byeonhwa.mp3",
+   "audio_bytes": 125900,
+   "audio_seconds": 31.37
+  },
+  {
+   "track_no": 117,
+   "id": "story-117",
+   "kind": "story",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story30",
+   "group_label": "Story 30 · 국내 여행이 다시 늘었다 — 4 tracks",
+   "hangul": "국내 여행이 다시 늘었다",
+   "romanization": "gungnae yeohaengi dasi neureotda",
+   "pronunciation": "궁내 여행이 다시 느럳따",
+   "pron_roman": "gung-nae yeo-haeng-i da-si neu-reot-tta",
+   "display": "gungnae yeohaengi dasi neureotda [gung-nae yeo-haeng-i da-si neu-reot-tta]",
+   "sound_changed": true,
+   "meaning_en": "Story 30 · Travel Within the Country Is Growing Again — full text (natural speed)",
+   "detail_en": "full text · 141 words · natural +0%",
+   "segments": [
+    {
+     "text": "몇 년 동안 멈춰 있던 여행이 다시 늘고 있다. 큰 공항보다 기차역과 버스터미널이 붐비고, 주말마다 작은 도시의 숙소가 일찍 다 찬다는 소식이 들린다. 지난 주말에도 작은 바닷가 마을로 가는 기차 표가 일찍 다 팔렸다는 이야기가 들렸다. 여행객들이 먼 곳보다 가까운 곳을 찾는 데에는 이유가 있다. 짧은 시간에 부담 없이 다녀올 수 있다는 것이 가장 크다. 기름값과 숙박비가 오른 것도 한몫했다. 집에서 멀지 않으면서도 분위기가 다른 곳을 찾는 사람들이 늘었다는 뜻이다. 하루나 이틀이면 다녀올 수 있는 곳이 인기를 끄는 이유다. 여행의 방식도 바뀌었다. 유명한 곳을 여러 군데 찍어 다니는 대신, 한 동네에 오래 머물며 시장을 보고, 골목을 걷고, 카페에 앉아 책을 읽는 사람이 많아졌다. \"멀리 가지 않아도 여행은 여행이에요.\" 주말에 기차를 타고 작은 도시로 떠나는 사람이 한 말이다. 멀리 떠나지 않아도 하루의 리듬만 바꾸면 충분하다는 것을 많은 사람이 알게 된 것 같다. 여행은 어쩌면 목적지가 아니라, 일상에서 잠깐 벗어나는 마음에 가까운지도 모른다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "몇 년 동안 멈춰 있던 여행이 다시 늘고 있다. 큰 공항보다 기차역과 버스터미널이 붐비고, 주말마다 작은 도시의 숙소가 일찍 다 찬다는 소식이 들린다. 지난 주말에도 작은 바닷가 마을로 가는 기차 표가 일찍 다 팔렸다는 이야기가 들렸다. 여행객들이 먼 곳보다 가까운 곳을 찾는 데에는 이유가 있다. 짧은 시간에 부담 없이 다녀올 수 있다는 것이 가장 크다. 기름값과 숙박비가 오른 것도 한몫했다. 집에서 멀지 않으면서도 분위기가 다른 곳을 찾는 사람들이 늘었다는 뜻이다. 하루나 이틀이면 다녀올 수 있는 곳이 인기를 끄는 이유다. 여행의 방식도 바뀌었다. 유명한 곳을 여러 군데 찍어 다니는 대신, 한 동네에 오래 머물며 시장을 보고, 골목을 걷고, 카페에 앉아 책을 읽는 사람이 많아졌다. \"멀리 가지 않아도 여행은 여행이에요.\" 주말에 기차를 타고 작은 도시로 떠나는 사람이 한 말이다. 멀리 떠나지 않아도 하루의 리듬만 바꾸면 충분하다는 것을 많은 사람이 알게 된 것 같다. 여행은 어쩌면 목적지가 아니라, 일상에서 잠깐 벗어나는 마음에 가까운지도 모른다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/117_story_gungnae-yeohaengi-dasi-neureotda.mp3",
+   "audio_bytes": 455616,
+   "audio_seconds": 75.94
+  },
+  {
+   "track_no": 118,
+   "id": "story_slow-118",
+   "kind": "story_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story30",
+   "group_label": "Story 30 · 국내 여행이 다시 늘었다 — 4 tracks",
+   "hangul": "국내 여행이 다시 늘었다",
+   "romanization": "gungnae yeohaengi dasi neureotda",
+   "pronunciation": "궁내 여행이 다시 느럳따",
+   "pron_roman": "gung-nae yeo-haeng-i da-si neu-reot-tta",
+   "display": "gungnae yeohaengi dasi neureotda [gung-nae yeo-haeng-i da-si neu-reot-tta]",
+   "sound_changed": true,
+   "meaning_en": "Story 30 · Travel Within the Country Is Growing Again — full text (slow −28%)",
+   "detail_en": "full text · slow −28%",
+   "segments": [
+    {
+     "text": "몇 년 동안 멈춰 있던 여행이 다시 늘고 있다. 큰 공항보다 기차역과 버스터미널이 붐비고, 주말마다 작은 도시의 숙소가 일찍 다 찬다는 소식이 들린다. 지난 주말에도 작은 바닷가 마을로 가는 기차 표가 일찍 다 팔렸다는 이야기가 들렸다. 여행객들이 먼 곳보다 가까운 곳을 찾는 데에는 이유가 있다. 짧은 시간에 부담 없이 다녀올 수 있다는 것이 가장 크다. 기름값과 숙박비가 오른 것도 한몫했다. 집에서 멀지 않으면서도 분위기가 다른 곳을 찾는 사람들이 늘었다는 뜻이다. 하루나 이틀이면 다녀올 수 있는 곳이 인기를 끄는 이유다. 여행의 방식도 바뀌었다. 유명한 곳을 여러 군데 찍어 다니는 대신, 한 동네에 오래 머물며 시장을 보고, 골목을 걷고, 카페에 앉아 책을 읽는 사람이 많아졌다. \"멀리 가지 않아도 여행은 여행이에요.\" 주말에 기차를 타고 작은 도시로 떠나는 사람이 한 말이다. 멀리 떠나지 않아도 하루의 리듬만 바꾸면 충분하다는 것을 많은 사람이 알게 된 것 같다. 여행은 어쩌면 목적지가 아니라, 일상에서 잠깐 벗어나는 마음에 가까운지도 모른다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "몇 년 동안 멈춰 있던 여행이 다시 늘고 있다. 큰 공항보다 기차역과 버스터미널이 붐비고, 주말마다 작은 도시의 숙소가 일찍 다 찬다는 소식이 들린다. 지난 주말에도 작은 바닷가 마을로 가는 기차 표가 일찍 다 팔렸다는 이야기가 들렸다. 여행객들이 먼 곳보다 가까운 곳을 찾는 데에는 이유가 있다. 짧은 시간에 부담 없이 다녀올 수 있다는 것이 가장 크다. 기름값과 숙박비가 오른 것도 한몫했다. 집에서 멀지 않으면서도 분위기가 다른 곳을 찾는 사람들이 늘었다는 뜻이다. 하루나 이틀이면 다녀올 수 있는 곳이 인기를 끄는 이유다. 여행의 방식도 바뀌었다. 유명한 곳을 여러 군데 찍어 다니는 대신, 한 동네에 오래 머물며 시장을 보고, 골목을 걷고, 카페에 앉아 책을 읽는 사람이 많아졌다. \"멀리 가지 않아도 여행은 여행이에요.\" 주말에 기차를 타고 작은 도시로 떠나는 사람이 한 말이다. 멀리 떠나지 않아도 하루의 리듬만 바꾸면 충분하다는 것을 많은 사람이 알게 된 것 같다. 여행은 어쩌면 목적지가 아니라, 일상에서 잠깐 벗어나는 마음에 가까운지도 모른다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/118_story_slow_gungnae-yeohaengi-dasi-neureotda.mp3",
+   "audio_bytes": 633024,
+   "audio_seconds": 105.5
+  },
+  {
+   "track_no": 119,
+   "id": "key-119",
+   "kind": "key",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story30",
+   "group_label": "Story 30 · 국내 여행이 다시 늘었다 — 4 tracks",
+   "hangul": "국내 여행이 다시 늘었다",
+   "romanization": "gungnae yeohaengi dasi neureotda",
+   "pronunciation": "궁내 여행이 다시 느럳따",
+   "pron_roman": "gung-nae yeo-haeng-i da-si neu-reot-tta",
+   "display": "gungnae yeohaengi dasi neureotda [gung-nae yeo-haeng-i da-si neu-reot-tta]",
+   "sound_changed": true,
+   "meaning_en": "Story 30 · Travel Within the Country Is Growing Again — key sentences (natural speed)",
+   "detail_en": "key sentences · 4 lines · natural +0%",
+   "segments": [
+    {
+     "text": "몇 년 동안 멈춰 있던 여행이 다시 늘고 있다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "몇 년 동안 멈춰 있던 여행이 다시 늘고 있다."
+    },
+    {
+     "text": "짧은 시간에 부담 없이 다녀올 수 있다는 것이 가장 크다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "짧은 시간에 부담 없이 다녀올 수 있다는 것이 가장 크다."
+    },
+    {
+     "text": "한 동네에 오래 머물며 시장을 보고, 골목을 걷고, 카페에 앉아 책을 읽는 사람이 많아졌다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "+0%",
+     "hangul": "한 동네에 오래 머물며 시장을 보고, 골목을 걷고, 카페에 앉아 책을 읽는 사람이 많아졌다."
+    },
+    {
+     "text": "여행은 어쩌면 목적지가 아니라, 일상에서 잠깐 벗어나는 마음에 가까운지도 모른다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "+0%",
+     "hangul": "여행은 어쩌면 목적지가 아니라, 일상에서 잠깐 벗어나는 마음에 가까운지도 모른다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/119_key_gungnae-yeohaengi-dasi-neureotda.mp3",
+   "audio_bytes": 103244,
+   "audio_seconds": 25.7
+  },
+  {
+   "track_no": 120,
+   "id": "key_slow-120",
+   "kind": "key_slow",
+   "category": "03_part3",
+   "category_label": "Part 3 · Columns & News",
+   "group": "story30",
+   "group_label": "Story 30 · 국내 여행이 다시 늘었다 — 4 tracks",
+   "hangul": "국내 여행이 다시 늘었다",
+   "romanization": "gungnae yeohaengi dasi neureotda",
+   "pronunciation": "궁내 여행이 다시 느럳따",
+   "pron_roman": "gung-nae yeo-haeng-i da-si neu-reot-tta",
+   "display": "gungnae yeohaengi dasi neureotda [gung-nae yeo-haeng-i da-si neu-reot-tta]",
+   "sound_changed": true,
+   "meaning_en": "Story 30 · Travel Within the Country Is Growing Again — key sentences (slow −28%)",
+   "detail_en": "key sentences · slow −28%",
+   "segments": [
+    {
+     "text": "몇 년 동안 멈춰 있던 여행이 다시 늘고 있다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "몇 년 동안 멈춰 있던 여행이 다시 늘고 있다."
+    },
+    {
+     "text": "짧은 시간에 부담 없이 다녀올 수 있다는 것이 가장 크다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "짧은 시간에 부담 없이 다녀올 수 있다는 것이 가장 크다."
+    },
+    {
+     "text": "한 동네에 오래 머물며 시장을 보고, 골목을 걷고, 카페에 앉아 책을 읽는 사람이 많아졌다.",
+     "voice": "ko-KR-SunHiNeural",
+     "rate": "-28%",
+     "hangul": "한 동네에 오래 머물며 시장을 보고, 골목을 걷고, 카페에 앉아 책을 읽는 사람이 많아졌다."
+    },
+    {
+     "text": "여행은 어쩌면 목적지가 아니라, 일상에서 잠깐 벗어나는 마음에 가까운지도 모른다.",
+     "voice": "ko-KR-InJoonNeural",
+     "rate": "-28%",
+     "hangul": "여행은 어쩌면 목적지가 아니라, 일상에서 잠깐 벗어나는 마음에 가까운지도 모른다."
+    }
+   ],
+   "voice": "ko-KR-SunHiNeural",
+   "audio": "audio/120_key_slow_gungnae-yeohaengi-dasi-neureotda.mp3",
+   "audio_bytes": 139052,
+   "audio_seconds": 34.66
+  }
+ ],
+ "audio_summary": {
+  "total_bytes": 30337104,
+  "total_seconds": 5576.4,
+  "all_exist": true
+ },
+ "engine_verification": {
+  "tracks_checked": 120,
+  "romanization_mismatches": 0,
+  "pronunciation_mismatches": 0,
+  "note": "Every romanization / pronunciation / bracketed hint field equals hangul_pron.py output."
+ }
+}
