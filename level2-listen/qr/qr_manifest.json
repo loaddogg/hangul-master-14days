@@ -1,0 +1,107 @@
+{
+ "base_url": "https://loaddogg.github.io/hangul-master-14days/level2-listen/",
+ "codes": [
+  {
+   "file": "qr/qr_main_hub.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/level2-listen/",
+   "description": "Level 2 Book 4 audio hub — all 150 tracks (main QR)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 49,
+   "box": 24,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 4163
+  },
+  {
+   "file": "qr/qr_part1.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/level2-listen/#part1",
+   "description": "Part 1 — Sounds that blur (tracks 001–050)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 49,
+   "box": 24,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 4184
+  },
+  {
+   "file": "qr/qr_part2.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/level2-listen/#part2",
+   "description": "Part 2 — Daily fast conversations (tracks 051–100)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 49,
+   "box": 24,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 4158
+  },
+  {
+   "file": "qr/qr_part3.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/level2-listen/#part3",
+   "description": "Part 3 — Real-world speed (tracks 101–150)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 49,
+   "box": 24,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 4192
+  },
+  {
+   "file": "qr/qr_back_hub.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/level2-listen/#hub",
+   "description": "Back page / back cover — all 150 tracks",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 49,
+   "box": 24,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 4156
+  },
+  {
+   "file": "qr/qr_series.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/",
+   "description": "Series audio hubs",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "Q",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3988
+  }
+ ]
+}
