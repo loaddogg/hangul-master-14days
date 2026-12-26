@@ -1,0 +1,124 @@
+{
+ "base_url": "https://loaddogg.github.io/hangul-master-14days/level2-dialogues/",
+ "codes": [
+  {
+   "file": "qr/qr_main_hub.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/level2-dialogues/",
+   "description": "Level 2 Special Edition audio hub — all 140 tracks (main QR)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "M",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 4005
+  },
+  {
+   "file": "qr/qr_part1.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/level2-dialogues/#part1",
+   "description": "Part 1 — Fantasy & Romance (tracks 001–035)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "M",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 4004
+  },
+  {
+   "file": "qr/qr_part2.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/level2-dialogues/#part2",
+   "description": "Part 2 — Survival & Thriller (tracks 036–070)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "M",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 4016
+  },
+  {
+   "file": "qr/qr_part3.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/level2-dialogues/#part3",
+   "description": "Part 3 — Office, Medical & Family (tracks 071–105)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "M",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3966
+  },
+  {
+   "file": "qr/qr_part4.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/level2-dialogues/#part4",
+   "description": "Part 4 — Historical & Emotional Monologues (tracks 106–140)",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "M",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3975
+  },
+  {
+   "file": "qr/qr_back_hub.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/level2-dialogues/#hub",
+   "description": "Back page / back cover — all 140 tracks",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 45,
+   "box": 27,
+   "error_correction": "M",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3991
+  },
+  {
+   "file": "qr/qr_series.png",
+   "url": "https://loaddogg.github.io/hangul-master-14days/",
+   "description": "Series audio hubs",
+   "px": [
+    1215,
+    1215
+   ],
+   "modules": 41,
+   "box": 29,
+   "error_correction": "M",
+   "border_modules": 4,
+   "decoded_exact": true,
+   "decoded_at_400px": true,
+   "pure_black_white": true,
+   "bytes": 3835
+  }
+ ]
+}
