@@ -225,10 +225,10 @@
      "hangul": "안녕하세요. 저는 도현이에요. 하린 씨는 오늘이 처음이세요?"
     },
     {
-     "text": "네, 오늘이 처음이에요. 사진이 취미라서 왔어요.",
+     "text": "네, 오늘이 처음이에요. 그림이 취미라서 왔어요.",
      "voice": "ko-KR-SunHiNeural",
      "rate": "+0%",
-     "hangul": "네, 오늘이 처음이에요. 사진이 취미라서 왔어요."
+     "hangul": "네, 오늘이 처음이에요. 그림이 취미라서 왔어요."
     },
     {
      "text": "저는 음악을 좋아해요. 이 모임은 처음이라 조금 떨리네요.",
@@ -255,16 +255,16 @@
      "hangul": "같이 볼까요? 우리 같은 반이네요. 잘 부탁드려요."
     },
     {
-     "text": "반가워요. 같이 사진을 배워 봐요.",
+     "text": "반가워요. 같이 그림을 배워 봐요.",
      "voice": "ko-KR-InJoonNeural",
      "rate": "+0%",
-     "hangul": "반가워요. 같이 사진을 배워 봐요."
+     "hangul": "반가워요. 같이 그림을 배워 봐요."
     }
    ],
    "voice": "ko-KR-SunHiNeural",
    "audio": "audio/001_talk_ireumi-mwoyeyo.mp3",
-   "audio_bytes": 226508,
-   "audio_seconds": 56.5
+   "audio_bytes": 226220,
+   "audio_seconds": 56.43
   },
   {
    "track_no": 2,
@@ -296,10 +296,10 @@
      "hangul": "안녕하세요. 저는 도현이에요. 하린 씨는 오늘이 처음이세요?"
     },
     {
-     "text": "네, 오늘이 처음이에요. 사진이 취미라서 왔어요.",
+     "text": "네, 오늘이 처음이에요. 그림이 취미라서 왔어요.",
      "voice": "ko-KR-SunHiNeural",
      "rate": "-28%",
-     "hangul": "네, 오늘이 처음이에요. 사진이 취미라서 왔어요."
+     "hangul": "네, 오늘이 처음이에요. 그림이 취미라서 왔어요."
     },
     {
      "text": "저는 음악을 좋아해요. 이 모임은 처음이라 조금 떨리네요.",
@@ -326,16 +326,16 @@
      "hangul": "같이 볼까요? 우리 같은 반이네요. 잘 부탁드려요."
     },
     {
-     "text": "반가워요. 같이 사진을 배워 봐요.",
+     "text": "반가워요. 같이 그림을 배워 봐요.",
      "voice": "ko-KR-InJoonNeural",
      "rate": "-28%",
-     "hangul": "반가워요. 같이 사진을 배워 봐요."
+     "hangul": "반가워요. 같이 그림을 배워 봐요."
     }
    ],
    "voice": "ko-KR-SunHiNeural",
    "audio": "audio/002_talk_slow_ireumi-mwoyeyo.mp3",
-   "audio_bytes": 305132,
-   "audio_seconds": 76.16
+   "audio_bytes": 304748,
+   "audio_seconds": 76.06
   },
   {
    "track_no": 3,
@@ -391,16 +391,16 @@
      "hangul": "음악을 좋아해요"
     },
     {
-     "text": "사지니 취미라서",
+     "text": "그리미 취미라서",
      "voice": "ko-KR-InJoonNeural",
      "rate": "+0%",
-     "hangul": "사지니 취미라서"
+     "hangul": "그리미 취미라서"
     },
     {
-     "text": "사진이 취미라서",
+     "text": "그림이 취미라서",
      "voice": "ko-KR-InJoonNeural",
      "rate": "-28%",
-     "hangul": "사진이 취미라서"
+     "hangul": "그림이 취미라서"
     }
    ],
    "voice": "ko-KR-SunHiNeural",
@@ -11351,8 +11351,8 @@
   }
  ],
  "audio_summary": {
-  "total_bytes": 29663688,
-  "total_seconds": 7398.9,
+  "total_bytes": 29663016,
+  "total_seconds": 7398.7,
   "all_exist": true
  },
  "engine_verification": {
